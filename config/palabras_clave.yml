@@ -1,0 +1,136 @@
+# =====================================================================
+#  PALABRAS CLAVE DEL INFORME SEMANAL
+#  Este es el único archivo que hace falta tocar para cambiar qué
+#  noticias aparecen. Se puede editar desde la web de GitHub (icono
+#  del lápiz). Reglas básicas:
+#   - Cada línea que empieza por "- " es un elemento de la lista.
+#   - Respeta los espacios del principio de cada línea.
+#   - Lo que va detrás de "#" es un comentario y el bot lo ignora.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# APARTADOS DEL INFORME (en el orden en que aparecen)
+#
+#   prensa:   búsquedas en Heraldo de Aragón y Agencia EFE.
+#             Se escriben como en Google: las comillas buscan la frase
+#             exacta y OR significa "una cosa u otra".
+#   boletines: palabras que se buscan en los títulos del BOA y del BOE.
+#             Basta con que aparezca UNA de ellas.
+#   requiere: (opcional) además, el título debe contener al menos una
+#             de estas palabras. Sirve para quedarse solo con lo de Aragón.
+#   fuentes_boletin: en qué boletines se busca (BOA, BOE o ambos).
+# ---------------------------------------------------------------------
+apartados:
+
+  - nombre: "Empresas aragonesas e inversión extranjera"
+    prensa:
+      - '"inversión extranjera" Aragón'
+      - 'multinacional Aragón inversión'
+      - 'empresa aragonesa inversión millones'
+      - 'nueva planta Aragón empleo'
+      - '"centro de datos" Aragón'
+    boletines: []
+
+  - nombre: "Comercio exterior"
+    prensa:
+      - 'exportaciones Aragón'
+      - 'internacionalización empresas aragonesas'
+      - 'aranceles empresas aragonesas'
+      - 'ICEX Aragón'
+    boletines:
+      - 'comercio exterior'
+      - 'internacionalización'
+      - 'exportación'
+    fuentes_boletin: [BOA]
+
+  - nombre: "Comercio interior y minorista"
+    prensa:
+      - '"comercio minorista" Aragón'
+      - '"pequeño comercio" Zaragoza OR Huesca OR Teruel'
+      - 'comercio Zaragoza ventas'
+      - '"comercio de proximidad" Aragón'
+    boletines:
+      - 'comercio minorista'
+      - 'comercio interior'
+      - 'comercio de proximidad'
+      - 'horarios comerciales'
+      - 'actividad comercial'
+      - 'artesanía'
+    fuentes_boletin: [BOA]
+
+  - nombre: "Aragón Exterior y Cámaras de Comercio"
+    prensa:
+      - '"Aragón Exterior"'
+      - 'AREX Aragón'
+      - '"Cámara de Comercio de Zaragoza" OR "Cámara de Zaragoza"'
+      - '"Cámara de Comercio de Huesca" OR "Cámara de Huesca"'
+      - '"Cámara de Comercio de Teruel" OR "Cámara de Teruel"'
+    boletines:
+      - 'Aragón Exterior'
+      - 'AREX'
+      - 'Cámara Oficial de Comercio'
+      - 'Cámara de Comercio'
+      - 'Cámaras de Comercio'
+    fuentes_boletin: [BOA]
+
+  - nombre: "Planes de Interés General de Aragón (PIGA)"
+    prensa:
+      - '"Plan de Interés General de Aragón" OR PIGA'
+      - '"interés autonómico" Aragón proyecto'
+    boletines:
+      - 'Interés General de Aragón'
+      - 'interés autonómico'
+    fuentes_boletin: [BOA]
+
+  - nombre: "Federaciones, asociaciones y clústeres"
+    prensa:
+      - 'clúster Aragón'
+      - '"CEOE Aragón" OR "CEPYME Aragón"'
+      - 'federación empresarios Aragón'
+      - 'asociación empresarial Aragón'
+      - 'CAAR OR ALIA OR AERA OR TECNARA OR ZINNAE clúster'
+    boletines:
+      - 'clúster'
+      - 'cluster'
+      - 'federación de empresari'
+      - 'federación aragonesa'
+      - 'asociación de empresari'
+      - 'asociación empresarial'
+      - 'asociación de comerciantes'
+      - 'confederación de empresari'
+    fuentes_boletin: [BOA, BOE]
+    requiere_en_boe:          # en el BOE, además, tiene que ser de Aragón
+      - 'Aragón'
+      - 'aragonesa'
+      - 'aragonés'
+      - 'Zaragoza'
+      - 'Huesca'
+      - 'Teruel'
+
+  - nombre: "ICEX en el BOE"
+    prensa: []
+    boletines:
+      - 'ICEX'
+      - 'Exportación e Inversiones'
+    fuentes_boletin: [BOE]
+
+# ---------------------------------------------------------------------
+# MEDIOS DE PRENSA en los que se busca (dominio web y nombre visible)
+# ---------------------------------------------------------------------
+medios:
+  - dominio: heraldo.es
+    nombre: Heraldo de Aragón
+  - dominio: efe.com
+    nombre: Agencia EFE
+
+# ---------------------------------------------------------------------
+# PALABRAS QUE DESCARTAN una noticia de prensa aunque haya coincidido
+# (para quitar ruido: deportes, sucesos...). Se buscan en el titular.
+# ---------------------------------------------------------------------
+descartar_si_contiene:
+  - 'Real Zaragoza'
+  - 'SD Huesca'
+  - 'Casademont'
+  - 'baloncesto'
+  - 'fútbol'
+  - 'horóscopo'

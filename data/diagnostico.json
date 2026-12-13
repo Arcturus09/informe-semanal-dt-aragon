@@ -1,0 +1,49 @@
+{
+ "ejecucion": "2026-12-13T12:37:26+01:00",
+ "fuentes": {
+  "BOE": {
+   "peticiones": 8,
+   "errores": [],
+   "coincidencias": 3
+  },
+  "BOA": {
+   "peticiones": 8,
+   "errores": [
+    "2026-12-13: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-12: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-08: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-07: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-06: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ],
+   "coincidencias": 1,
+   "muestra_campos": [
+    "CodigoMateria",
+    "DOCN",
+    "Emisor",
+    "FechaPublicacion",
+    "Fechadisposicion",
+    "NOrden",
+    "Numeroboletin",
+    "Rango",
+    "Seccion",
+    "Subseccion",
+    "Texto",
+    "Titulo",
+    "UriEli",
+    "UrlBCOM",
+    "UrlPdf"
+   ]
+  },
+  "Heraldo de Aragón": {
+   "peticiones": 25,
+   "errores": [],
+   "coincidencias": 212
+  },
+  "Agencia EFE": {
+   "peticiones": 25,
+   "errores": [],
+   "coincidencias": 244
+  }
+ },
+ "nuevas_guardadas": 362
+}

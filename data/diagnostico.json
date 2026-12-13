@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-13T12:50:15+01:00",
+ "ejecucion": "2026-12-13T12:53:00+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -34,11 +34,6 @@
    "peticiones": 5,
    "errores": [],
    "coincidencias": 0,
-   "feed https://efe.com/espana/aragon/feed/": "HTTP 404, 0 entradas",
-   "feed https://efe.com/aragon/feed/": "HTTP 500, 0 entradas",
-   "feed https://efe.com/economia/feed/": "HTTP 500, 0 entradas",
-   "feed https://efe.com/espana/feed/": "HTTP 500, 0 entradas",
-   "feed https://efe.com/feed/": "HTTP 500, 0 entradas",
    "descartadas_por_titular": 2
   },
   "Heraldo de Aragón": {

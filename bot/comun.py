@@ -31,11 +31,13 @@ def cargar_config() -> dict:
     cfg.setdefault("apartados", [])
     cfg.setdefault("medios", [])
     cfg.setdefault("descartar_si_contiene", [])
+    cfg["descartar_si_empieza_por"] = cfg.get("descartar_si_empieza_por") or []
     for ap in cfg["apartados"]:
         ap.setdefault("prensa", [])
         ap.setdefault("boletines", [])
         ap.setdefault("fuentes_boletin", [])
         ap["prensa"] = ap["prensa"] or []
+        ap["titular_debe_contener"] = ap.get("titular_debe_contener") or []
         ap["boletines"] = ap["boletines"] or []
         ap["fuentes_boletin"] = [s.upper() for s in (ap["fuentes_boletin"] or [])]
     return cfg

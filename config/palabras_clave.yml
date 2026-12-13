@@ -11,6 +11,10 @@
 # ---------------------------------------------------------------------
 # APARTADOS DEL INFORME (en el orden en que aparecen)
 #
+#   titular_debe_contener: filtro de seguridad para la prensa: la noticia
+#             solo entra si su TITULAR contiene alguna de estas palabras
+#             (vale el principio de la palabra: 'export' sirve para
+#             exportación, exportaciones, exportadores...).
 #   prensa:   búsquedas en Heraldo de Aragón y Agencia EFE.
 #             Se escriben como en Google: las comillas buscan la frase
 #             exacta y OR significa "una cosa u otra".
@@ -23,6 +27,23 @@
 apartados:
 
   - nombre: "Empresas aragonesas e inversión extranjera"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'invers'
+      - 'invert'
+      - 'invier'
+      - 'millones'
+      - 'planta'
+      - 'fábrica'
+      - 'factoría'
+      - 'multinacional'
+      - 'centro de datos'
+      - 'implant'
+      - 'ampliación'
+      - 'amplía'
+      - 'desembarca'
+      - 'adquiere'
+      - 'facturación'
+      - 'exporta'
     prensa:
       - '"inversión extranjera" Aragón'
       - 'multinacional Aragón inversión'
@@ -32,6 +53,16 @@ apartados:
     boletines: []
 
   - nombre: "Comercio exterior"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'export'
+      - 'import'
+      - 'arancel'
+      - 'internacionaliz'
+      - 'comercio exterior'
+      - 'mercados exteriores'
+      - 'ICEX'
+      - 'balanza comercial'
+      - 'misión comercial'
     prensa:
       - 'exportaciones Aragón'
       - 'internacionalización empresas aragonesas'
@@ -44,6 +75,20 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Comercio interior y minorista"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'comercio'
+      - 'comerciante'
+      - 'tienda'
+      - 'minorista'
+      - 'rebajas'
+      - 'Black Friday'
+      - 'ventas'
+      - 'consumo'
+      - 'mercado'
+      - 'festivos'
+      - 'centro comercial'
+      - 'hipermercado'
+      - 'supermercado'
     prensa:
       - '"comercio minorista" Aragón'
       - '"pequeño comercio" Zaragoza OR Huesca OR Teruel'
@@ -59,6 +104,10 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Aragón Exterior y Cámaras de Comercio"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'Aragón Exterior'
+      - 'AREX'
+      - 'Cámara'
     prensa:
       - '"Aragón Exterior"'
       - 'AREX Aragón'
@@ -74,6 +123,11 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Planes de Interés General de Aragón (PIGA)"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'interés general'
+      - 'PIGA'
+      - 'interés autonómico'
+      - 'DIGA'
     prensa:
       - '"Plan de Interés General de Aragón" OR PIGA'
       - '"interés autonómico" Aragón proyecto'
@@ -83,6 +137,27 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Federaciones, asociaciones y clústeres"
+    titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
+      - 'clúster'
+      - 'cluster'
+      - 'federación'
+      - 'confederación'
+      - 'asociación empresarial'
+      - 'asociación de empresari'
+      - 'asociación de comerciantes'
+      - 'asociacionismo'
+      - 'CEOE'
+      - 'CEPYME'
+      - 'patronal'
+      - 'empresarios'
+      - 'gremio'
+      - 'CAAR'
+      - 'ALIA'
+      - 'AERA'
+      - 'TECNARA'
+      - 'ZINNAE'
+      - 'IDiA'
+      - 'Zepyme'
     prensa:
       - 'clúster Aragón'
       - '"CEOE Aragón" OR "CEPYME Aragón"'
@@ -122,6 +197,23 @@ medios:
     nombre: Heraldo de Aragón
   - dominio: efe.com
     nombre: Agencia EFE
+    # EFE es nacional: en vez de las búsquedas de cada apartado, se piden todos
+    # sus titulares que mencionen Aragón y se reparten por apartados según
+    # las palabras de "titular_debe_contener" de cada apartado.
+    consultas_propias:
+      - 'intitle:Aragón'
+      - 'intitle:Zaragoza'
+      - 'intitle:Huesca'
+      - 'intitle:Teruel'
+      - 'intitle:aragonesa OR intitle:aragonés OR intitle:aragoneses OR intitle:aragonesas'
+    titular_debe_contener:
+      - 'Aragón'
+      - 'aragonés'
+      - 'aragonesa'
+      - 'aragoneses'
+      - 'Zaragoza'
+      - 'Huesca'
+      - 'Teruel'
 
 # ---------------------------------------------------------------------
 # PALABRAS QUE DESCARTAN una noticia de prensa aunque haya coincidido
@@ -134,3 +226,12 @@ descartar_si_contiene:
   - 'baloncesto'
   - 'fútbol'
   - 'horóscopo'
+
+# Titulares que EMPIEZAN así se descartan (galerías de fotos, vídeos...)
+descartar_si_empieza_por:
+  - 'Fotos'
+  - 'En fotos'
+  - 'En imágenes'
+  - 'Vídeo'
+  - 'Video'
+  - 'Directo'

@@ -31,8 +31,8 @@ def anotar(fuente: str, **datos) -> None:
     for k, v in datos.items():
         if k == "error":
             d["errores"].append(v)
-        elif isinstance(v, int) and k in d:
-            d[k] += v
+        elif isinstance(v, int) and k != "muestra_campos":
+            d[k] = d.get(k, 0) + v
         else:
             d[k] = v
 
@@ -127,7 +127,8 @@ def recoger_boa(dia: date, cfg: dict) -> list[dict]:
     if "�" in texto:
         texto = r.content.decode("latin-1")
     texto = texto.strip()
-    if not texto or texto in ("[]", "{}"):
+    if not texto or texto in ("[]", "{}") or texto[0] not in "[{":
+        anotar("BOA", dias_sin_boletin=1)  # festivos y fines de semana: respuesta vacía
         return []
     datos = json.loads(texto, strict=False)
     registros = datos if isinstance(datos, list) else next(
@@ -144,8 +145,8 @@ def recoger_boa(dia: date, cfg: dict) -> list[dict]:
         encaje = clasificar_boletin(titulo, "BOA", cfg)
         if not encaje:
             continue
-        enlace = ""
-        mlkob = campo(reg, "mlkob")
+        enlace = campo(reg, "urlpdf")
+        mlkob = "" if enlace else campo(reg, "mlkob")
         if mlkob:
             enlace = f"https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB={mlkob}"
         if not enlace:
@@ -159,42 +160,73 @@ def recoger_boa(dia: date, cfg: dict) -> list[dict]:
             "apartado": encaje[0], "motivo": encaje[1],
             "detalle": campo(reg, "emisor", "organo", "departamento"),
         })
-    anotar("BOA", coincidencias=len(salida))
+    anotar("BOA", coincidencias=len(salida), registros_leidos=len(registros))
     return salida
 
 
 # --------------------------------------------------------------- prensa
+def leer_feed(consulta: str, medio: dict, dias: int) -> list:
+    q = f"{consulta} site:{medio['dominio']} when:{max(dias, 1)}d"
+    url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=es&gl=ES&ceid=ES:es"
+    anotar(medio["nombre"], peticiones=1)
+    try:
+        r = obtener(url)
+        r.raise_for_status()
+        return feedparser.parse(r.content).entries
+    except Exception as e:  # noqa: BLE001
+        anotar(medio["nombre"], error=f"{consulta}: {e}")
+        return []
+    finally:
+        time.sleep(1.2)
+
+
+def limpiar_entrada(e, cfg: dict, medio: dict) -> tuple[str, str] | None:
+    titulo = re.sub(r"\s+-\s+[^-]+$", "", e.get("title", "")).strip()
+    if not titulo or contiene_alguna(titulo, cfg["descartar_si_contiene"]):
+        return None
+    if any(normalizar(titulo).startswith(normalizar(x)) for x in cfg["descartar_si_empieza_por"]):
+        return None
+    if medio.get("titular_debe_contener") and not contiene_alguna(titulo, medio["titular_debe_contener"]):
+        anotar(medio["nombre"], descartadas_por_titular=1)
+        return None
+    fecha = date(*e.published_parsed[:3]).isoformat() if e.get("published_parsed") else hoy().isoformat()
+    return titulo, fecha
+
+
+def noticia(titulo, fecha, e, medio, apartado, motivo) -> dict:
+    anotar(medio["nombre"], coincidencias=1)
+    return {"titulo": titulo, "url": e.get("link", ""), "fecha": fecha, "fuente": medio["nombre"],
+            "apartado": apartado, "motivo": motivo, "detalle": ""}
+
+
 def recoger_prensa(dias: int, cfg: dict) -> list[dict]:
     salida = []
+    # Medios con consultas propias (EFE): se leen sus titulares y se reparten por apartados
+    for medio in [m for m in cfg["medios"] if m.get("consultas_propias")]:
+        for consulta in medio["consultas_propias"]:
+            for e in leer_feed(consulta, medio, dias):
+                limpio = limpiar_entrada(e, cfg, medio)
+                if not limpio:
+                    continue
+                for ap in cfg["apartados"]:
+                    termino = ap["titular_debe_contener"] and contiene_alguna(limpio[0], ap["titular_debe_contener"])
+                    if termino:
+                        salida.append(noticia(*limpio, e, medio, ap["nombre"], termino))
+                        break
+                else:
+                    anotar(medio["nombre"], descartadas_por_titular=1)
+    # Resto de medios (Heraldo): búsquedas de cada apartado
     for ap in cfg["apartados"]:
         for consulta in ap["prensa"]:
-            for medio in cfg["medios"]:
-                q = f"{consulta} site:{medio['dominio']} when:{max(dias, 1)}d"
-                url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=es&gl=ES&ceid=ES:es"
-                fuente = medio["nombre"]
-                anotar(fuente, peticiones=1)
-                try:
-                    r = obtener(url)
-                    r.raise_for_status()
-                    feed = feedparser.parse(r.content)
-                except Exception as e:  # noqa: BLE001
-                    anotar(fuente, error=f"{consulta}: {e}")
-                    continue
-                for e in feed.entries:
-                    titulo = re.sub(r"\s+-\s+[^-]+$", "", e.get("title", "")).strip()
-                    if not titulo or contiene_alguna(titulo, cfg["descartar_si_contiene"]):
+            for medio in [m for m in cfg["medios"] if not m.get("consultas_propias")]:
+                for e in leer_feed(consulta, medio, dias):
+                    limpio = limpiar_entrada(e, cfg, medio)
+                    if not limpio:
                         continue
-                    if e.get("published_parsed"):
-                        fecha = date(*e.published_parsed[:3]).isoformat()
-                    else:
-                        fecha = hoy().isoformat()
-                    salida.append({
-                        "titulo": titulo, "url": e.get("link", ""), "fecha": fecha,
-                        "fuente": fuente, "apartado": ap["nombre"], "motivo": consulta,
-                        "detalle": "",
-                    })
-                    anotar(fuente, coincidencias=1)
-                time.sleep(1.2)
+                    if ap["titular_debe_contener"] and not contiene_alguna(limpio[0], ap["titular_debe_contener"]):
+                        anotar(medio["nombre"], descartadas_por_titular=1)
+                        continue
+                    salida.append(noticia(*limpio, e, medio, ap["nombre"], consulta))
     return salida
 
 

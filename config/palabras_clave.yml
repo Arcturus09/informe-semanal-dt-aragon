@@ -200,12 +200,6 @@ medios:
     # EFE es nacional: en vez de las búsquedas de cada apartado, se piden todos
     # sus titulares que mencionen Aragón y se reparten por apartados según
     # las palabras de "titular_debe_contener" de cada apartado.
-    feeds_directos:          # canales RSS propios de EFE (si responden, se usan además)
-      - 'https://efe.com/espana/aragon/feed/'
-      - 'https://efe.com/aragon/feed/'
-      - 'https://efe.com/economia/feed/'
-      - 'https://efe.com/espana/feed/'
-      - 'https://efe.com/feed/'
     consultas_propias:
       - 'intitle:Aragón'
       - 'intitle:Zaragoza'

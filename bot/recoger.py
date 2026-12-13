@@ -202,19 +202,32 @@ def noticia(titulo, fecha, e, medio, apartado, motivo) -> dict:
 def recoger_prensa(dias: int, cfg: dict) -> list[dict]:
     salida = []
     # Medios con consultas propias (EFE): se leen sus titulares y se reparten por apartados
+    limite = (hoy() - timedelta(days=max(dias, 1))).isoformat()
     for medio in [m for m in cfg["medios"] if m.get("consultas_propias")]:
+        entradas = []
+        for url in medio.get("feeds_directos") or []:
+            try:
+                r = obtener(url)
+                f = feedparser.parse(r.content) if r.ok else None
+                n = len(f.entries) if f else 0
+                anotar(medio["nombre"], **{f"feed {url}": f"HTTP {r.status_code}, {n} entradas"})
+                if f:
+                    entradas += f.entries
+            except Exception as ex:  # noqa: BLE001
+                anotar(medio["nombre"], **{f"feed {url}": f"error {type(ex).__name__}"})
         for consulta in medio["consultas_propias"]:
-            for e in leer_feed(consulta, medio, dias):
-                limpio = limpiar_entrada(e, cfg, medio)
-                if not limpio:
-                    continue
-                for ap in cfg["apartados"]:
-                    termino = ap["titular_debe_contener"] and contiene_alguna(limpio[0], ap["titular_debe_contener"])
-                    if termino:
-                        salida.append(noticia(*limpio, e, medio, ap["nombre"], termino))
-                        break
-                else:
-                    anotar(medio["nombre"], descartadas_por_titular=1)
+            entradas += leer_feed(consulta, medio, dias)
+        for e in entradas:
+            limpio = limpiar_entrada(e, cfg, medio)
+            if not limpio or limpio[1] < limite:
+                continue
+            for ap in cfg["apartados"]:
+                termino = ap["titular_debe_contener"] and contiene_alguna(limpio[0], ap["titular_debe_contener"])
+                if termino:
+                    salida.append(noticia(*limpio, e, medio, ap["nombre"], termino))
+                    break
+            else:
+                anotar(medio["nombre"], descartadas_por_titular=1)
     # Resto de medios (Heraldo): búsquedas de cada apartado
     for ap in cfg["apartados"]:
         for consulta in ap["prensa"]:

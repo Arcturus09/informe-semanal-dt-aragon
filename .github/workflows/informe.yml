@@ -65,7 +65,7 @@ jobs:
         run: |
           case "${{ steps.plan.outputs.accion }}" in
             vista-previa*|informe-del-lunes) python -m bot.recoger --dias 8 ;;
-            lunes) python -m bot.recoger --dias 3 ;;
+            lunes) python -m bot.recoger --dias 8 ;;  # repasa la semana entera por si falló algún día
             *) python -m bot.recoger --dias 2 ;;
           esac
 

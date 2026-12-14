@@ -5,6 +5,9 @@ on:
     # Todos los días a las 04:20 UTC (05:20 en invierno / 06:20 en verano, hora de Madrid).
     # Recoge noticias a diario; los lunes, además, publica y envía el informe.
     - cron: "20 4 * * *"
+    # Respaldo de los lunes por si GitHub se salta la anterior (no duplica el envío).
+    - cron: "47 5 * * 1"
+    - cron: "17 7 * * 1"
   push:
     branches: [main]
     paths: ["config/**", "bot/**", ".github/workflows/**"]
@@ -71,7 +74,8 @@ jobs:
           case "${{ steps.plan.outputs.accion }}" in
             vista-previa) python -m bot.informe --borrador ;;
             vista-previa-y-correo) python -m bot.informe --borrador --enviar ;;
-            lunes|informe-del-lunes) python -m bot.informe --enviar ;;
+            lunes) python -m bot.informe --enviar ;;
+            informe-del-lunes) python -m bot.informe --enviar --forzar ;;
             *) echo "Día normal: solo recogida." ;;
           esac
 

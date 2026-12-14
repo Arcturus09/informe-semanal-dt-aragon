@@ -234,6 +234,7 @@ def main() -> int:
     a = argparse.ArgumentParser()
     a.add_argument("--borrador", action="store_true")
     a.add_argument("--enviar", action="store_true")
+    a.add_argument("--forzar", action="store_true", help="rehacer y reenviar aunque ya exista")
     args = a.parse_args()
     cfg = cargar_config()
     inicio, fin, fecha_inf = periodo(args.borrador)
@@ -245,6 +246,10 @@ def main() -> int:
     else:
         destino = WEB / "informes" / f"{fecha_inf.isoformat()}.html"
         url = URL_WEB + f"informes/{fecha_inf.isoformat()}.html"
+        if destino.exists() and not args.forzar:
+            # Ejecución de respaldo: el informe de esta semana ya se hizo y se envió.
+            print(f"El informe {destino.name} ya existe; no se repite ni se reenvía.")
+            return 0
     destino.write_text(html_informe(grupos, inicio, fin, fecha_inf, args.borrador), encoding="utf-8")
     (WEB / "index.html").write_text(html_indice(), encoding="utf-8")
     print(f"Informe escrito en {destino.relative_to(WEB.parent)} "

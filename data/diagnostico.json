@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-13T18:45:40+01:00",
+ "ejecucion": "2026-12-14T19:28:58+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -10,7 +10,6 @@
    "peticiones": 8,
    "errores": [],
    "coincidencias": 1,
-   "dias_sin_boletin": 5,
    "muestra_campos": [
     "CodigoMateria",
     "DOCN",
@@ -28,20 +27,21 @@
     "UrlBCOM",
     "UrlPdf"
    ],
-   "registros_leidos": 84
+   "registros_leidos": 117,
+   "dias_sin_boletin": 4
   },
   "Agencia EFE": {
    "peticiones": 5,
    "errores": [],
    "coincidencias": 0,
-   "descartadas_por_titular": 2
+   "descartadas_por_titular": 4
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
    "errores": [],
-   "coincidencias": 32,
-   "descartadas_por_titular": 177
+   "coincidencias": 31,
+   "descartadas_por_titular": 183
   }
  },
- "nuevas_guardadas": 0
+ "nuevas_guardadas": 4
 }

@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-14T19:33:25+01:00",
+ "ejecucion": "2026-12-14T21:53:53+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -40,7 +40,7 @@
    "peticiones": 25,
    "errores": [],
    "coincidencias": 31,
-   "descartadas_por_titular": 181
+   "descartadas_por_titular": 183
   }
  },
  "nuevas_guardadas": 0

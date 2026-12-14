@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-14T19:30:44+01:00",
+ "ejecucion": "2026-12-14T19:33:25+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -38,13 +38,9 @@
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
-   "errores": [
-    "internacionalización empresas aragonesas: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=internacionalizaci%C3%B3n+empresas+aragonesas+site%3Aheraldo.es+when%3A8d&hl=es&gl=ES&ceid=ES:es",
-    "\"pequeño comercio\" Zaragoza OR Huesca OR Teruel: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22peque%C3%B1o+comercio%22+Zaragoza+OR+Huesca+OR+Teruel+site%3Aheraldo.es+when%3A8d&hl=es&gl=ES&ceid=ES:es",
-    "\"CEOE Aragón\" OR \"CEPYME Aragón\": 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CEOE+Arag%C3%B3n%22+OR+%22CEPYME+Arag%C3%B3n%22+site%3Aheraldo.es+when%3A8d&hl=es&gl=ES&ceid=ES:es"
-   ],
-   "coincidencias": 27,
-   "descartadas_por_titular": 172
+   "errores": [],
+   "coincidencias": 31,
+   "descartadas_por_titular": 181
   }
  },
  "nuevas_guardadas": 0

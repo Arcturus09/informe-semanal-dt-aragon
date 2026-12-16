@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-16T01:22:54+01:00",
+ "ejecucion": "2026-12-16T16:24:38+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 2,
@@ -37,10 +37,12 @@
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
-   "errores": [],
-   "coincidencias": 7,
-   "descartadas_por_titular": 115
+   "errores": [
+    "asociación empresarial Aragón: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=asociaci%C3%B3n+empresarial+Arag%C3%B3n+site%3Aheraldo.es+when%3A2d&hl=es&gl=ES&ceid=ES:es"
+   ],
+   "coincidencias": 6,
+   "descartadas_por_titular": 37
   }
  },
- "nuevas_guardadas": 4
+ "nuevas_guardadas": 3
 }

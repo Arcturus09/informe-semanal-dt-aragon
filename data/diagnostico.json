@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-18T11:33:48+01:00",
+ "ejecucion": "2026-12-19T11:03:02+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 2,
@@ -9,7 +9,8 @@
   "BOA": {
    "peticiones": 2,
    "errores": [],
-   "coincidencias": 2,
+   "coincidencias": 0,
+   "dias_sin_boletin": 1,
    "muestra_campos": [
     "CodigoMateria",
     "DOCN",
@@ -27,22 +28,20 @@
     "UrlBCOM",
     "UrlPdf"
    ],
-   "registros_leidos": 84
+   "registros_leidos": 41
   },
   "Agencia EFE": {
    "peticiones": 5,
-   "errores": [
-    "intitle:aragonesa OR intitle:aragonés OR intitle:aragoneses OR intitle:aragonesas: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3Aaragonesa+OR+intitle%3Aaragon%C3%A9s+OR+intitle%3Aaragoneses+OR+intitle%3Aaragonesas+site%3Aefe.com+when%3A2d&hl=es&gl=ES&ceid=ES:es"
-   ],
+   "errores": [],
    "coincidencias": 0,
    "descartadas_por_titular": 1
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
    "errores": [],
-   "coincidencias": 7,
-   "descartadas_por_titular": 187
+   "coincidencias": 9,
+   "descartadas_por_titular": 118
   }
  },
- "nuevas_guardadas": 2
+ "nuevas_guardadas": 5
 }

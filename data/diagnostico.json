@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-21T12:49:58+01:00",
+ "ejecucion": "2026-12-21T14:32:48+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -38,10 +38,12 @@
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
-   "errores": [],
+   "errores": [
+    "internacionalización empresas aragonesas: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=internacionalizaci%C3%B3n+empresas+aragonesas+site%3Aheraldo.es+when%3A8d&hl=es&gl=ES&ceid=ES:es"
+   ],
    "coincidencias": 25,
-   "descartadas_por_titular": 218
+   "descartadas_por_titular": 219
   }
  },
- "nuevas_guardadas": 1
+ "nuevas_guardadas": 0
 }

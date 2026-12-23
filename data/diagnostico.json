@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-22T12:38:39+01:00",
+ "ejecucion": "2026-12-23T12:29:05+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 2,
@@ -27,20 +27,18 @@
     "UrlBCOM",
     "UrlPdf"
    ],
-   "registros_leidos": 68
+   "registros_leidos": 54
   },
   "Agencia EFE": {
    "peticiones": 5,
    "errores": [],
-   "coincidencias": 0
+   "coincidencias": 1
   },
   "Heraldo de Aragón": {
    "peticiones": 25,
-   "errores": [
-    "\"centro de datos\" Aragón: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22centro+de+datos%22+Arag%C3%B3n+site%3Aheraldo.es+when%3A2d&hl=es&gl=ES&ceid=ES:es"
-   ],
-   "coincidencias": 6,
-   "descartadas_por_titular": 113
+   "errores": [],
+   "coincidencias": 8,
+   "descartadas_por_titular": 111
   }
  },
  "nuevas_guardadas": 4

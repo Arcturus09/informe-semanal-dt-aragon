@@ -1,6 +1,7 @@
 """Utilidades compartidas: rutas, configuración, almacén de noticias y filtros."""
 from __future__ import annotations
 
+import html
 import json
 import re
 import unicodedata
@@ -77,19 +78,29 @@ def guardar_almacen(noticias: list[dict]) -> None:
 
 
 def clave_titulo(titulo: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", normalizar(titulo))[:90]
+    return re.sub(r"[^a-z0-9]", "", normalizar(html.unescape(titulo)))[:160]
 
 
 def fusionar(existentes: list[dict], nuevas: list[dict]) -> tuple[list[dict], int]:
-    vistos_url = {n["url"] for n in existentes}
-    vistos_tit = {clave_titulo(n["titulo"]) for n in existentes}
-    añadidas = 0
+    """Añade las nuevas sin repetir. La misma noticia en otro medio sí se guarda (se agrupa luego)."""
+    indice = {(n["fuente"], clave_titulo(n["titulo"])): n for n in existentes}
+    urls = {n["url"] for n in existentes}
+    anadidas = 0
     for n in nuevas:
-        kt = clave_titulo(n["titulo"])
-        if n["url"] in vistos_url or kt in vistos_tit:
+        clave = (n["fuente"], clave_titulo(n["titulo"]))
+        previa = indice.get(clave)
+        if previa is not None:
+            if not previa.get("entradilla") and n.get("entradilla"):
+                previa["entradilla"] = n["entradilla"]
+            if "news.google" in previa["url"] and "news.google" not in n["url"]:
+                previa["url"] = n["url"]
+            if n["fuente"] in ("BOE", "BOA"):
+                previa.update(titulo=n["titulo"], url=n["url"], apartado=n["apartado"])
+            continue
+        if n["url"] in urls and n["fuente"] not in ("BOE", "BOA"):
             continue
         existentes.append(n)
-        vistos_url.add(n["url"])
-        vistos_tit.add(kt)
-        añadidas += 1
-    return existentes, añadidas
+        indice[clave] = n
+        urls.add(n["url"])
+        anadidas += 1
+    return existentes, anadidas

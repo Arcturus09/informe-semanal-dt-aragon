@@ -1,28 +1,30 @@
-"""Recogida diaria: lee BOE, BOA y prensa (Heraldo, EFE) y guarda lo que encaja.
+"""Recogida: lee BOE, BOA y prensa, y guarda lo que puede interesar.
 
 Uso:  python -m bot.recoger [--dias N]
-      --dias  cuántos días hacia atrás revisar (por defecto 2, para cubrir
-              fines de semana o un día en que GitHub no ejecutara el bot).
+      python -m bot.recoger --desde 2026-12-14 --hasta 2026-12-20   (semanas pasadas)
 """
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
 import time
-from datetime import date, datetime, timedelta
-from urllib.parse import quote_plus
+import urllib.robotparser
+from datetime import date, datetime, timedelta, timezone
+from urllib.parse import quote, quote_plus, urlsplit, urlunsplit
 
 import feedparser
 import requests
 
-from bot.comun import (DIAGNOSTICO, MADRID, cargar_almacen, cargar_config,
-                       contiene_alguna, fusionar, guardar_almacen, hoy,
-                       normalizar)
+from bot.analisis import Analizador, cargar_intel
+from bot.comun import (DIAGNOSTICO, MADRID, cargar_almacen, cargar_config, clave_titulo,
+                       contiene_alguna, fusionar, guardar_almacen, hoy, normalizar)
 
-UA = {"User-Agent": "Mozilla/5.0 (informe-semanal-dt-aragon; bot de lectura de boletines publicos)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"}
 TIMEOUT = 40
+MAX_FICHAS = 150  # noticias por ejecución de las que se busca enlace original y entradilla
 diag: dict = {"ejecucion": datetime.now(MADRID).isoformat(timespec="seconds"), "fuentes": {}}
 
 
@@ -30,40 +32,57 @@ def anotar(fuente: str, **datos) -> None:
     d = diag["fuentes"].setdefault(fuente, {"peticiones": 0, "errores": [], "coincidencias": 0})
     for k, v in datos.items():
         if k == "error":
-            d["errores"].append(v)
-        elif isinstance(v, int) and k != "muestra_campos":
+            d["errores"].append(str(v)[:300])
+        elif isinstance(v, int):
             d[k] = d.get(k, 0) + v
         else:
             d[k] = v
 
 
 def obtener(url: str, **kw) -> requests.Response:
-    for intento in range(3):
+    """GET con reintentos si no hay conexión, el servidor falla o pide ir más despacio."""
+    cabeceras = {**UA, **kw.pop("headers", {})}
+    for espera in (10, 30, None):
         try:
-            r = requests.get(url, headers={**UA, **kw.pop("headers", {})}, timeout=TIMEOUT, **kw)
-            return r
+            r = requests.get(url, headers=cabeceras, timeout=TIMEOUT, **kw)
+            if r.status_code not in (429, 502, 503, 504) or espera is None:
+                return r
         except requests.RequestException:
-            if intento == 2:
+            if espera is None:
                 raise
-            time.sleep(4)
+        time.sleep(espera)
     raise RuntimeError("inalcanzable")
 
 
+def limpio(t) -> str:
+    """Quita etiquetas, códigos HTML (&quot;) y espacios sobrantes."""
+    t = html.unescape(html.unescape(str(t or "")))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).strip()
+
+
+def recortar(t: str, maximo: int = 280) -> str:
+    t = t.strip()
+    if len(t) <= maximo:
+        return t
+    return t[:maximo].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+
+
+# -------------------------------------------------------------- boletines
 def clasificar_boletin(titulo: str, fuente: str, cfg: dict) -> tuple[str, str] | None:
+    if contiene_alguna(titulo, cfg.get("boletines_descartar") or []):
+        return None
     for ap in cfg["apartados"]:
         if fuente not in ap["fuentes_boletin"] or not ap["boletines"]:
             continue
         termino = contiene_alguna(titulo, ap["boletines"])
-        if not termino:
+        if not termino or contiene_alguna(titulo, ap.get("titular_no_debe_contener") or []):
             continue
-        if fuente == "BOE" and ap.get("requiere_en_boe"):
-            if not contiene_alguna(titulo, ap["requiere_en_boe"]):
-                continue
+        if fuente == "BOE" and ap.get("requiere_en_boe") and not contiene_alguna(titulo, ap["requiere_en_boe"]):
+            continue
         return ap["nombre"], termino
     return None
 
 
-# ------------------------------------------------------------------ BOE
 def items_boe(nodo, departamento=""):
     """Recorre el sumario del BOE (listas y diccionarios anidados)."""
     if isinstance(nodo, list):
@@ -80,34 +99,27 @@ def items_boe(nodo, departamento=""):
 
 
 def recoger_boe(dia: date, cfg: dict) -> list[dict]:
-    url = f"https://www.boe.es/datosabiertos/api/boe/sumario/{dia:%Y%m%d}"
     anotar("BOE", peticiones=1)
-    r = obtener(url, headers={"Accept": "application/json"})
+    r = obtener(f"https://www.boe.es/datosabiertos/api/boe/sumario/{dia:%Y%m%d}",
+                headers={"Accept": "application/json"})
     if r.status_code == 404:
         return []  # domingos y festivos sin boletín
     r.raise_for_status()
-    datos = r.json().get("data", {}).get("sumario", {})
     salida = []
-    for item, dep in items_boe(datos):
-        titulo = re.sub(r"\s+", " ", str(item.get("titulo", ""))).strip()
+    for item, dep in items_boe(r.json().get("data", {}).get("sumario", {})):
+        titulo = limpio(item.get("titulo"))
         encaje = clasificar_boletin(titulo, "BOE", cfg)
         if not encaje:
             continue
-        enlace = item.get("url_html") or ""
+        enlace = item.get("url_html") or item.get("url_pdf") or ""
         if isinstance(enlace, dict):
             enlace = enlace.get("texto", "")
-        if not enlace:
-            pdf = item.get("url_pdf")
-            enlace = pdf.get("texto", "") if isinstance(pdf, dict) else (pdf or "")
-        salida.append({
-            "titulo": titulo, "url": enlace, "fecha": dia.isoformat(), "fuente": "BOE",
-            "apartado": encaje[0], "motivo": encaje[1], "detalle": dep,
-        })
+        salida.append({"titulo": titulo, "url": enlace, "fecha": dia.isoformat(), "fuente": "BOE",
+                       "apartado": encaje[0], "motivo": encaje[1], "detalle": dep})
     anotar("BOE", coincidencias=len(salida))
     return salida
 
 
-# ------------------------------------------------------------------ BOA
 BOA_URL = ("https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&OUTPUTMODE=JSON&BASE=BOLE"
            "&DOCS=1-1000&SEC=OPENDATABOAJSON&SORT=-PUBL&SEPARADOR=&@PUBL-GE={d}&@PUBL-LE={d}")
 
@@ -119,152 +131,256 @@ def campo(registro: dict, *pistas: str) -> str:
     return ""
 
 
+def primera_url(t: str) -> str:
+    """El BOA entrega varias direcciones pegadas: se toma la primera."""
+    m = re.search(r"https?://[^\s`´'\"<>]+", t or "")
+    return m.group(0) if m else ""
+
+
 def recoger_boa(dia: date, cfg: dict) -> list[dict]:
     anotar("BOA", peticiones=1)
     r = obtener(BOA_URL.format(d=f"{dia:%Y%m%d}"))
     r.raise_for_status()
-    texto = r.content.decode("utf-8", errors="replace")
-    if "�" in texto:
-        texto = r.content.decode("latin-1")
-    texto = texto.strip()
-    if not texto or texto in ("[]", "{}") or texto[0] not in "[{":
-        anotar("BOA", dias_sin_boletin=1)  # festivos y fines de semana: respuesta vacía
+    try:
+        t = r.content.decode("utf-8")
+    except UnicodeDecodeError:
+        t = r.content.decode("latin-1")
+    t = t.strip()
+    if not t or t in ("[]", "{}") or t[0] not in "[{":
+        anotar("BOA", dias_sin_boletin=1)
         return []
-    datos = json.loads(texto, strict=False)
-    registros = datos if isinstance(datos, list) else next(
-        (v for v in datos.values() if isinstance(v, list)), [])
-    if registros and "muestra_campos" not in diag["fuentes"].get("BOA", {}):
-        anotar("BOA", muestra_campos=sorted(registros[0].keys()))
+    datos = json.loads(t, strict=False)
+    registros = datos if isinstance(datos, list) else next((v for v in datos.values() if isinstance(v, list)), [])
     salida = []
     for reg in registros:
-        if not isinstance(reg, dict):
-            continue
-        titulo = re.sub(r"\s+", " ", campo(reg, "titu")).strip()
-        if not titulo:
-            continue
-        encaje = clasificar_boletin(titulo, "BOA", cfg)
+        titulo = limpio(campo(reg, "titu"))
+        encaje = clasificar_boletin(titulo, "BOA", cfg) if titulo else None
         if not encaje:
             continue
-        enlace = campo(reg, "urlpdf")
-        mlkob = "" if enlace else campo(reg, "mlkob")
-        if mlkob:
-            enlace = f"https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB={mlkob}"
-        if not enlace:
-            for v in reg.values():
-                if isinstance(v, str) and v.startswith("http"):
-                    enlace = v
-                    break
-        salida.append({
-            "titulo": titulo, "url": enlace or "https://www.boa.aragon.es/",
-            "fecha": dia.isoformat(), "fuente": "BOA",
-            "apartado": encaje[0], "motivo": encaje[1],
-            "detalle": campo(reg, "emisor", "organo", "departamento"),
-        })
+        enlace = primera_url(campo(reg, "urlpdf")) or next(
+            (primera_url(v) for v in reg.values() if isinstance(v, str) and "http" in v), "")
+        salida.append({"titulo": titulo, "url": enlace or "https://www.boa.aragon.es/",
+                       "fecha": dia.isoformat(), "fuente": "BOA", "apartado": encaje[0], "motivo": encaje[1],
+                       "detalle": limpio(campo(reg, "emisor", "organo", "departamento"))})
     anotar("BOA", coincidencias=len(salida), registros_leidos=len(registros))
     return salida
 
 
-# --------------------------------------------------------------- prensa
-def leer_feed(consulta: str, medio: dict, dias: int) -> list:
-    q = f"{consulta} site:{medio['dominio']} when:{max(dias, 1)}d"
-    url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=es&gl=ES&ceid=ES:es"
+# ----------------------------------------------------------------- prensa
+def fecha_de(e) -> str | None:
+    if not e.get("published_parsed"):
+        return None
+    return datetime(*e.published_parsed[:6], tzinfo=timezone.utc).astimezone(MADRID).date().isoformat()
+
+
+def sin_rastreo(url: str) -> str:
+    p = urlsplit(url)
+    return urlunsplit((p.scheme, p.netloc, p.path, "" if "utm_" in p.query else p.query, ""))
+
+
+def leer_rss(url: str, medio: dict) -> list:
     anotar(medio["nombre"], peticiones=1)
     try:
         r = obtener(url)
         r.raise_for_status()
         return feedparser.parse(r.content).entries
     except Exception as e:  # noqa: BLE001
-        anotar(medio["nombre"], error=f"{consulta}: {e}")
+        anotar(medio["nombre"], error=f"RSS {url}: {type(e).__name__}: {e}")
+        return []
+
+
+def leer_google(consulta: str, medio: dict, desde: date, hasta: date) -> list:
+    q = (f"{consulta} site:{medio['dominio']} after:{desde - timedelta(days=1)} "
+         f"before:{hasta + timedelta(days=1)}").strip()
+    anotar(medio["nombre"], peticiones=1)
+    try:
+        r = obtener(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=es&gl=ES&ceid=ES:es")
+        r.raise_for_status()
+        return feedparser.parse(r.content).entries
+    except Exception as e:  # noqa: BLE001
+        anotar(medio["nombre"], error=f"Google «{consulta[:60]}»: {type(e).__name__}")
         return []
     finally:
-        time.sleep(1.2)
+        time.sleep(2)
 
 
-def limpiar_entrada(e, cfg: dict, medio: dict) -> tuple[str, str] | None:
-    titulo = re.sub(r"\s+-\s+[^-]+$", "", e.get("title", "")).strip()
-    if not titulo or contiene_alguna(titulo, cfg["descartar_si_contiene"]):
-        return None
-    if any(normalizar(titulo).startswith(normalizar(x)) for x in cfg["descartar_si_empieza_por"]):
-        return None
-    if medio.get("titular_debe_contener") and not contiene_alguna(titulo, medio["titular_debe_contener"]):
-        anotar(medio["nombre"], descartadas_por_titular=1)
-        return None
-    fecha = date(*e.published_parsed[:3]).isoformat() if e.get("published_parsed") else hoy().isoformat()
-    return titulo, fecha
+def consultas_de_temas(intel: dict) -> list[str]:
+    """Convierte las palabras de «Posibles Intel» en búsquedas: lo que se añada allí se busca solo."""
+    terminos: list[str] = []
+    for clave in ("temas_estrategicos", "logistica_y_automocion", "empresa_y_exterior"):
+        for lista in intel[clave].values():
+            terminos += [t for t in lista if t not in terminos]
+    trozos = [terminos[i:i + 9] for i in range(0, len(terminos), 9)]
+    return ["(" + " OR ".join(f'"{t}"' for t in tr) + ") Aragón" for tr in trozos]
 
 
-def noticia(titulo, fecha, e, medio, apartado, motivo) -> dict:
-    anotar(medio["nombre"], coincidencias=1)
-    return {"titulo": titulo, "url": e.get("link", ""), "fecha": fecha, "fuente": medio["nombre"],
-            "apartado": apartado, "motivo": motivo, "detalle": ""}
+def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analizador) -> list[dict]:
+    salida: dict = {}
+    ini, fin = desde.isoformat(), hasta.isoformat()
+    reciente = hasta >= hoy() - timedelta(days=1)
+    dias = [desde + timedelta(days=i) for i in range((hasta - desde).days + 1)]
 
+    def guardar(e, medio, google: bool):
+        titulo = limpio(e.get("title"))
+        if google:
+            titulo = re.sub(r"\s+-\s+(?:EFE\s+-\s+)?[^-]+$", "", titulo).strip()
+        fecha = fecha_de(e)
+        if not titulo or not fecha or not ini <= fecha <= fin:
+            return
+        if any(normalizar(titulo).startswith(normalizar(x)) for x in cfg["descartar_si_empieza_por"]):
+            return
+        if contiene_alguna(titulo, cfg["descartar_si_contiene"]):
+            return
+        entradilla = "" if google else re.sub(r"\s*(?:The post|La entrada) .*$", "", limpio(e.get("summary")))
+        clave = (medio["nombre"], clave_titulo(titulo))
+        if clave in salida and (google or "news.google" not in salida[clave]["url"]):
+            return
+        salida[clave] = {"titulo": titulo, "url": sin_rastreo(e.get("link", "")), "fecha": fecha,
+                         "fuente": medio["nombre"], "entradilla": recortar(entradilla)}
 
-def recoger_prensa(dias: int, cfg: dict) -> list[dict]:
-    salida = []
-    # Medios con consultas propias (EFE): se leen sus titulares y se reparten por apartados
-    limite = (hoy() - timedelta(days=max(dias, 1))).isoformat()
-    for medio in [m for m in cfg["medios"] if m.get("consultas_propias")]:
-        entradas = []
-        for url in medio.get("feeds_directos") or []:
-            try:
-                r = obtener(url)
-                f = feedparser.parse(r.content) if r.ok else None
-                n = len(f.entries) if f else 0
-                anotar(medio["nombre"], **{f"feed {url}": f"HTTP {r.status_code}, {n} entradas"})
-                if f:
-                    entradas += f.entries
-            except Exception as ex:  # noqa: BLE001
-                anotar(medio["nombre"], **{f"feed {url}": f"error {type(ex).__name__}"})
-        for consulta in medio["consultas_propias"]:
-            entradas += leer_feed(consulta, medio, dias)
-        for e in entradas:
-            limpio = limpiar_entrada(e, cfg, medio)
-            if not limpio or limpio[1] < limite:
-                continue
+    for medio in cfg["medios"]:
+        rss = medio.get("rss") or []
+        if reciente:
+            for url in rss:
+                for e in leer_rss(url, medio):
+                    guardar(e, medio, False)
+        # El RSS solo guarda lo último: para días anteriores se completa con Google Noticias
+        if not rss or not reciente or len(dias) > 3 or medio.get("suscriptores"):
+            for d in dias:
+                for e in leer_google(medio.get("consulta_google", ""), medio, d, d):
+                    guardar(e, medio, True)
+        if medio.get("buscar_temas"):
+            for consulta in consultas_de_temas(intel):
+                for e in leer_google(consulta, medio, desde, hasta):
+                    guardar(e, medio, True)
+        if medio.get("buscar_apartados"):
             for ap in cfg["apartados"]:
-                termino = ap["titular_debe_contener"] and contiene_alguna(limpio[0], ap["titular_debe_contener"])
-                if termino:
-                    salida.append(noticia(*limpio, e, medio, ap["nombre"], termino))
-                    break
-            else:
-                anotar(medio["nombre"], descartadas_por_titular=1)
-    # Resto de medios (Heraldo): búsquedas de cada apartado
-    for ap in cfg["apartados"]:
-        for consulta in ap["prensa"]:
-            for medio in [m for m in cfg["medios"] if not m.get("consultas_propias")]:
-                for e in leer_feed(consulta, medio, dias):
-                    limpio = limpiar_entrada(e, cfg, medio)
-                    if not limpio:
-                        continue
-                    if ap["titular_debe_contener"] and not contiene_alguna(limpio[0], ap["titular_debe_contener"]):
-                        anotar(medio["nombre"], descartadas_por_titular=1)
-                        continue
-                    salida.append(noticia(*limpio, e, medio, ap["nombre"], consulta))
-    return salida
+                for consulta in ap["prensa"]:
+                    for e in leer_google(consulta, medio, desde, hasta):
+                        guardar(e, medio, True)
+    utiles = []
+    for (medio, _), n in salida.items():
+        anotar(medio, titulares_leidos=1)
+        if an.interesa(n):
+            anotar(medio, coincidencias=1)
+            utiles.append(n)
+    return utiles
 
 
-# ----------------------------------------------------------------- main
+# ---------------------------------- enlace original y entradilla de cada noticia
+def enlace_original(url: str) -> str:
+    """Google Noticias da un enlace propio; aquí se obtiene la dirección del medio."""
+    m = re.search(r"/articles/([^/?]+)", url)
+    if "news.google." not in url or not m:
+        return url
+    try:
+        r = obtener(f"https://news.google.com/rss/articles/{m.group(1)}")
+        firma = re.search(r'data-n-a-sg="([^"]+)"', r.text)
+        sello = re.search(r'data-n-a-ts="([^"]+)"', r.text)
+        if not firma or not sello:
+            return url
+        interior = json.dumps(["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None,
+                                               None, None, None, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0,
+                                              None, 0], m.group(1), int(sello.group(1)), firma.group(1)])
+        cuerpo = "f.req=" + quote(json.dumps([[["Fbv4je", interior]]]))
+        r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=cuerpo, timeout=TIMEOUT,
+                          headers={**UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        bloque = json.loads(r.text.split("\n\n", 1)[1])
+        hallado = json.loads(bloque[0][2])[1]
+        return sin_rastreo(hallado) if str(hallado).startswith("http") else url
+    except Exception:  # noqa: BLE001
+        return url
+
+
+_robots: dict = {}
+
+
+def permitido(url: str) -> bool:
+    """Respeta el robots.txt de cada medio."""
+    p = urlsplit(url)
+    if p.netloc not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            r = obtener(f"{p.scheme}://{p.netloc}/robots.txt")
+            rp.parse(r.text.splitlines() if r.ok else [])
+        except Exception:  # noqa: BLE001
+            rp.parse(["User-agent: *", "Disallow: /"])
+        _robots[p.netloc] = rp
+    return _robots[p.netloc].can_fetch("lector-rss", url)
+
+
+def entradilla_publica(url: str) -> str:
+    """La descripción que el propio medio publica para buscadores y redes."""
+    try:
+        if not permitido(url):
+            return ""
+        r = obtener(url)
+        if not r.ok:
+            return ""
+        if "charset" not in r.headers.get("Content-Type", ""):
+            r.encoding = "utf-8"
+        for etiqueta in re.findall(r"<meta[^>]+>", r.text[:200000]):
+            if re.search(r'(?:property|name)=["\'](?:og:description|description)["\']', etiqueta):
+                m = re.search(r'content="([^"]*)"', etiqueta) or re.search(r"content='([^']*)'", etiqueta)
+                if m and len(m.group(1)) > 40:
+                    return recortar(limpio(m.group(1)))
+    except Exception:  # noqa: BLE001
+        pass
+    return ""
+
+
+def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int) -> None:
+    medios = {m["nombre"]: m for m in cfg["medios"]}
+    pendientes = [n for n in noticias if n["fuente"] in medios and not n.get("ficha")
+                  and ("news.google" in n["url"] or not n.get("entradilla"))]
+    pendientes.sort(key=lambda n: (n["fecha"][:7], an.puntuar(n)[0]), reverse=True)
+    hechas = 0
+    for n in pendientes[:maximo]:
+        if "news.google" in n["url"]:
+            n["url"] = enlace_original(n["url"])
+            time.sleep(1)
+        if "news.google" in n["url"]:
+            continue
+        if not n.get("entradilla") and not medios[n["fuente"]].get("solo_titulares"):
+            n["entradilla"] = entradilla_publica(n["url"])
+            time.sleep(0.5)
+        n["ficha"] = True
+        hechas += 1
+    diag["fichas"] = {"pendientes": len(pendientes), "completadas": hechas}
+
+
+# ------------------------------------------------------------------- main
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--dias", type=int, default=2)
-    args = p.parse_args()
-    cfg = cargar_config()
+    p.add_argument("--desde", type=date.fromisoformat)
+    p.add_argument("--hasta", type=date.fromisoformat)
+    p.add_argument("--max-fichas", type=int, default=MAX_FICHAS)
+    a = p.parse_args()
+    hasta = a.hasta or hoy()
+    desde = a.desde or hasta - timedelta(days=a.dias - 1)
+    cfg, intel = cargar_config(), cargar_intel()
+    an = Analizador(intel, cfg)
     nuevas: list[dict] = []
-    for i in range(args.dias):
-        dia = hoy() - timedelta(days=i)
+    for i in range((hasta - desde).days + 1):
+        dia = desde + timedelta(days=i)
         for nombre, funcion in (("BOE", recoger_boe), ("BOA", recoger_boa)):
             try:
                 nuevas += funcion(dia, cfg)
             except Exception as e:  # noqa: BLE001
-                anotar(nombre, error=f"{dia}: {type(e).__name__}: {e}"[:300])
-    nuevas += recoger_prensa(args.dias, cfg)
+                anotar(nombre, error=f"{dia}: {type(e).__name__}: {e}")
+    nuevas += recoger_prensa(desde, hasta, cfg, intel, an)
 
     ahora = datetime.now(MADRID).isoformat(timespec="seconds")
     for n in nuevas:
         n["recogido"] = ahora
-    almacen, añadidas = fusionar(cargar_almacen(), nuevas)
+    almacen, anadidas = fusionar(cargar_almacen(), nuevas)
+    completar(almacen, cfg, an, a.max_fichas)
     guardar_almacen(almacen)
-    diag["nuevas_guardadas"] = añadidas
+    diag["nuevas_guardadas"] = anadidas
+    for f in diag["fuentes"].values():
+        f["estado"] = ("caida" if f["peticiones"] and len(f["errores"]) >= f["peticiones"]
+                       else "parcial" if f["errores"] else "bien")
     DIAGNOSTICO.write_text(json.dumps(diag, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(diag, ensure_ascii=False, indent=1))
     return 0

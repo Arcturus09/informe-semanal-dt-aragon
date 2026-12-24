@@ -1,0 +1,304 @@
+# =====================================================================
+#  POSIBLES INTEL: PUNTOS Y PALABRAS
+#  Cada noticia suma puntos según las pistas que contiene. Si llega al
+#  mínimo, entra en "Posibles Intel". Se edita desde la web de GitHub
+#  (icono del lápiz).
+#
+#  CÓMO SE ESCRIBEN LAS PALABRAS
+#   - Una por línea, con "- " delante y entre comillas simples.
+#   - Cuentan como palabra completa, en singular y plural, y dan igual
+#     las mayúsculas y las tildes.
+#   - Con un asterisco al final vale cualquier terminación:
+#     'inaugur*' sirve para inaugura, inaugurará, inauguración...
+#   - Lo que va detrás de "#" es un comentario.
+# =====================================================================
+
+minimo_para_entrar: 4
+maximo_de_noticias: 10
+
+puntos:
+  tema_estrategico: 3
+  empresa_o_exterior: 2
+  hecho_concreto: 2
+  logistica_o_automocion: 1
+  cifra: 1                    # euros o empleos (se detecta solo)
+  politica_sin_hecho: -3
+  deportes_sucesos_ocio: -3
+
+# Estas palabras solo cuentan escritas EN MAYÚSCULAS (PLAZA sí, "plaza" no)
+solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA']
+
+# Estas solo cuentan si el titular o la entradilla llevan además otro
+# término económico o una referencia a Aragón
+ambiguas: ['mina', 'cobre', 'filial', 'Microsoft']
+
+# --------------------------------------------------- TEMAS ESTRATÉGICOS
+temas_estrategicos:
+  "Centros de datos":
+    - 'centro de datos'
+    - 'data center'
+    - 'región cloud'
+    - 'Amazon Web Services'
+    - 'AWS'
+    - 'Microsoft'
+    - 'Blackstone'
+    - 'QTS'
+    - 'ACS DC Infra'
+  "Materias primas":
+    - 'materia prima crítica'
+    - 'materia prima fundamental'
+    - 'materia prima estratégica'
+    - 'litio'
+    - 'tierra rara'
+    - 'wolframio'
+    - 'cobre'
+    - 'cobalto'
+    - 'níquel'
+    - 'grafito'
+    - 'manganeso'
+    - 'magnesio'
+    - 'silicio'
+    - 'feldespato'
+    - 'fluorita'
+    - 'mina'
+    - 'minería'
+    - 'permiso de investigación minera'
+    - 'concesión de explotación'
+    - 'reciclaje de baterías'
+  "Semiconductores":
+    - 'semiconductor'
+    - 'microchip'
+    - 'oblea'
+    - 'Diamond Foundry'
+  "Energía":
+    - 'fotovoltaica'
+    - 'fotovoltaico'
+    - 'energía solar'
+    - 'panel solar'
+    - 'subestación'
+    - 'red eléctrica'
+    - 'planificación eléctrica'
+    - 'almacenamiento energético'
+    - 'hidrógeno'
+    # Renovables en general (añadido para que entre el Clúster del Maestrazgo)
+    - 'renovable'
+    - 'eólico'
+    - 'eólica'
+    - 'aerogenerador'
+    - 'Clúster del Maestrazgo'
+    - 'Clúster Maestrazgo'
+
+# ----------------------------------------------- LOGÍSTICA Y AUTOMOCIÓN
+logistica_y_automocion:
+  "Logística":
+    - 'plataforma logística'
+    - 'centro logístico'
+    - 'PLAZA'
+    - 'Platea'
+    - 'PLHUS'
+    - 'Terminal Marítima de Zaragoza'
+    - 'terminal ferroviaria'
+    - 'autopista ferroviaria'
+    - 'Canfranc'
+    - 'corredor Cantábrico-Mediterráneo'
+  "Automoción":
+    - 'gigafactoría'
+    - 'CATL'
+    - 'Contemporary Star Energy'
+    - 'Stellantis'
+    - 'Leapmotor'
+    - 'BYD'
+    - 'Figueruelas'
+    - 'automoción'
+
+# --------------------------------------------------- EMPRESA Y EXTERIOR
+empresa_y_exterior:
+  # Empresas extranjeras: el titular no suele decir que lo son, así que
+  # hay que apuntarlas aquí. Añade las que quieras.
+  "Empresa extranjera":
+    - 'BYD'
+    - 'CATL'
+    - 'Contemporary Star Energy'
+    - 'Leapmotor'
+    - 'Stellantis'
+    - 'Sphere España'
+    - 'Grupo Sphere'
+    - 'Microsoft'
+    - 'Amazon'
+    - 'Amazon Web Services'
+    - 'AWS'
+    - 'Blackstone'
+    - 'QTS'
+    - 'Diamond Foundry'
+    - 'BSH'
+    - 'Schindler'
+    - 'Lear'
+    - 'Advent'
+    - 'multinacional'
+    - 'inversión extranjera'
+    - 'filial'
+    - 'grupo chino'
+    - 'empresa china'
+    - 'inversión china'
+    - 'grupo alemán'
+    - 'grupo francés'
+    - 'grupo italiano'
+    - 'grupo estadounidense'
+    - 'fondo estadounidense'
+    - 'fondo británico'
+  "Comercio exterior":
+    - 'exportación'
+    - 'importación'
+    - 'arancel'
+    - 'misión comercial'
+    - 'internacionalización'
+
+# ------------------------------------------------------- HECHO CONCRETO
+hechos_concretos:
+  - 'inviert*'
+  - 'invert*'
+  - 'inversión de'
+  - 'inaugur*'
+  - 'adquier*'
+  - 'adquisición'
+  - 'compra'
+  - 'comprará'
+  - 'firma'
+  - 'firman'
+  - 'firmará'
+  - 'amplía'
+  - 'ampliará'
+  - 'ampliación'
+  - 'abre'
+  - 'abren'
+  - 'abrirá'
+  - 'apertura'
+  - 'cierra'
+  - 'cerrará'
+  - 'cierre'
+  - 'autoriza*'
+  - 'aprueba'
+  - 'aprueban'
+  - 'aprobó'
+  - 'aprobar'
+  - 'aprobación'
+  - 'paraliza*'
+  - 'ERE'
+  - 'ERTE'
+  # Cuentan como hecho aunque la empresa solo lo esté estudiando
+  - 'nueva fábrica'
+  - 'nueva planta'
+
+# --------------------------------------------------------------- RESTAN
+politica:
+  - 'PSOE'
+  - 'PP'
+  - 'Vox'
+  - 'IU'
+  - 'CHA'
+  - 'Podemos'
+  - 'Sumar'
+  - 'Teruel Existe'
+  - 'Aragón-Teruel Existe'
+  - 'partido'
+  - 'oposición'
+  - 'alcalde'
+  - 'diputado'
+  - 'pleno'
+  - 'elecciones'
+  - 'moción'
+  - 'Azcón'
+  - 'Vaquero'
+  - 'Pilar Alegría'
+
+# Si el TITULAR contiene algo de esto, resta puntos aquí y además la
+# noticia NO sale en ningún otro apartado del informe.
+deportes_sucesos_ocio:
+  # Deportes
+  - 'fútbol'
+  - 'baloncesto'
+  - 'balonmano'
+  - 'Real Zaragoza'
+  - 'SD Huesca'
+  - 'Casademont'
+  - 'montañismo'
+  - 'montañero'
+  - 'esquí'
+  - 'maratón'
+  - 'atletismo'
+  - 'ciclista'
+  - 'deportivo'
+  - 'deportiva'
+  # Navidad, sorteos y ocio
+  - 'sorteo'
+  - 'sortea*'
+  - 'cesta de Navidad'
+  - 'lotería'
+  - 'villancico'
+  - 'cabalgata'
+  - 'Papá Noel'
+  - 'Nochebuena'
+  - 'Nochevieja'
+  - 'concierto'
+  - 'festival'
+  - 'horóscopo'
+  - 'receta'
+  - 'escapada'
+  # Sucesos
+  - 'accidente'
+  - 'incendio'
+  - 'fallece*'
+  - 'muere*'
+  - 'herido'
+  - 'atropell*'
+  - 'apuñala*'
+  - 'agresión'
+  - 'robo'
+  - 'vandal*'
+  - 'policial'
+
+# ------------------------------------------------- REFERENCIAS A ARAGÓN
+# Heraldo, EFE y elEconomista también publican noticias de fuera. Solo
+# entran las que mencionan algo de esta lista.
+referencias_aragon:
+  - 'Aragón'
+  - 'aragonés'
+  - 'aragonesa'
+  - 'Zaragoza'
+  - 'zaragozano'
+  - 'zaragozana'
+  - 'Huesca'
+  - 'oscense'
+  - 'Teruel'
+  - 'turolense'
+  - 'Maestrazgo'
+  - 'Figueruelas'
+  - 'Calatayud'
+  - 'Alcañiz'
+  - 'Barbastro'
+  - 'Monzón'
+  - 'Ejea'
+  - 'Épila'
+  - 'Utebo'
+  - 'Cuarte de Huerva'
+  - 'Villanueva de Gállego'
+  - 'La Puebla de Alfindén'
+  - 'Sabiñánigo'
+  - 'Canfranc'
+  - 'Platea'
+  - 'PLHUS'
+  - 'Walqa'
+  - 'Sphere España'
+  - 'Saica'
+  - 'Pikolin'
+  - 'Ibercaja'
+  - 'Forestalia'
+
+# ------------------------------------------------------ ASUNTOS A AGRUPAR
+# El bot agrupa solo las noticias parecidas. Si un asunto largo sigue
+# saliendo repetido, apúntalo aquí: todas las que contengan alguna de sus
+# palabras saldrán como una sola.
+asuntos:
+  "Clúster del Maestrazgo": ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'clúster eólico del Maestrazgo']
+  "Microsoft en Aragón": ['Región Microsoft']
+  "BYD en Aragón": ['BYD']

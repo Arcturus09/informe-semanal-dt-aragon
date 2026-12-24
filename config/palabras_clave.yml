@@ -27,6 +27,7 @@
 apartados:
 
   - nombre: "Empresas aragonesas e inversión extranjera"
+    prioridad: 6
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'invers'
       - 'invert'
@@ -53,6 +54,7 @@ apartados:
     boletines: []
 
   - nombre: "Comercio exterior"
+    prioridad: 4
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'export'
       - 'import'
@@ -75,6 +77,7 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Comercio interior y minorista"
+    prioridad: 5
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'comercio'
       - 'comerciante'
@@ -104,6 +107,7 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Aragón Exterior y Cámaras de Comercio"
+    prioridad: 1            # orden en que se prueba cada noticia (1 = primero)
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'Aragón Exterior'
       - 'AREX'
@@ -123,6 +127,7 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Planes de Interés General de Aragón (PIGA)"
+    prioridad: 2
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'interés general'
       - 'PIGA'
@@ -137,15 +142,16 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Federaciones, asociaciones y clústeres"
+    prioridad: 3
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'clúster'
       - 'cluster'
-      - 'federación'
-      - 'confederación'
+      - 'federación de empresari'
+      - 'federación empresarial'
+      - 'confederación de empresari'
       - 'asociación empresarial'
       - 'asociación de empresari'
       - 'asociación de comerciantes'
-      - 'asociacionismo'
       - 'CEOE'
       - 'CEPYME'
       - 'patronal'
@@ -158,6 +164,10 @@ apartados:
       - 'ZINNAE'
       - 'IDiA'
       - 'Zepyme'
+    titular_no_debe_contener:   # si aparece alguna, no va en este apartado
+      - 'Maestrazgo'            # es un proyecto eólico, no un clúster de empresas
+      - 'Montañismo'
+      - 'Municipios'
     prensa:
       - 'clúster Aragón'
       - '"CEOE Aragón" OR "CEPYME Aragón"'
@@ -168,7 +178,6 @@ apartados:
       - 'clúster'
       - 'cluster'
       - 'federación de empresari'
-      - 'federación aragonesa'
       - 'asociación de empresari'
       - 'asociación empresarial'
       - 'asociación de comerciantes'
@@ -182,7 +191,35 @@ apartados:
       - 'Huesca'
       - 'Teruel'
 
+  - nombre: "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)"
+    prioridad: 8
+    prensa: []
+    boletines:
+      - 'autorización ambiental integrada'
+      - 'impacto ambiental'
+      - 'autorización administrativa previa'
+      - 'autorización administrativa de construcción'
+      - 'permiso de investigación'
+      - 'permisos de investigación'
+      - 'concesión de explotación'
+      - 'concesión directa de explotación'
+      - 'derechos mineros'
+      - 'derecho minero'
+      - 'incentivos regionales'
+      - 'inversiones empresariales'
+      - 'grandes inversiones'
+      - 'proyectos de inversión'
+      - 'ayudas a la inversión'
+      - 'ayudas a la industria'
+    fuentes_boletin: [BOA, BOE]
+    requiere_en_boe:
+      - 'Aragón'
+      - 'Zaragoza'
+      - 'Huesca'
+      - 'Teruel'
+
   - nombre: "ICEX en el BOE"
+    prioridad: 7
     prensa: []
     boletines:
       - 'ICEX'
@@ -190,30 +227,58 @@ apartados:
     fuentes_boletin: [BOE]
 
 # ---------------------------------------------------------------------
+# BOA y BOE: si el título contiene alguna, se descarta (granjas)
+# ---------------------------------------------------------------------
+boletines_descartar:
+  - 'porcin'
+  - 'ganader'
+  - 'avícola'
+  - 'cunícola'
+  - 'granja'
+  - 'cebo'
+  - 'vacuno'
+  - 'ovino'
+  - 'pollos'
+  - 'gallinas'
+  - 'broilers'
+  - 'purines'
+
+# ---------------------------------------------------------------------
 # MEDIOS DE PRENSA en los que se busca (dominio web y nombre visible)
 # ---------------------------------------------------------------------
+# es_aragones:      todo lo que publica se considera de Aragón
+# suscriptores:     sus enlaces salen marcados como "(suscriptores)"
+# solo_titulares:   no permite entrar en su web; solo se usa su titular
+# buscar_temas:     busca además las palabras de posibles_intel.yml
+# buscar_apartados: busca además las líneas "prensa" de cada apartado
 medios:
-  - dominio: heraldo.es
-    nombre: Heraldo de Aragón
-  - dominio: efe.com
-    nombre: Agencia EFE
-    # EFE es nacional: en vez de las búsquedas de cada apartado, se piden todos
-    # sus titulares que mencionen Aragón y se reparten por apartados según
-    # las palabras de "titular_debe_contener" de cada apartado.
-    consultas_propias:
-      - 'intitle:Aragón'
-      - 'intitle:Zaragoza'
-      - 'intitle:Huesca'
-      - 'intitle:Teruel'
-      - 'intitle:aragonesa OR intitle:aragonés OR intitle:aragoneses OR intitle:aragonesas'
-    titular_debe_contener:
-      - 'Aragón'
-      - 'aragonés'
-      - 'aragonesa'
-      - 'aragoneses'
-      - 'Zaragoza'
-      - 'Huesca'
-      - 'Teruel'
+  - nombre: Heraldo de Aragón
+    dominio: heraldo.es
+    rss: ['https://www.heraldo.es/rss/', 'https://www.heraldo.es/rss/aragon/']
+    suscriptores: true
+    buscar_temas: true
+    buscar_apartados: true
+  - nombre: Aragón Hoy
+    dominio: aragonhoy.es
+    rss: ['https://www.aragonhoy.es/rss/', 'https://www.aragonhoy.es/rss.xml']
+    es_aragones: true
+  - nombre: Go Aragón
+    dominio: goaragon.es
+    rss: ['https://www.goaragon.es/feed/']
+    es_aragones: true
+  - nombre: Aragón Digital
+    dominio: aragondigital.es
+    rss: ['https://www.aragondigital.es/rss/']
+    es_aragones: true
+  - nombre: elEconomista
+    dominio: eleconomista.es
+    consulta_google: 'Aragón'
+    solo_titulares: true
+    buscar_temas: true
+  - nombre: Agencia EFE
+    dominio: efe.com
+    consulta_google: 'Aragón'
+    buscar_temas: true
 
 # ---------------------------------------------------------------------
 # PALABRAS QUE DESCARTAN una noticia de prensa aunque haya coincidido

@@ -1,13 +1,22 @@
-name: Sonda
-on: {push: {branches: [mejoras], paths: ["sonda/**"]}}
-permissions: {contents: read}
+name: Prueba de semanas pasadas
+on: {push: {branches: [mejoras], paths: ["prueba.txt"]}}
+permissions: {contents: write}
 jobs:
   s:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
+    env: {TZ: Europe/Madrid}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt
-      - run: python sonda/sonda.py
+      - run: |
+          while read -r d h; do
+            python -m bot.recoger --desde "$d" --hasta "$h" --max-fichas 260
+            cp data/diagnostico.json "data/diagnostico-$h.json"
+          done < prueba.txt
+      - run: |
+          git config user.name "bot-informe"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data && git commit -qm "Datos de prueba" && git push -q origin HEAD:mejoras

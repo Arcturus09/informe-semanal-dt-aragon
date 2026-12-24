@@ -942,8 +942,8 @@
   "ficha": true
  },
  {
-  "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, de la Directora General de Energía y Minas, por la que se otorga la autorización administrativa previa y autorización de construcción del módulo de almacenamiento de la instalación híbrida \"Cartujos 3\" en el término municipal de Zaragoza.",
-  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478941421212",
+  "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, de la Directora General de Energía y Minas, por la que se otorga la autorización administrativa previa y autorización de construcción del módulo de almacenamiento de la instalación híbrida \"Cartujos 2\" en el término municipal de Zaragoza.",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478477551212",
   "fecha": "2026-12-14",
   "fuente": "BOA",
   "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
@@ -1060,8 +1060,8 @@
   "ficha": true
  },
  {
-  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se pone en público conocimiento la tramitación del procedimiento administrativo de evaluación de impacto ambiental simplificada del proyecto de ramal de conexión y red de distribución de gas natural, para suministro en centro logístico agroalimentario, en el término municipal de Villamayor de Gállego (Zaragoza). (Número de Expediente: INAGA 500201/01/2026/09553).",
-  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478945461313",
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se pone en público conocimiento la tramitación del procedimiento administrativo de evaluación de impacto ambiental simplificada para el proyecto de instalación industrial para almacenamiento, procesado y envasado de productos vegetales en el término municipal de Teruel (Teruel). (Número de Expediente: INAGA 500301/01/2026/04671).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478483611414",
   "fecha": "2026-12-14",
   "fuente": "BOA",
   "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
@@ -1088,5 +1088,757 @@
   "motivo": "impacto ambiental",
   "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
   "recogido": "2026-12-24T14:04:15+01:00"
+ },
+ {
+  "titulo": "MotorLand Aragón oferta empleo en Alcañiz a 33 empresas",
+  "url": "https://www.goaragon.es/noticias-aragon-espana-motorland-aragon-feria-empleo-comisario-pista-automovilismo/",
+  "fecha": "2026-12-13",
+  "fuente": "Go Aragón",
+  "entradilla": "MotorLand Aragón participó en la VI Feria de Empleo del Bajo Aragón para presentar su oferta laboral enfocada en perfiles técnicos y auxiliares, especialmente comisarios de pista. Además, realizó un sorteo para matrículas gratuitas del curso oficial de comisario, beneficiando a…",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "La calle de Don Jaime I en Zaragoza, entre tiendas centenarias y negocios que preparan su cierre: \"Ha cambiado todo mucho\"",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/13/calle-don-jaime-i-zaragoza-entre-tiendas-centenarias-negocios-que-preparan-su-cierre-ha-cambiado-todo-mucho-2076722.html",
+  "fecha": "2026-12-13",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Los establecimientos de toda la vida conviven con nuevas propuestas mientras las franquicias se cuelan también en la vía.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "AREX abre nuevas oportunidades de negocio internacional para la industria aragonesa",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/arex-abre-nuevas-oportunidades-negocio-internacional-industria-aragonesa-107363",
+  "fecha": "2026-12-13",
+  "fuente": "Aragón Hoy",
+  "entradilla": "La sociedad pública ha facilitado el contacto de empresas aragonesas con más de 50 grandes grupos industriales internacionales, impulsando cientos de reuniones comerciales que ya se han traducido en varios acuerdos empresariales. | Economía, Competitividad y Empleo | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Zaragoza prepara nuevas ayudas a autónomos y comercios y recupera Volveremos en 2027",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/zaragoza-prepara-nuevas-ayudas-autonomos-pequenos-comercios-confirma-regreso-volveremos-2027/202612121024531027740.html",
+  "fecha": "2026-12-12",
+  "fuente": "Aragón Digital",
+  "entradilla": "El proyecto de presupuestos municipales reserva 2,66 millones de euros para apoyar a autónomos, pymes y emprendedores y otros 4,5 millones para incentivar la...",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Zaragoza destina 4,5 millones de euros para el programa Volveremos y ayudas a los comercios en obras en 2027",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/12/zaragoza-destinara-ayudas-autonomos-volveremos-obras2076618-2076618.html",
+  "fecha": "2026-12-12",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El Ayuntamiento reserva 2,6 millones de euros del presupuesto a ayudas a autónomos y pymes y 500.000 a nuevos emprendedores.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Una multinacional farmacéutica estudia ampliar y modernizar su planta de Utebo",
+  "url": "https://www.aragondigital.es/articulo/economia/multinacional-farmaceutica-estudia-ampliar-modernizar-planta-utebo/202612131100001027747.html",
+  "fecha": "2026-12-12",
+  "fuente": "Aragón Digital",
+  "entradilla": "La compañía refuerza así su compromiso con una planta que acumula más de cuatro décadas de actividad y genera unos 150 empleos directos",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Un pueblo de Teruel invierte el beneficio de las renovables en una piscina climatizada: \"Tenemos excedente de dinero\"",
+  "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/12/un-pueblo-teruel-invierte-beneficio-las-renovables-una-piscina-climatizada-tenemos-excedente-dinero-2076706.html",
+  "fecha": "2026-12-12",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La instalación contará con un cerramiento telescópico motorizado y, en un futuro, calentará el agua con placas solares",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "San Esteban de Litera amplía a 12 su oferta de viviendas municipales de alquiler asequible",
+  "url": "https://www.aragondigital.es/articulo/huesca/san-esteban-litera-amplia-12-oferta-viviendas-municipales-alquiler-asequible/202612121057591027745.html",
+  "fecha": "2026-12-12",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Consistorio ha entregado las llaves de las siete nuevas viviendas públicas de Casa Galán, un edificio de nueva construcción situado en la calle Mayor...",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Rasalas, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Rasalas, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163",
+  "fecha": "2026-12-12",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Merak, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Merak, de 42 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162",
+  "fecha": "2026-12-12",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 1 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con Promotora d’Exportacions Catalanes, SA, para la organización de una extensión de misión inversa de compradores y/o prescriptores de opinión del sector agroalimentario a celebrar en Cataluña.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26166",
+  "fecha": "2026-12-12",
+  "fuente": "BOE",
+  "apartado": "ICEX en el BOE",
+  "motivo": "ICEX",
+  "detalle": "Convenios",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Bunbury vuelve a casa: el zaragozano cierra su etapa \"mutante\" de forma pletórica en el Príncipe Felipe",
+  "url": "https://www.aragondigital.es/articulo/cultura/bunbury-vuelve-casa-zaragozano-cierra-etapa-mutante-forma-pletorica-principe-felipe/202612121000021027535.html",
+  "fecha": "2026-12-12",
+  "fuente": "Aragón Digital",
+  "entradilla": "La cita tendrá lugar este sábado en el Pabellón Príncipe Felipe a partir de las 20.30 horas con todas las localidades vendidas",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Teruel Existe denuncia ante la Fiscalía las obras del Clúster Maestrazgo y pide su paralización inmediata",
+  "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/11/teruel-existe-denuncia-ante-fiscalia-las-obras-cluster-maestrazgo-pide-su-paralizacion-inmediata-2076525.html",
+  "fecha": "2026-12-11",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El movimiento ciudadano considera que la autorización de construcción se encuentra suspendida al haberse presentado contra ella 54 recursos de alzada",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Sanidad abre la vacunación frente a la gripe a toda la población desde el lunes",
+  "url": "https://www.aragonhoy.es/sanidad/sanidad-abre-vacunacion-frente-gripe-grupos-edad-partir-lunes-107361",
+  "fecha": "2026-12-11",
+  "fuente": "Aragón Hoy",
+  "entradilla": "La autocita en SaludInforma está abierta desde hoy y todavía hay centros para inmunizarse sin cita previa | Sanidad | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Piden la paralización inmediata del Clúster del Maestrazgo por iniciar las obras con la autorización suspendida",
+  "url": "https://www.eleconomista.es/energia/noticias/14035771/12/26/piden-la-paralizacion-inmediata-del-cluster-del-maestrazgo-por-iniciar-las-obras-con-la-autorizacion-suspendida.html",
+  "fecha": "2026-12-11",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "MAZ amplía su red sanitaria nacional con uno de sus mayores centros asistenciales",
+  "url": "https://www.aragondigital.es/articulo/sanidad/maz-amplia-red-sanitaria-nacional-uno-mayores-centros-asistenciales/202612111148331027480.html",
+  "fecha": "2026-12-11",
+  "fuente": "Aragón Digital",
+  "entradilla": "Las nuevas instalaciones cuentan con siete despachos médicos, sala de curas, un gimnasio de rehabilitación de 150 m², sala de biomecánica y ecografía, y ofre...",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Elmar Jakobs, cónsul de Alemania: \"Queremos animar a más empresas alemanas a establecerse en Zaragoza\"",
+  "url": "https://www.aragondigital.es/articulo/sociedad/elmar-jakobs-consul-alemania-queremos-animar-mas-empresas-alemanas-establecerse-aqui-zaragoza/202612111813181027665.html",
+  "fecha": "2026-12-11",
+  "fuente": "Aragón Digital",
+  "entradilla": "El cónsul general de Alemania en Barcelona reivindica la posición estratégica de la capital aragonesa y su atractivo para las inversiones internacionales",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Elecciones en la Cámara de Comercio de Huesca: las votaciones están previstas para el 14 de enero",
+  "url": "https://www.aragondigital.es/articulo/huesca/elecciones-camara-comercio-huesca-votaciones-estan-previstas-14-enero/202612111823511027672.html",
+  "fecha": "2026-12-11",
+  "fuente": "Aragón Digital",
+  "entradilla": "Manuel Rodríguez no se presentará a la reelección y el plazo para registrar candidaturas permanece abierto hasta el 15 de diciembre",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "El Estatuto de Caspe vuelve al Congreso 90 años después de quedarse paralizado por la Guerra Civil",
+  "url": "https://www.aragondigital.es/articulo/politica/estatuto-caspe-vuelve-congreso-90-anos-despues-quedarse-paralizado-guerra-civil/202612111846151027684.html",
+  "fecha": "2026-12-11",
+  "fuente": "Aragón Digital",
+  "entradilla": "La Fundación Gaspar Torrente ha editado un libro sobre este hito en la historia de Aragón y le ha entregado un ejemplar a la presidenta del Congreso, Francin...",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "CEOE apunta a una moderación de la economía aragonesa y pide reforzar las políticas de apoyo",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/11/ceoe-apunta-una-moderacion-economia-aragonesa-pide-reforzar-las-politicas-apoyo-2076399.html",
+  "fecha": "2026-12-11",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La Comisión de Coyuntura Económica constata que Aragón mantiene su crecimiento y continúa creando empleo, pero aconseja prudencia ante los últimos indicadores de producción industrial y empleo.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "CEOE Aragón pide reforzar políticas de apoyo a empresas y empleo ante la moderación de la economía",
+  "url": "https://www.eleconomista.es/economia/noticias/14035794/12/26/ceoe-aragon-pide-reforzar-politicas-de-apoyo-a-empresas-y-empleo-ante-la-moderacion-de-la-economia.html",
+  "fecha": "2026-12-11",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Action crece Zaragoza con una nueva tienda con productos a menos de dos euros",
+  "url": "https://www.eleconomista.es/retail-consumo/noticias/14027302/11/26/action-crece-zaragoza-con-una-nueva-tienda-con-productos-a-menos-de-dos-euros.html",
+  "fecha": "2026-12-11",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete al trámite de información y participación pública el proyecto y el estudio de impacto ambiental del proyecto de interconexión de centros de datos en Aragón, en los términos municipales de Huesca, Gurrea de Gállego, Tardienta, Almudévar, Vicién y Chimillas (Huesca). (Número de Expediente: INAGA 500201/01/2026/07731).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478687471414",
+  "fecha": "2026-12-11",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 28 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de no someter al procedimiento de evaluación de impacto ambiental ordinaria y se emite el informe de impacto ambiental del proyecto de reforma de las líneas eléctricas aéreas de media tensión a 20 kV \"Cella\" y \"Albarracín\" y nueva línea eléctrica aéreo- subterránea de media tensión a 20 kV \"Monterde\" entre la subestación \"Cella\" y el CD existente Z03643 \"Cella\", en el término municipal de Cella (Teruel), promovido y solicitado por Edistribución Redes Digitales, SLU. (Número de Expediente: INAGA 500201/01/2026/00866).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478703631717",
+  "fecha": "2026-12-11",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 22 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de no someter al procedimiento de evaluación de impacto ambiental ordinaria y se emite el informe de impacto ambiental del proyecto de reforma de la línea eléctrica aérea de media tensión a 20 kV \"Caminreal\" entre los apoyos L004031-0027 existente y número L004031-0038 a instalar, en los términos municipales de Calamocha y Fuentes Claras (Teruel). (Número de Expediente: INAGA 500201/01/2026/00425).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478697571616",
+  "fecha": "2026-12-11",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 21 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de someter al procedimiento de evaluación de impacto ambiental ordinaria el proyecto de concesión de agua subterránea para el riego, en los términos municipales de Mainar y Retascón (Zaragoza), promovido por Andrés Esteban Polo. (Número de Expediente: INAGA 500201/01/2025/09813).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478695551515",
+  "fecha": "2026-12-11",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 1 de septiembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de someter al procedimiento de evaluación de impacto ambiental el proyecto de rehabilitación de borda para vivienda aislada en polígono 2 parcela 380, junto a la población de Sin, en el término municipal de Tella - Sin (Huesca), promovido por Carlos Lazón Alfranca. (Número de Expediente: INAGA 500201/01/2024/01175).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478693531515",
+  "fecha": "2026-12-11",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Un informe revela que abrir todos los festivos aumentaría las ventas hasta un 13 % en Aragón",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/10/un-informe-revela-que-abrir-todos-los-festivos-aumentaria-las-ventas-hasta-un-13-aragon-2075963.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La investigación, presentada en el Observatorio Aragonés del Comercio, determina que únicamente no habría efecto, ni positivo ni negativo, en las tiendas de uno y dos trabajadores.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Stellantis plantea un ERTE en su planta de Figueruelas y cancela varios turnos productivos",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/10/stellantis-plantea-un-erte-su-planta-figueruelas-cancela-varios-turnos-productivos-2076128.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Los primeros paros se han programado para este viernes debido a la falta de suministros, mientras se negocia el expediente que podría aplicarse en 2027 en función de las necesidades.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Rocío, coordinadora en la tienda solidaria Ayuda en Acción: \"Tenemos el reto de conseguir 21.000 euros\"",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/rocio-coordinadora-tienda-ayuda-accion-tenemos-reto-conseguir-21000-euros/202612101738121027350.html",
+  "fecha": "2026-12-10",
+  "fuente": "Aragón Digital",
+  "entradilla": "La tienda lleva en marcha desde 2011 gracias a la implicación de voluntarios y colaboradores",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Segin, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para parque eólico Segin, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona, y la declaración en concreto de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989",
+  "fecha": "2026-12-10",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Mensa, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Mensa, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25988",
+  "fecha": "2026-12-10",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Menkar, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Menkar, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja y Sariñena (Huesca), y la declaración en concreto de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25987",
+  "fecha": "2026-12-10",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 1 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica la Adenda de modificación del Convenio con el Centro de Estudios Garrigues, para la realización de programas de formación en el ámbito de la internacionalización de empresas.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25993",
+  "fecha": "2026-12-10",
+  "fuente": "BOE",
+  "apartado": "ICEX en el BOE",
+  "motivo": "ICEX",
+  "detalle": "Convenios",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Próxima apertura en Zaragoza de la hamburguesería con la Mejor Smash Burger de España 2026: segundo local en pleno centro de la ciudad",
+  "url": "https://www.heraldo.es/noticias/gastronomia/2026/12/10/apertura-zaragoza-hamburgueseria-madison-mejor-smash-burger-espana-segundo-local-2026-2075974.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Se espera que la oferta gastronómica de este nuevo local, que abrirá próximamente sus puertas, sea similar a la actual de La Almozara",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "McDonald's alcanza los 15 restaurantes en Aragón con su nueva apertura en Utebo",
+  "url": "https://www.eleconomista.es/retail-consumo/noticias/14035156/12/26/mcdonalds-alcanza-los-15-restaurantes-en-aragon-con-su-nueva-apertura-en-utebo.html",
+  "fecha": "2026-12-10",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "La cadena de descuentos Action acelera su expansión en Zaragoza con una nueva apertura en Utebo",
+  "url": "https://www.eleconomista.es/retail-consumo/noticias/14035069/12/26/la-cadena-de-descuentos-action-acelera-su-expansion-en-zaragoza-con-una-nueva-apertura-en-utebo.html",
+  "fecha": "2026-12-10",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "La apertura del comercio en 16 festivos en Aragón aportaría hasta 123 millones y más de 1.000 empleos",
+  "url": "https://www.eleconomista.es/retail-consumo/noticias/14035353/12/26/la-apertura-del-comercio-en-16-festivos-en-aragon-aportaria-hasta-123-millones-y-mas-de-1000-empleos.html",
+  "fecha": "2026-12-10",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "El clúster logístico de Aragón lanza una red social para conectar a los agentes del sector",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/10/cluster-logistico-aragon-lanza-una-red-social-para-conectar-los-agentes-sector-2076185.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Supone un paso más en su estrategia de fomentar la colaboración y generar oportunidades de negocio.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "El Observatorio de Comercio refrenda el éxito del modelo aragonés de apertura en festivos",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/observatorio-comercio-refrenda-rotundo-exito-modelo-aragones-apertura-festivos-107359",
+  "fecha": "2026-12-10",
+  "fuente": "Aragón Hoy",
+  "entradilla": "Aragón aplica con éxito por segundo año consecutivo un sistema de elección de festivos que ya es referente para otras comunidades autónomas | Economía, Competitividad y Empleo | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Doblete de estrenos en el nuevo centro comercial de Zaragoza junto a Utebo",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/10/action-centro-comercial-abre-tienda-utebo-2075830.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Tras su aplazamiento inicial del pasado noviembre, la cadena de bajo coste Action abre este jueves una tienda de 800 metros cuadrados con 18 trabajadores y McDonald’s inaugura su restaurante de comida rápida.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Del escaparate al catálogo digital: el plan de Aragón para modernizar sus tiendas",
+  "url": "https://www.aragondigital.es/articulo/economia/escaparate-catalogo-digital-plan-aragon-modernizar-tiendas/202612101811521027361.html",
+  "fecha": "2026-12-10",
+  "fuente": "Aragón Digital",
+  "entradilla": "Los comerciantes podrían probar aplicaciones de inteligencia artificial en un espacio compartido con universidades y empresas tecnológicas",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "De 10 a 16 festivos con las tiendas abiertas: qué cambiaría para el comercio aragonés",
+  "url": "https://www.aragondigital.es/articulo/economia/10-16-festivos-tiendas-abiertas-que-cambiaria-comercio-aragones/202612101155311027213.html",
+  "fecha": "2026-12-10",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Gobierno de Aragón sigue estudiando la ampliación y Carmen Herrarte calcula que queda al menos un año de análisis",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Cantavieja (Teruel) impulsará 15 viviendas con los ingresos de la subestación eléctrica para parques eólicos",
+  "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14035183/12/26/cantavieja-teruel-impulsara-15-viviendas-con-los-ingresos-de-la-subestacion-electrica-para-parques-eolicos.html",
+  "fecha": "2026-12-10",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Aragón se juega 3.695 millones de contribución económica con una nueva norma industrial que negocia la UE",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/10/aragon-se-juega-3-695-millones-contribucion-economica-con-una-nueva-norma-industrial-que-negocia-ue-2075835.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Bruselas tramita una ley que exigiría que el 70 % del valor de los vehículos y al menos tres componentes de la batería se fabriquen en Europa",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Aragón lidera las inscripciones en el Campeonato Nacional AWS DeepRacer",
+  "url": "https://www.goaragon.es/noticias-aragon-espana-campeonato-aws-deepracer-inteligencia-artificial-zaragoza-educacion/",
+  "fecha": "2026-12-10",
+  "fuente": "Go Aragón",
+  "entradilla": "Aragón lidera la participación en el Campeonato Nacional AWS DeepRacer, con 122 equipos de 36 centros. Este evento educativo, que promueve el aprendizaje de inteligencia artificial mediante coches autónomos a escala 1/18, ha convocado a más de 1.000 estudiantes de 13 comunidades…",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Action abre una nueva tienda en Utebo: miles de productos por menos de 2 euros",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/action-abre-nueva-tienda-zaragoza-miles-productos-menos-dos-euros/202612101218451027222.html",
+  "fecha": "2026-12-10",
+  "fuente": "Aragón Digital",
+  "entradilla": "Con esta apertura, la compañía de origen neerlandés continúa avanzando en su expansión en España, donde desembarcó hace cuatro años",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Abre Querida Mía, la primera librería de literatura romántica en Zaragoza",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/10/libreria-literatura-romantica-zaragoza-querida-mia-2075732.html",
+  "fecha": "2026-12-10",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El proyecto, que busca hacer comunidad lectora y dar 'el espacio que merece' al género, reúne más de una cincuentena de autores, de las hermanas Austen a los fenómenos más recientes de Elle Kennedy o Inma Rubiales.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "ANUNCIO del Servicio Provincial de Zaragoza, por el que se somete a información pública, la solicitud de autorización administrativa previa y de construcción del proyecto del \"Parque eólico El Muelle\" hibridación de 6,8 MW y su estudio de impacto ambiental de la empresa Planta Solar Opde 5, SL. Expediente G-Z-2026/010.",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478479571313",
+  "fecha": "2026-12-10",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE ECONOMÍA, COMPETITIVIDAD Y EMPLEO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "ANUNCIO del Servicio Provincial de Teruel, por el que se somete a información pública la solicitud de autorización administrativa previa y de construcción, así como la declaración de utilidad pública del proyecto LAAT de doble circuito 132 kV desde SET \"Platea\" hasta nueva SET \"Amantes\", titular Edistribución Redes Digitales, SLU. (CIF B-82846817). Expediente TE-SP-ENE-AT-2024-036.",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478481591313",
+  "fecha": "2026-12-10",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "DEPARTAMENTO DE ECONOMÍA, COMPETITIVIDAD Y EMPLEO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Zaragoza cierra un puente de la Constitución \"muy positivo\" para la ciudad, la hostelería y el comercio",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/09/puente-constitucion-positivo-potencia-comercio-hosteleria-centro-zaragoza-2075502.html",
+  "fecha": "2026-12-09",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La oficina de Turismo ha recibido más de 3.750 consultas, más de 400 de extranjeros de Francia, Italia o Reino Unido Tanto las 600 viviendas de uso turístico como el autobús de la Navidad se han llenado.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Un pueblo de 50 habitantes en Zaragoza a las puertas del Pirineo busca gente para hacerse cargo de su tienda, bar y hospedaje: \"Atiende clientes y pedidos en la Bal d'Onsella\"",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/09/pueblo-50-habitantes-zaragoza-pirineo-busca-gente-tienda-bar-hospedaje-2074089.html",
+  "fecha": "2026-12-09",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El plazo de solicitudes para gestionar la tienda es hasta el 11 de diciembre, mientras las candidaturas al bar y hospedaje pueden presentarse hasta el día 15.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Maia, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Maia, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903",
+  "fecha": "2026-12-09",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Leonis, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Leonis, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910",
+  "fecha": "2026-12-09",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Bianca, SL, de autorización administrativa previa de la instalación fotovoltaica Bianca, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909",
+  "fecha": "2026-12-09",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Baten, SL, de autorización administrativa previa de la instalación fotovoltaica Baten, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906",
+  "fecha": "2026-12-09",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa del módulo eólico «Almendrales I», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25908",
+  "fecha": "2026-12-09",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Observatorio Aragonés de Comercio",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/observatorio-aragones-comercio-107341",
+  "fecha": "2026-12-09",
+  "fuente": "Aragón Hoy",
+  "entradilla": "| Economía, Competitividad y Empleo | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Las dos tiendas de ropa en Zaragoza que han cambiado de nombre: estas son las ubicaciones",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/dos-tiendas-ropa-zaragoza-que-han-cambiado-nombre-son-ubicaciones/202612091743471027115.html",
+  "fecha": "2026-12-09",
+  "fuente": "Aragón Digital",
+  "entradilla": "La compañía busca dotar a la enseña de una identidad propia y atraer a un público joven de hasta 25 años",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "La consejera Eva Valle anuncia en la sede del ITA en Monzón 4,5 millones de euros para la innovación empresarial",
+  "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/09/consejera-eva-valle-anuncia-sede-ita-monzon-4-5-millones-euros-para-innovacion-empresarial-2075772.html",
+  "fecha": "2026-12-09",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El presupuesto para las diferentes acciones se ha presentado durante la inauguración de la oficina del Instituto Tecnológico Aragonés que presta servicio a 15 empresas",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "El Gobierno de Aragón destinará 4,5 millones de euros a la innovación empresarial en 2027",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/gobierno-aragon-destinara-4-5-millones-euros-innovacion-empresarial-2027-107336",
+  "fecha": "2026-12-09",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El presupuesto para las diferentes acciones se ha presentado durante la inauguración de la oficina del ITA en Monzón. | Economía, Competitividad y Empleo | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Comienzan en Teruel las obras del parque eólico Clúster Maestrazgo",
+  "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/09/comienzan-teruel-las-obras-parque-eolico-cluster-maestrazgo-2075781.html",
+  "fecha": "2026-12-09",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El movimiento de tierras se ha iniciado en Cantavieja, donde se prevé levantar una subestación eléctrica y cuyo Ayuntamiento ha cobrado 1,3 millones de euros por la licencia",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Cara y cruz para los comercios del Coso: \"Clientes de pueblos habían dejado de venir por las obras\"",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/cara-cruz-comercios-coso-clientes-pueblos-habian-dejado-venir-obras/202612091144281026987.html",
+  "fecha": "2026-12-09",
+  "fuente": "Aragón Digital",
+  "entradilla": "La alegría de los comercios más próximos a San Miguel contrasta con los del entorno de plaza España",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "CIGA y Fundación Hidrógeno calculan CO2 en Huesca",
+  "url": "https://www.goaragon.es/noticias-aragon-espana-huella-co2-recetas-productos-alimentarios-sostenibilidad-proximidad/",
+  "fecha": "2026-12-09",
+  "fuente": "Go Aragón",
+  "entradilla": "El Centro de Innovación Gastronómica de Aragón y la Fundación Hidrógeno Aragón, con apoyo gubernamental, desarrollaron una herramienta tecnológica para calcular la huella de CO₂ en alimentos, impulsando la sostenibilidad y destacando la importancia de las materias primas…",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Benito Tesier recibe el Premio Empresario del Año en Aragón",
+  "url": "https://www.goaragon.es/noticias-aragon-espana-benito-tesier-premio-empresario-aragon-brembo-zaragoza/",
+  "fecha": "2026-12-09",
+  "fuente": "Go Aragón",
+  "entradilla": "Benito Tesier, director de Brembo Iberia y presidente de CEOE Aragón, recibió el Premio Empresario del Año por La Razón, en reconocimiento a su trayectoria y contribución al desarrollo económico y empresarial de Aragón y a la proyección internacional de la industria aragonesa.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Aragón pone en marcha el Buzón de Desregulación para \"eliminar trabas burocráticas a ciudadanos y empresas\"",
+  "url": "https://www.aragondigital.es/articulo/sociedad/aragon-pone-marcha-buzon-desregulacion-eliminar-trabas-burocraticas-ciudadanos-empresas/202612091628181027104.html",
+  "fecha": "2026-12-09",
+  "fuente": "Aragón Digital",
+  "entradilla": "Las políticas de Desregulación pretenden agilizar la administración para estar al servicio del ciudadano",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Aragón aprueba 448 plazas docentes y METEOAR",
+  "url": "https://www.goaragon.es/noticias-aragon-espana-oferta-empleo-publico-docente-meteoar-incendios-financiacion-cartzv/",
+  "fecha": "2026-12-09",
+  "fuente": "Go Aragón",
+  "entradilla": "El Consejo de Gobierno de Aragón ha aprobado la Oferta de Empleo Público de 2026 para docentes no universitarios, con 448 plazas, y ha lanzado METEOAR, un sistema de predicción meteorológica. Además, concederán resarcimientos a personal por combatir incendios forestales y…",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete al trámite de información y participación pública el proyecto y el estudio de impacto ambiental del proyecto híbrido royal y sus infraestructuras de evacuación, en los términos municipales de Zaragoza y El Burgo de Ebro (Zaragoza). (Número de Expediente: INAGA 500201/01A/2025/06843).",
+  "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478244741212",
+  "fecha": "2026-12-09",
+  "fuente": "BOA",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "impacto ambiental",
+  "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "¿Quién es Ángel Asín, el fundador de la empresa aragonesa por la que pujan Blackstone y Advent?",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/08/quien-es-angel-asin-fundador-empresa-aragonesa-por-que-pujan-blackstone-advent-2075411.html",
+  "fecha": "2026-12-08",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El emprendedor zaragozano posee aún el 20 % la compañía Espúblico, inmersa en un proceso de adquisición de más de 1.000 millones de euros.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Zaragoza ya mira a las próximas Navidades: más decoración y una inversión de 6,6 millones hasta 2029",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/zaragoza-mira-proximas-navidades-mas-decoracion-inversion-66-millones-2029/202612081756571026898.html",
+  "fecha": "2026-12-08",
+  "fuente": "Aragón Digital",
+  "entradilla": "El proyecto de presupuestos municipales contempla dos millones de euros para la ornamentación navideña en 2027",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Eva Valle inaugura la oficina del ITA en Monzón",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/eva-valle-inaugura-oficina-ita-monzon-107333",
+  "fecha": "2026-12-08",
+  "fuente": "Aragón Hoy",
+  "entradilla": "| Economía, Competitividad y Empleo | aragonhoy",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Dia inaugura en Zaragoza un centro logístico para la venta online que gestionará hasta 200.000 pedidos al año",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/08/dia-inaugura-zaragoza-un-centro-logistico-para-venta-online-que-gestionara-hasta-200-000-pedidos-ano-2073746.html",
+  "fecha": "2026-12-08",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La instalación ocupa unos 2.000 metros cuadrados en el interior de Mercazaragoza y permite dar servicio a cerca de 800.000 vecinos de la ciudad y otros municipios cercanos.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Así afectarán los nuevos centros de datos de Amazon en Aragón al consumo de luz y al empleo",
+  "url": "https://www.aragondigital.es/articulo/economia/asi-afectaran-nuevos-centros-datos-amazon-aragon-consumo-luz-empleo/202612081108491026851.html",
+  "fecha": "2026-12-08",
+  "fuente": "Aragón Digital",
+  "entradilla": "Se ha aprobado la tercera fase de ampliación de AWS que contempla 30 edificios en San Mateo de Gállego, La Puebla de Híjar y Huesca",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Aluvión de inversores chinos en Zaragoza: \"Los empresarios asiáticos ya asentados en España buscan a lo grande\"",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/08/aluvion-inversores-chinos-zaragoza-los-empresarios-asiaticos-ya-asentados-espana-buscan-grande-2073951.html",
+  "fecha": "2026-12-08",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La gigafactoría de Stellantis ha sido un polo de atracción tanto para grandes grupos como pequeños inversores que buscan abrir negocios en la capital aragonesa.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Advent y Blackstone entran en una puja de más de 1.000 millones por la aragonesa Espúblico",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/08/advent-blackstone-puja-aragonesa-espublico-angel-asin-2075409.html",
+  "fecha": "2026-12-08",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Los fondos de inversión estadounidenses, finalistas de una operación que TA Associates, propietaria de la compañía, encargó a JP Morgan.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Zaragoza invierte 2,7 millones en renovar la biblioteca de Santa Orosia, reforzar la seguridad en Casa Amparo y climatizar el Torreón Fortea",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/07/zaragoza-invierte-2-7-millones-renovar-biblioteca-santa-orosia-reforzar-seguridad-casa-amparo-climatizar-torreon-fortea-2075307.html",
+  "fecha": "2026-12-07",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El Gobierno de la capital aragonesa ha adjudicado las obras de reforma del centro cultural por 680.854 euros y un plazo de ejecución de nueve meses.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713",
+  "fecha": "2026-12-07",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 26 de noviembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con la Asociación Española de Fabricantes de Juguetes, para la organización de la misión inversa de compradores del sector del juguete a celebrar en la Feria del Juguete de Madrid Edición 2027.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25721",
+  "fecha": "2026-12-07",
+  "fuente": "BOE",
+  "apartado": "ICEX en el BOE",
+  "motivo": "ICEX",
+  "detalle": "Convenios",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Canopus, SL, de autorización administrativa previa de la instalación fotovoltaica Canopus, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714",
+  "fecha": "2026-12-07",
+  "fuente": "BOE",
+  "apartado": "Autorizaciones, permisos mineros y ayudas a la inversión (BOA y BOE)",
+  "motivo": "autorización administrativa previa",
+  "detalle": "Instalaciones eléctricas",
+  "recogido": "2026-12-24T14:15:23+01:00"
+ },
+ {
+  "titulo": "Orden de cierre para el bazar Hiper Ebroasia del Arrabal de Zaragoza",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/urbanismo-ordena-cierre-conocido-bazar-arrabal-zaragoza-incumplir-licencia/202612071217291026707.html",
+  "fecha": "2026-12-07",
+  "fuente": "Aragón Digital",
+  "entradilla": "El establecimiento de la avenida San Juan de la Peña figura entre los tres negocios cuya clausura se planteó en la última sesión de la Gerencia de Urbanismo",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
+ },
+ {
+  "titulo": "Las 100 empresas aragonesas que más facturan",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/07/100-empresas-aragon-mas-facturan-saica-grupo-jorge-costa-2074975.html",
+  "fecha": "2026-12-07",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Compañías de capital familiar conviven con multinacionales en el listado de las empresas de la comunidad autónoma con mayor índice de ventas en 2025.",
+  "recogido": "2026-12-24T14:15:23+01:00",
+  "ficha": true
  }
 ]

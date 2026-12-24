@@ -23,7 +23,8 @@ from bot.comun import (DIAGNOSTICO, MADRID, cargar_almacen, cargar_config, clave
                        contiene_alguna, fusionar, guardar_almacen, hoy, normalizar)
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"}
-TIMEOUT = 40
+TIMEOUT = (12, 40)  # segundos para conectar y para recibir
+MAX_FALLOS = 3      # fallos seguidos tras los que se deja de insistir en una fuente
 MINUTOS_FICHAS = 12  # tiempo máximo para completar enlaces y entradillas
 MAX_FICHAS = 150  # noticias por ejecución de las que se busca enlace original y entradilla
 diag: dict = {"ejecucion": datetime.now(MADRID).isoformat(timespec="seconds"), "fuentes": {}}
@@ -190,15 +191,24 @@ def leer_rss(url: str, medio: dict) -> list:
         return []
 
 
+_fallos_google = 0
+
+
 def leer_google(consulta: str, medio: dict, desde: date, hasta: date) -> list:
+    global _fallos_google
     q = (f"{consulta} site:{medio['dominio']} after:{desde - timedelta(days=1)} "
          f"before:{hasta + timedelta(days=1)}").strip()
     anotar(medio["nombre"], peticiones=1)
+    if _fallos_google >= MAX_FALLOS:
+        anotar(medio["nombre"], error="Google Noticias no responde")
+        return []
     try:
         r = obtener(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=es&gl=ES&ceid=ES:es")
         r.raise_for_status()
+        _fallos_google = 0
         return feedparser.parse(r.content).entries
     except Exception as e:  # noqa: BLE001
+        _fallos_google += 1
         anotar(medio["nombre"], error=f"Google «{consulta[:60]}»: {type(e).__name__}")
         return []
     finally:
@@ -375,12 +385,18 @@ def main() -> int:
     cfg, intel = cargar_config(), cargar_intel()
     an = Analizador(intel, cfg)
     nuevas: list[dict] = []
+    seguidos = {"BOE": 0, "BOA": 0}
     for i in range((hasta - desde).days + 1):
-        dia = desde + timedelta(days=i)
+        dia = hasta - timedelta(days=i)
         for nombre, funcion in (("BOE", recoger_boe), ("BOA", recoger_boa)):
+            if seguidos[nombre] >= MAX_FALLOS:
+                anotar(nombre, peticiones=1, error=f"{dia}: no se intenta, la fuente no responde")
+                continue
             try:
                 nuevas += funcion(dia, cfg)
+                seguidos[nombre] = 0
             except Exception as e:  # noqa: BLE001
+                seguidos[nombre] += 1
                 anotar(nombre, error=f"{dia}: {type(e).__name__}: {e}")
     nuevas += recoger_prensa(desde, hasta, cfg, intel, an)
 

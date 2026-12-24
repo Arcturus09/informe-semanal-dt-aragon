@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-24T14:52:24+01:00",
+ "ejecucion": "2026-12-24T15:29:31+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -19,8 +19,8 @@
    "peticiones": 45,
    "errores": [],
    "coincidencias": 45,
-   "de_otros_medios": 250,
-   "titulares_leidos": 662,
+   "de_otros_medios": 249,
+   "titulares_leidos": 664,
    "estado": "bien"
   },
   "Aragón Hoy": {
@@ -33,8 +33,8 @@
   "Go Aragón": {
    "peticiones": 9,
    "errores": [],
-   "coincidencias": 17,
-   "titulares_leidos": 55,
+   "coincidencias": 18,
+   "titulares_leidos": 56,
    "estado": "bien"
   },
   "Aragón Digital": {
@@ -57,7 +57,7 @@
    "errores": [],
    "coincidencias": 8,
    "de_otros_medios": 274,
-   "titulares_leidos": 681,
+   "titulares_leidos": 677,
    "estado": "bien"
   }
  },

@@ -1,70 +1,70 @@
 {
- "ejecucion": "2026-12-24T14:18:47+01:00",
+ "ejecucion": "2026-12-24T14:36:42+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 7,
+   "peticiones": 8,
    "errores": [],
-   "coincidencias": 5,
+   "coincidencias": 3,
    "estado": "bien"
   },
   "BOA": {
-   "peticiones": 7,
+   "peticiones": 8,
    "errores": [],
    "coincidencias": 14,
-   "registros_leidos": 126,
+   "registros_leidos": 214,
    "dias_sin_boletin": 2,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 42,
+   "peticiones": 45,
    "errores": [],
-   "coincidencias": 29,
+   "coincidencias": 44,
    "de_otros_medios": 249,
-   "titulares_leidos": 351,
+   "titulares_leidos": 662,
    "estado": "bien"
   },
   "Aragón Hoy": {
-   "peticiones": 7,
+   "peticiones": 10,
    "errores": [],
-   "coincidencias": 7,
-   "titulares_leidos": 74,
+   "coincidencias": 12,
+   "titulares_leidos": 65,
    "estado": "bien"
   },
   "Go Aragón": {
-   "peticiones": 7,
+   "peticiones": 9,
    "errores": [],
-   "coincidencias": 4,
-   "titulares_leidos": 17,
+   "coincidencias": 17,
+   "titulares_leidos": 54,
    "estado": "bien"
   },
   "Aragón Digital": {
-   "peticiones": 7,
+   "peticiones": 9,
    "errores": [],
-   "coincidencias": 30,
-   "titulares_leidos": 237,
+   "coincidencias": 37,
+   "titulares_leidos": 387,
    "estado": "bien"
   },
   "elEconomista": {
-   "peticiones": 17,
+   "peticiones": 18,
    "errores": [],
-   "coincidencias": 11,
-   "de_otros_medios": 359,
-   "titulares_leidos": 351,
+   "coincidencias": 14,
+   "de_otros_medios": 358,
+   "titulares_leidos": 633,
    "estado": "bien"
   },
   "Agencia EFE": {
-   "peticiones": 17,
+   "peticiones": 18,
    "errores": [],
-   "coincidencias": 0,
+   "coincidencias": 8,
    "de_otros_medios": 273,
-   "titulares_leidos": 349,
+   "titulares_leidos": 674,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 81,
-  "completadas": 81,
+  "pendientes": 41,
+  "completadas": 41,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 95
+ "nuevas_guardadas": 86
 }

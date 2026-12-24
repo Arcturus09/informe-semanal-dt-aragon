@@ -1,5 +1,5 @@
 {
- "ejecucion": "2026-12-24T18:50:40+01:00",
+ "ejecucion": "2026-12-24T19:07:31+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 8,
@@ -18,16 +18,16 @@
   "Heraldo de Aragón": {
    "peticiones": 60,
    "errores": [],
-   "coincidencias": 113,
-   "de_otros_medios": 292,
-   "titulares_leidos": 775,
+   "coincidencias": 112,
+   "de_otros_medios": 291,
+   "titulares_leidos": 776,
    "estado": "bien"
   },
   "Aragón Hoy": {
    "peticiones": 10,
    "errores": [],
    "coincidencias": 12,
-   "titulares_leidos": 52,
+   "titulares_leidos": 53,
    "estado": "bien"
   },
   "Go Aragón": {
@@ -40,16 +40,16 @@
   "Aragón Digital": {
    "peticiones": 9,
    "errores": [],
-   "coincidencias": 38,
-   "titulares_leidos": 389,
+   "coincidencias": 34,
+   "titulares_leidos": 388,
    "estado": "bien"
   },
   "elEconomista": {
    "peticiones": 24,
    "errores": [],
    "coincidencias": 17,
-   "de_otros_medios": 415,
-   "titulares_leidos": 692,
+   "de_otros_medios": 414,
+   "titulares_leidos": 691,
    "estado": "bien"
   },
   "Agencia EFE": {
@@ -57,14 +57,14 @@
    "errores": [],
    "coincidencias": 8,
    "de_otros_medios": 328,
-   "titulares_leidos": 684,
+   "titulares_leidos": 686,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 425,
-  "completadas": 258,
+  "pendientes": 592,
+  "completadas": 260,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 23
+ "nuevas_guardadas": 425
 }

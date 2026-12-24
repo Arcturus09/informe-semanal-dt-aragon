@@ -265,6 +265,8 @@ hechos_concretos:
   - 'aprobar'
   - 'aprobación'
   - 'paraliza*'
+  - 'parar las obras'
+  - 'para las obras'
   - 'ERE'
   - 'ERTE'
   # Cuentan como hecho aunque la empresa solo lo esté estudiando
@@ -438,7 +440,10 @@ asuntos:
     y_ademas: ['paraliza*', 'parar', 'suspen*', 'para las obras']
   "Investigación del caso Forestalia":
     palabras: ['Forestalia', 'permisos de renovables', 'trama de las renovables']
-    y_ademas: ['investig*', 'detenid*', 'Guardia Civil', 'UCO', 'Ucoma', 'mordida']
+    y_ademas: ['caso Forestalia', 'investig*', 'detenid*', 'Guardia Civil', 'UCO', 'Ucoma', 'mordida']
+  "Línea eléctrica para el centro de datos de Microsoft":
+    palabras: ['Microsoft']
+    y_ademas: ['media tensión']
   "Venta de Espúblico":
     palabras: ['Espúblico', 'Blackstone y Advent', 'Advent y Blackstone']
     y_ademas: ['compra', 'venta', 'vende*', 'adquier*', 'Blackstone', 'Advent']

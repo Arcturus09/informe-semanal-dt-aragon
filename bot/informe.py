@@ -102,6 +102,13 @@ def vacio(nombre: str, grupos) -> str:
     return f"Ver «{INTEL}»." if any(c.get("apartado") == nombre for c in intel) else "Sin novedades esta semana."
 
 
+def nota_intel(nombre: str, items, grupos, cfg: dict) -> str:
+    """Aviso en apartados con noticias cuando alguna suya ha subido a Posibles Intel."""
+    avisar = any(a["nombre"] == nombre and a.get("avisar_si_esta_en_intel") for a in cfg["apartados"])
+    intel = next((i for n, i in grupos if n == INTEL), [])
+    return f"Ver también «{INTEL}»." if avisar and items and any(c.get("apartado") == nombre for c in intel) else ""
+
+
 def restantes(c: dict) -> str:
     n = c.get("restantes", 0)
     return f"y {n} más sobre este tema" if n else ""
@@ -206,6 +213,9 @@ def html_informe(grupos, inicio, fin, fecha_inf, borrador: bool, cfg: dict) -> s
         f'<a href="#{ancla(n)}">{e(n)}<span>{len(items)}</span></a>' for n, items in grupos) + "</nav>")
     for nombre, items in grupos:
         partes.append(f'<section id="{ancla(nombre)}"{" class=intel" if nombre == INTEL else ""}><h2>{e(nombre)}</h2>')
+        nota = nota_intel(nombre, items, grupos, cfg)
+        if nota:
+            partes.append(f'<p class="vacio">{nota}</p>')
         if items:
             partes.append("<ul>" + "".join(html_breve(c, cfg) if c.get("breve") else html_noticia(c, cfg, nombre == INTEL) for c in items) + "</ul></section>")
         else:
@@ -258,6 +268,9 @@ def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
                  f'margin:22px 0 6px">{e(nombre)} ({len(items)})</h2>')
         if not items:
             p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{vacio(nombre, grupos)}</p>')
+        nota = nota_intel(nombre, items, grupos, cfg)
+        if nota:
+            p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{nota}</p>')
         for c in items:
             if c.get("breve"):
                 p.append(f'<div style="margin:7px 0"><a href="{e(c["url"])}" style="color:#1d1d1f">{e(c["titulo"])}</a>'
@@ -294,6 +307,9 @@ def texto_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
         t.append(f"\n== {nombre.upper()} ==")
         if not items:
             t.append(vacio(nombre, grupos))
+        nota = nota_intel(nombre, items, grupos, cfg)
+        if nota:
+            t.append(nota)
         for c in items:
             t.append(f'\n* {c["titulo"]} [{c["fuente"]}{marca(c, cfg)}]')
             if nombre == INTEL:

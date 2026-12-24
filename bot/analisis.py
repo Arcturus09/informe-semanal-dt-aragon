@@ -109,6 +109,9 @@ class Analizador:
         cifra = bool(re.search(
             r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores)",
             normalizar(t)))
+        # Un proyecto que solo sale a información pública todavía no está autorizado
+        if n["fuente"] in ("BOA", "BOE") and re.search(r"a informacion (?:y participacion )?publica|tramitacion del procedimiento", normalizar(t)):
+            hecho = []
         apoyo = bool(hecho or cifra or self.busca(t, self.i["referencias_aragon"]) or n["fuente"] == "BOA")
 
         def grupos(clave: str) -> list[str]:
@@ -328,7 +331,10 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             noticia = not n["titulo"].startswith(("¿", "Así "))
             return (puntos >= an.i["minimo_para_entrar"], noticia, consumado, puntos, not politica,
                     round(central, 2), bool(n.get("entradilla")), n["fecha"])
-        salida.append([noticias[k] for k in sorted(g, key=clave, reverse=True)])
+        orden = sorted(g, key=clave, reverse=True)
+        for k in orden:  # cuánto se parece cada una a la principal
+            noticias[k]["_cerca"] = 1.0 if k == orden[0] else round(max(parecido(k, orden[0]), coseno(todo[k], todo[orden[0]])), 2)
+        salida.append([noticias[k] for k in [orden[0]] + sorted(orden[1:], key=lambda k: noticias[k]["_cerca"], reverse=True)])
     return salida
 
 
@@ -364,7 +370,7 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
         # Entre dos que cuentan lo mismo, primero la que está en abierto
         if es_suscriptores(cab, an):
             abierta = next((n for n in g[1:] if not es_suscriptores(n, an) and n["fuente"] not in ("BOA", "BOE")
-                            and n["puntos"] >= min(cab["puntos"], minimo)), None)
+                            and n["_cerca"] >= 0.3 and n["puntos"] >= min(cab["puntos"], minimo)), None)
             cab = abierta or cab
         demas = [n for n in g if n is not cab]
         vistos, variadas, repetidas = {cab["fuente"]}, [], []

@@ -89,6 +89,13 @@ apartados:
       - 'Guardia Civil'
       - 'UCO'
       - 'trama'
+      - 'Ibercaja Estadio'
+      - 'Fundación Ibercaja'
+      - 'hackathon'
+      - 'alumno'
+      - 'estudiante'
+      - 'premio'
+      - 'gala'
     exige_empresa: true         # además, tiene que hablar de alguna empresa (lista más abajo)
     prensa:
       - '"inversión extranjera" Aragón'
@@ -187,6 +194,8 @@ apartados:
       - 'cafetería'
       - 'solidario'
       - 'solidaria'
+      - 'calderilla'
+      - 'regalo'
       - 'comercio exterior'
     # Aperturas y tiendas: solo interesan si son de una gran cadena
     solo_grandes_cadenas: ['abre', 'abrirá', 'apertura', 'inaugura', 'tienda', 'local', 'traspaso', 'barrio', 'cierra']
@@ -240,6 +249,7 @@ apartados:
 
   - nombre: "Planes de Interés General de Aragón (PIGA)"
     prioridad: 3
+    avisar_si_esta_en_intel: true   # añade "Ver «Posibles Intel»" si alguno sale allí
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'interés general'
       - 'PIGA'

@@ -71,7 +71,8 @@ class Analizador:
 
     # --------------------------------------------------------- puntos
     def puntuar(self, n: dict) -> tuple[int, list[str]]:
-        t, p = texto(n), self.i["puntos"]
+        # El nombre del departamento no es una pista de que se hable de minas
+        t, p = re.sub(r"(?i)energ[ií]a y minas", "", texto(n)), self.i["puntos"]
         hecho = self.busca(t, self.i["hechos_concretos"])
         cifra = bool(re.search(
             r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores)",
@@ -149,6 +150,12 @@ tras un una uno unos unas y ya como cuando gobierno aragon aragones aragonesa za
 millones euros nuevo nueva ano anos 2026 2027 orden anuncio resolucion diciembre noviembre""".split())
 
 
+# Titulares que piden, opinan o anuncian posibilidades: no encabezan un grupo si hay uno con el hecho consumado
+SIN_CONSUMAR = ["pide*", "petición", "solicit*", "exig*", "reclam*", "descart*", "consider*", "podría", "critic*",
+                "defiend*", "asegura*", "celebra*", "carga", "cargan", "reaccion*", "desconcierto", "lament*",
+                "argument*", "tras", "sobre"]
+
+
 def _tokens(t: str) -> set[str]:
     return {w[:6] for w in re.findall(r"[a-z0-9]{3,}", normalizar(t)) if w not in VACIAS}
 
@@ -203,7 +210,8 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             n = noticias[k]
             politica = bool(an.busca(n["titulo"], an.i["politica"]))
             central = sum(parecido(k, j) for j in g if j != k)
-            return (an.puntuar(n)[0], not politica, round(central, 2), bool(n.get("entradilla")), n["fecha"])
+            consumado = bool(an.busca(n["titulo"], an.i["hechos_concretos"])) and not an.busca(n["titulo"], SIN_CONSUMAR)
+            return (an.puntuar(n)[0], consumado, not politica, round(central, 2), bool(n.get("entradilla")), n["fecha"])
         orden = sorted(g, key=clave, reverse=True)
         cabeza = orden[0]
         lista = [noticias[k] for k in orden]
@@ -252,7 +260,9 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
         cab["apartado"] = cab["apartado"] or next((n["apartado"] for n in g if n["apartado"]), None)
         entradas.append(cab)
     candidatas = sorted((c for c in entradas if c["puntos"] >= minimo),
-                        key=lambda c: (c["puntos"], len(c["tambien"]) + len(c["mas"]), c["fecha"]), reverse=True)
+                        # Con los mismos puntos: primero las que cuentan un hecho y las que reúnen más pistas
+                        key=lambda c: (c["puntos"], "hecho concreto" in [m.lower() for m in c["motivos"]],
+                                       len(c["motivos"]), len(c["tambien"]) + len(c["mas"]), c["fecha"]), reverse=True)
     elegidas = candidatas[: intel["maximo_de_noticias"]]
     por_apartado[INTEL] = elegidas
     for c in entradas:

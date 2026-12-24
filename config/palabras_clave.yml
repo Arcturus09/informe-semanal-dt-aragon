@@ -13,8 +13,8 @@
 #
 #   titular_debe_contener: filtro de seguridad para la prensa: la noticia
 #             solo entra si su TITULAR contiene alguna de estas palabras
-#             (vale el principio de la palabra: 'export' sirve para
-#             exportación, exportaciones, exportadores...).
+#             (palabra completa, en singular o plural; con * al final vale
+#             cualquier terminación: 'export*').
 #   prensa:   búsquedas en Heraldo de Aragón y Agencia EFE.
 #             Se escriben como en Google: las comillas buscan la frase
 #             exacta y OR significa "una cosa u otra".
@@ -29,22 +29,64 @@ apartados:
   - nombre: "Empresas aragonesas e inversión extranjera"
     prioridad: 6
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
-      - 'invers'
-      - 'invert'
-      - 'invier'
+      - 'inversión'
+      - 'inversor*'
+      - 'inviert*'
+      - 'invert*'
       - 'millones'
       - 'planta'
       - 'fábrica'
       - 'factoría'
       - 'multinacional'
       - 'centro de datos'
-      - 'implant'
+      - 'implanta'
+      - 'implantación'
       - 'ampliación'
       - 'amplía'
       - 'desembarca'
+      - 'desembarco'
       - 'adquiere'
+      - 'adquisición'
+      - 'compra'
       - 'facturación'
-      - 'exporta'
+      - 'factura'
+      - 'ERE'
+      - 'ERTE'
+      - 'empresa'
+      - 'fabricar'
+      - 'fabricante'
+      - 'sede'
+    titular_no_debe_contener:   # si aparece alguna, no va en este apartado
+      - 'Universidad'
+      - 'Unizar'
+      - 'Diputación'
+      - 'DPZ'
+      - 'DPH'
+      - 'DPT'
+      - 'presupuesto'
+      - 'Ayuntamiento'
+      - 'iglesia'
+      - 'colegio'
+      - 'hospital'
+      - 'residencia'
+      - 'carretera'
+      - 'entradas'
+      - 'fósil'
+      - 'gimnasio'
+      - 'Consumo'
+      - 'PSOE'
+      - 'PP'
+      - 'Vox'
+      - 'CHA'
+      - 'vivienda'
+      - 'comedor'
+      - 'subvención'
+      - 'IVA'
+      - 'árbol'
+      - 'Guardia Civil'
+      - 'UCO'
+      - 'trama'
+    exige_empresa: true         # además, tiene que hablar de alguna empresa (lista más abajo)
     prensa:
       - '"inversión extranjera" Aragón'
       - 'multinacional Aragón inversión'
@@ -56,12 +98,18 @@ apartados:
   - nombre: "Comercio exterior"
     prioridad: 4
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
-      - 'export'
-      - 'import'
+      - 'exportación'
+      - 'exportador'
+      - 'exporta'
+      - 'exportan'
+      - 'importación'
+      - 'importador'
       - 'arancel'
-      - 'internacionaliz'
+      - 'internacionalización'
+      - 'internacionaliza*'
       - 'comercio exterior'
-      - 'mercados exteriores'
+      - 'mercado exterior'
+      - 'mercado internacional'
       - 'ICEX'
       - 'balanza comercial'
       - 'misión comercial'
@@ -86,12 +134,25 @@ apartados:
       - 'rebajas'
       - 'Black Friday'
       - 'ventas'
-      - 'consumo'
-      - 'mercado'
-      - 'festivos'
+      - 'mercado municipal'
+      - 'festivo de apertura'
+      - 'festivo comercial'
+      - 'apertura en festivos'
       - 'centro comercial'
       - 'hipermercado'
       - 'supermercado'
+    titular_no_debe_contener:   # si aparece alguna, no va en este apartado
+      - 'desaloj*'
+      - 'gas'
+      - 'oferta de empleo'
+      - 'ofertas de empleo'
+      - 'olor'
+      - 'PSOE'
+      - 'PP'
+      - 'Vox'
+      - 'Francia'
+      - 'coche'
+      - 'corte'
     prensa:
       - '"comercio minorista" Aragón'
       - '"pequeño comercio" Zaragoza OR Huesca OR Teruel'
@@ -111,7 +172,19 @@ apartados:
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'Aragón Exterior'
       - 'AREX'
-      - 'Cámara'
+      - 'Cámara de Comercio'
+      - 'Cámara de Zaragoza'
+      - 'Cámara de Huesca'
+      - 'Cámara de Teruel'
+      - 'Cámara Alemana'
+      - 'Cámara Oficial'
+      - 'la Cámara'
+      - 'Cámaras de Comercio'
+    titular_no_debe_contener:   # si aparece alguna, no va en este apartado
+      - 'trufa'
+      - 'Cámara de Cuentas'
+      - 'videovigilancia'
+      - 'cámara frigorífica'
     prensa:
       - '"Aragón Exterior"'
       - 'AREX Aragón'
@@ -145,25 +218,25 @@ apartados:
     prioridad: 3
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'clúster'
-      - 'cluster'
-      - 'federación de empresari'
+      - 'federación de empresario*'
       - 'federación empresarial'
-      - 'confederación de empresari'
+      - 'confederación de empresario*'
       - 'asociación empresarial'
-      - 'asociación de empresari'
+      - 'asociación de empresario*'
       - 'asociación de comerciantes'
+      - 'organización empresarial'
       - 'CEOE'
       - 'CEPYME'
       - 'patronal'
-      - 'empresarios'
+      - 'empresario'
       - 'gremio'
       - 'CAAR'
       - 'ALIA'
       - 'AERA'
       - 'TECNARA'
       - 'ZINNAE'
-      - 'IDiA'
-      - 'Zepyme'
+      - 'IDIA'
+      - 'Arahealth'
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'Maestrazgo'            # es un proyecto eólico, no un clúster de empresas
       - 'Montañismo'
@@ -242,6 +315,42 @@ boletines_descartar:
   - 'gallinas'
   - 'broilers'
   - 'purines'
+  # Obras de particulares, riegos y cultivos
+  - 'vivienda unifamiliar'
+  - 'puesta en cultivo'
+  - 'puesta en riego'
+  - 'concentración parcelaria'
+  - 'regantes'
+  - 'regadío'
+  - 'captación de agua'
+  - 'abastecimiento municipal'
+  - 'forestal'
+  - 'pistas de esquí'
+
+# ---------------------------------------------------------------------
+# Para los apartados con "exige_empresa: true": el titular o la entradilla
+# tienen que contener alguna de estas palabras (o una empresa o sector de
+# posibles_intel.yml)
+# ---------------------------------------------------------------------
+palabras_de_empresa:
+  - 'empresa'
+  - 'empresarial'
+  - 'compañía'
+  - 'grupo'
+  - 'firma'
+  - 'fabricante'
+  - 'fábrica'
+  - 'factoría'
+  - 'industria'
+  - 'industrial'
+  - 'cooperativa'
+  - 'bodega'
+  - 'startup'
+  - 'fondo de inversión'
+  - 'planta de'
+  - 'centro de datos'
+  - 'plantilla'
+  - 'trabajador'
 
 # ---------------------------------------------------------------------
 # MEDIOS DE PRENSA en los que se busca (dominio web y nombre visible)

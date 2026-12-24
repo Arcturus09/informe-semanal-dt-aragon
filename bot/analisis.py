@@ -8,7 +8,7 @@ from functools import lru_cache
 
 import yaml
 
-from bot.comun import RAIZ, contiene_alguna, normalizar
+from bot.comun import RAIZ, normalizar
 
 CONFIG_INTEL = RAIZ / "config" / "posibles_intel.yml"
 INTEL = "Posibles Intel"
@@ -120,12 +120,17 @@ class Analizador:
             return None
         for ap in sorted(self.cfg["apartados"], key=lambda a: a.get("prioridad", 50)):
             filtro = ap["titular_debe_contener"]
-            if not filtro or contiene_alguna(n["titulo"], ap.get("titular_no_debe_contener") or []):
+            if not filtro or self.busca(n["titulo"], ap.get("titular_no_debe_contener")):
                 continue
-            normales = [x for x in filtro if x.upper() not in self.mayus]
-            siglas = [x for x in filtro if x.upper() in self.mayus]
-            if contiene_alguna(n["titulo"], normales) or self.busca(n["titulo"], siglas):
-                return ap["nombre"]
+            if not self.busca(n["titulo"], filtro):
+                continue
+            # Segundo filtro opcional: que además se hable de empresas (titular o entradilla)
+            if ap.get("exige_empresa") and not (
+                    self.busca(texto(n), self.cfg.get("palabras_de_empresa"))
+                    or any(self.busca(texto(n), v) for k in ("empresa_y_exterior", "logistica_y_automocion")
+                           for v in self.i[k].values())):
+                continue
+            return ap["nombre"]
         return None
 
     def interesa(self, n: dict) -> bool:
@@ -173,8 +178,13 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
                 grupos.append(fijos[fijo])
             fijos[fijo].append(k)
             continue
+        if n["fuente"] in ("BOA", "BOE"):
+            grupos.append([k])  # los títulos oficiales se parecen aunque traten de cosas distintas
+            continue
         mejor, valor = None, 0.0
         for g in grupos:
+            if noticias[g[0]]["fuente"] in ("BOA", "BOE") and not any(g is f for f in fijos.values()):
+                continue
             if any(g is f for f in fijos.values()):
                 v = max(parecido(k, j) for j in g)
                 v = v if v >= 0.55 else 0

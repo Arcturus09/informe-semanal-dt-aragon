@@ -221,6 +221,10 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analiza
     dias = [desde + timedelta(days=i) for i in range((hasta - desde).days + 1)]
 
     def guardar(e, medio, google: bool):
+        # Google cuela a veces noticias de otros medios: se comprueba la procedencia
+        if google and not (e.get("source") or {}).get("href", "").rstrip("/").endswith(medio["dominio"]):
+            anotar(medio["nombre"], de_otros_medios=1)
+            return
         titulo = limpio(e.get("title"))
         if google:
             titulo = re.sub(r"\s+-\s+(?:EFE\s+-\s+)?[^-]+$", "", titulo).strip()
@@ -261,7 +265,8 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analiza
     utiles = []
     for (medio, _), n in salida.items():
         anotar(medio, titulares_leidos=1)
-        if an.interesa(n):
+        # De un medio nacional interesa lo que cita Aragón o, si aún no hay entradilla, lo que trae varias pistas
+        if an.interesa(n) and (an.de_aragon(n) or ("news.google" in n["url"] and an.puntuar(n)[0] >= 4)):
             anotar(medio, coincidencias=1)
             utiles.append(n)
     return utiles
@@ -376,6 +381,8 @@ def main() -> int:
         n["recogido"] = ahora
     almacen, anadidas = fusionar(cargar_almacen(), nuevas)
     completar(almacen, cfg, an, a.max_fichas)
+    # Con la entradilla ya se sabe si trata de Aragón: lo demás no se guarda
+    almacen = [n for n in almacen if not n.get("ficha") or an.de_aragon(n)]
     guardar_almacen(almacen)
     diag["nuevas_guardadas"] = anadidas
     for f in diag["fuentes"].values():

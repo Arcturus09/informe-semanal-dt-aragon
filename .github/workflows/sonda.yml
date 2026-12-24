@@ -13,7 +13,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: |
           while read -r d h; do
-            python -m bot.recoger --desde "$d" --hasta "$h" --max-fichas 260
+            python -m bot.recoger --desde "$d" --hasta "$h" --max-fichas 400
             cp data/diagnostico.json "data/diagnostico-$h.json"
           done < prueba.txt
       - run: |

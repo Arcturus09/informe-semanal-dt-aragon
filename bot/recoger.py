@@ -24,6 +24,7 @@ from bot.comun import (DIAGNOSTICO, MADRID, cargar_almacen, cargar_config, clave
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"}
 TIMEOUT = 40
+MINUTOS_FICHAS = 12  # tiempo máximo para completar enlaces y entradillas
 MAX_FICHAS = 150  # noticias por ejecución de las que se busca enlace original y entradilla
 diag: dict = {"ejecucion": datetime.now(MADRID).isoformat(timespec="seconds"), "fuentes": {}}
 
@@ -39,10 +40,10 @@ def anotar(fuente: str, **datos) -> None:
             d[k] = v
 
 
-def obtener(url: str, **kw) -> requests.Response:
+def obtener(url: str, esperas=(10, 30, None), **kw) -> requests.Response:
     """GET con reintentos si no hay conexión, el servidor falla o pide ir más despacio."""
     cabeceras = {**UA, **kw.pop("headers", {})}
-    for espera in (10, 30, None):
+    for espera in esperas:
         try:
             r = requests.get(url, headers=cabeceras, timeout=TIMEOUT, **kw)
             if r.status_code not in (429, 502, 503, 504) or espera is None:
@@ -279,7 +280,7 @@ def enlace_original(url: str) -> str:
     if "news.google." not in url or not m:
         return url
     try:
-        r = obtener(f"https://news.google.com/rss/articles/{m.group(1)}")
+        r = obtener(f"https://news.google.com/rss/articles/{m.group(1)}", esperas=(5, None))
         firma = re.search(r'data-n-a-sg="([^"]+)"', r.text)
         sello = re.search(r'data-n-a-ts="([^"]+)"', r.text)
         if not firma or not sello:
@@ -319,7 +320,7 @@ def entradilla_publica(url: str) -> str:
     try:
         if not permitido(url):
             return ""
-        r = obtener(url)
+        r = obtener(url, esperas=(None,))
         if not r.ok:
             return ""
         if "charset" not in r.headers.get("Content-Type", ""):
@@ -339,19 +340,26 @@ def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int) -> N
     pendientes = [n for n in noticias if n["fuente"] in medios and not n.get("ficha")
                   and ("news.google" in n["url"] or not n.get("entradilla"))]
     pendientes.sort(key=lambda n: (n["fecha"][:7], an.puntuar(n)[0]), reverse=True)
-    hechas = 0
+    hechas = fallos = 0
+    limite = time.monotonic() + MINUTOS_FICHAS * 60
     for n in pendientes[:maximo]:
+        if time.monotonic() > limite:
+            break
         if "news.google" in n["url"]:
+            if fallos >= 6:  # Google pide parar: se deja para la próxima ejecución
+                continue
             n["url"] = enlace_original(n["url"])
-            time.sleep(1)
+            time.sleep(1.5)
         if "news.google" in n["url"]:
+            fallos += 1
             continue
+        fallos = 0
         if not n.get("entradilla") and not medios[n["fuente"]].get("solo_titulares"):
             n["entradilla"] = entradilla_publica(n["url"])
             time.sleep(0.5)
         n["ficha"] = True
         hechas += 1
-    diag["fichas"] = {"pendientes": len(pendientes), "completadas": hechas}
+    diag["fichas"] = {"pendientes": len(pendientes), "completadas": hechas, "google_ha_frenado": fallos >= 6}
 
 
 # ------------------------------------------------------------------- main

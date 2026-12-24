@@ -1,70 +1,70 @@
 {
- "ejecucion": "2026-12-24T15:29:31+01:00",
+ "ejecucion": "2026-12-24T17:51:53+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 8,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 3,
+   "coincidencias": 4,
    "estado": "bien"
   },
   "BOA": {
-   "peticiones": 8,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 14,
-   "registros_leidos": 214,
+   "coincidencias": 13,
    "dias_sin_boletin": 2,
+   "registros_leidos": 192,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 45,
+   "peticiones": 55,
    "errores": [],
-   "coincidencias": 45,
-   "de_otros_medios": 249,
-   "titulares_leidos": 664,
+   "coincidencias": 149,
+   "de_otros_medios": 291,
+   "titulares_leidos": 601,
    "estado": "bien"
   },
   "Aragón Hoy": {
-   "peticiones": 10,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 12,
-   "titulares_leidos": 65,
+   "coincidencias": 5,
+   "titulares_leidos": 35,
    "estado": "bien"
   },
   "Go Aragón": {
-   "peticiones": 9,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 18,
-   "titulares_leidos": 56,
+   "coincidencias": 8,
+   "titulares_leidos": 30,
    "estado": "bien"
   },
   "Aragón Digital": {
-   "peticiones": 9,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 37,
-   "titulares_leidos": 387,
+   "coincidencias": 20,
+   "titulares_leidos": 306,
    "estado": "bien"
   },
   "elEconomista": {
-   "peticiones": 18,
+   "peticiones": 23,
    "errores": [],
-   "coincidencias": 14,
-   "de_otros_medios": 359,
-   "titulares_leidos": 628,
+   "coincidencias": 16,
+   "de_otros_medios": 414,
+   "titulares_leidos": 536,
    "estado": "bien"
   },
   "Agencia EFE": {
-   "peticiones": 18,
+   "peticiones": 23,
    "errores": [],
-   "coincidencias": 8,
-   "de_otros_medios": 274,
-   "titulares_leidos": 677,
+   "coincidencias": 7,
+   "de_otros_medios": 328,
+   "titulares_leidos": 544,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 16,
-  "completadas": 16,
+  "pendientes": 725,
+  "completadas": 597,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 17
+ "nuevas_guardadas": 456
 }

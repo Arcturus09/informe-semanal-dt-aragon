@@ -56,6 +56,8 @@ apartados:
       - 'fabricar'
       - 'fabricante'
       - 'sede'
+      - 'centro logístico'
+      - 'plataforma logística'
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'Universidad'
       - 'Unizar'

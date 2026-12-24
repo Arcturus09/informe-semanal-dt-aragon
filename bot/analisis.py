@@ -68,7 +68,8 @@ class Analizador:
             self.busca(completo(n), self.i["referencias_aragon"]))
 
     def excluida(self, n: dict) -> bool:
-        return bool(self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
+        return bool(re.search(r"/(?:deportes|ocio|gastronomia)/", n["url"])
+                    or self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
 
     def seguidas(self) -> list[str]:
         """Empresas y términos que interesan aunque no den puntos."""
@@ -86,6 +87,8 @@ class Analizador:
             terminos += ap.get("tambien_en_texto") or []
         plano, pistas = normalizar(cuerpo), []
         for t in dict.fromkeys(str(x) for x in terminos):
+            if normalizar(t) in self.ambiguas:
+                continue  # las ambiguas solo cuentan en el titular o la entradilla
             may = t.upper() in self.mayus
             donde = cuerpo if may else plano
             if len(_patron(t, may).findall(donde)) >= 2 or _patron(t, may).search(donde[:500]):

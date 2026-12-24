@@ -256,7 +256,8 @@ def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
     gris = "color:#666;font-size:12px"
 
     def direccion(u):
-        return f'<br><a href="{e(u)}" style="{gris};word-break:break-all">{e(u)}</a>'
+        # Texto simple: el titular ya lleva el enlace, y así el correo no pasa del tamaño que recorta Gmail
+        return f'<br><span style="{gris}">{e(u)}</span>'
     p = ['<div style="font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#1d1d1f;max-width:760px">',
          '<p style="color:#a3122a;font-weight:bold;font-size:12px;letter-spacing:1px;margin:0">'
          'DIRECCIÓN TERRITORIAL DE COMERCIO E ICEX · ARAGÓN</p>',
@@ -273,8 +274,7 @@ def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
             p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{nota}</p>')
         for c in items:
             if c.get("breve"):
-                p.append(f'<div style="margin:7px 0"><a href="{e(c["url"])}" style="color:#1d1d1f">{e(c["titulo"])}</a>'
-                         f'<span style="{gris}">{marca(c, cfg)} {restantes(c)}</span>{direccion(c["url"])}</div>')
+                p.append(f'<p><a href="{e(c["url"])}">{e(c["titulo"])}</a>{marca(c, cfg)} {restantes(c)}<br>{e(c["url"])}</p>')
                 continue
             d = date.fromisoformat(c["fecha"])
             p.append(f'<div style="margin:12px 0"><a href="{e(c["url"])}" style="color:#1d1d1f;font-weight:bold">'

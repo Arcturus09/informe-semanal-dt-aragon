@@ -233,6 +233,8 @@ operaciones_corporativas:
   - 'absorbe*'
   - 'absorberá'
   - 'toma el control'
+  - 'puja'
+  - 'pujan'
   - 'entra en el capital'
 
 # ------------------------------------------------------- HECHO CONCRETO
@@ -331,6 +333,7 @@ actos_y_formacion:
   - 'estudiante'
   - 'beca'
   - 'olimpiada'
+  - 'campeonato'
   - 'campus'
   - 'taller'
 
@@ -348,6 +351,10 @@ deportes_sucesos_ocio:
   - 'montañero'
   - 'esquí'
   - 'maratón'
+  - 'Liga'
+  - 'Copa'
+  - 'crónica'
+  - 'remontada'
   - 'atletismo'
   - 'ciclista'
   - 'deportivo'

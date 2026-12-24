@@ -120,7 +120,9 @@ class Analizador:
         def grupos(clave: str) -> list[str]:
             hallados = []
             for nombre, lista in self.i[clave].items():
-                ok = [x for x in self.busca(t_todo, lista) if normalizar(x) not in self.ambiguas or apoyo]
+                # El texto completo solo cuenta para los temas estratégicos: una marca citada
+                # de pasada no convierte la noticia en "de empresa extranjera"
+                ok = [x for x in self.busca(t_todo if clave == "temas_estrategicos" else t, lista) if normalizar(x) not in self.ambiguas or apoyo]
                 if ok:
                     hallados.append(nombre)
             return hallados

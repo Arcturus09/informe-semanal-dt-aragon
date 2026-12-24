@@ -1,36 +1,66 @@
 {
- "ejecucion": "2026-12-24T12:29:10+01:00",
+ "ejecucion": "2026-12-24T12:58:05+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 2,
-   "errores": [
-    "2026-12-24: ConnectTimeout: HTTPSConnectionPool(host='www.boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261224 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boe.es', port=443) at 0x7fd71cbad670>, 'Connection to www.boe.es timed out. (connect timeout=",
-    "2026-12-23: ConnectTimeout: HTTPSConnectionPool(host='www.boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261223 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boe.es', port=443) at 0x7fd71cbaeba0>, 'Connection to www.boe.es timed out. (connect timeout="
-   ],
-   "coincidencias": 0
+   "peticiones": 7,
+   "errores": [],
+   "coincidencias": 2,
+   "estado": "bien"
   },
   "BOA": {
-   "peticiones": 2,
-   "errores": [
-    "2026-12-24: ConnectTimeout: HTTPSConnectionPool(host='www.boa.aragon.es', port=443): Max retries exceeded with url: /cgi-bin/EBOA/BRSCGI?CMD=VERLST&OUTPUTMODE=JSON&BASE=BOLE&DOCS=1-1000&SEC=OPENDATABOAJSON&SORT=-PUBL&SEPARADOR=&@PUBL-GE=20261224&@PUBL-LE=20261224 (Caused by ConnectTimeoutError(<HTTP",
-    "2026-12-23: ConnectTimeout: HTTPSConnectionPool(host='www.boa.aragon.es', port=443): Max retries exceeded with url: /cgi-bin/EBOA/BRSCGI?CMD=VERLST&OUTPUTMODE=JSON&BASE=BOLE&DOCS=1-1000&SEC=OPENDATABOAJSON&SORT=-PUBL&SEPARADOR=&@PUBL-GE=20261223&@PUBL-LE=20261223 (Caused by ConnectTimeoutError(<HTTP"
-   ],
-   "coincidencias": 0
-  },
-  "Agencia EFE": {
-   "peticiones": 5,
+   "peticiones": 7,
    "errores": [],
-   "coincidencias": 1,
-   "descartadas_por_titular": 1
+   "coincidencias": 24,
+   "registros_leidos": 192,
+   "dias_sin_boletin": 2,
+   "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 25,
-   "errores": [
-    "\"comercio minorista\" Aragón: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22comercio+minorista%22+Arag%C3%B3n+site%3Aheraldo.es+when%3A2d&hl=es&gl=ES&ceid=ES:es"
-   ],
-   "coincidencias": 4,
-   "descartadas_por_titular": 99
+   "peticiones": 42,
+   "errores": [],
+   "coincidencias": 99,
+   "titulares_leidos": 532,
+   "estado": "bien"
+  },
+  "Aragón Hoy": {
+   "peticiones": 7,
+   "errores": [],
+   "coincidencias": 9,
+   "titulares_leidos": 45,
+   "estado": "bien"
+  },
+  "Go Aragón": {
+   "peticiones": 7,
+   "errores": [],
+   "coincidencias": 13,
+   "titulares_leidos": 31,
+   "estado": "bien"
+  },
+  "Aragón Digital": {
+   "peticiones": 7,
+   "errores": [],
+   "coincidencias": 38,
+   "titulares_leidos": 302,
+   "estado": "bien"
+  },
+  "elEconomista": {
+   "peticiones": 17,
+   "errores": [],
+   "coincidencias": 135,
+   "titulares_leidos": 510,
+   "estado": "bien"
+  },
+  "Agencia EFE": {
+   "peticiones": 17,
+   "errores": [],
+   "coincidencias": 113,
+   "titulares_leidos": 604,
+   "estado": "bien"
   }
  },
- "nuevas_guardadas": 1
+ "fichas": {
+  "pendientes": 386,
+  "completadas": 260
+ },
+ "nuevas_guardadas": 349
 }

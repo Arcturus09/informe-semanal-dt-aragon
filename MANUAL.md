@@ -4,19 +4,31 @@ Todo se hace desde la web de GitHub, sin instalar nada ni tocar código.
 
 ---
 
-## 1. Cambiar las palabras clave
+## 1. Cambiar las palabras clave y los puntos
 
-1. Abre [`config/palabras_clave.yml`](config/palabras_clave.yml) y pulsa el **lápiz** (arriba a la derecha).
-2. Cada apartado del informe tiene:
-   - **`prensa`**: búsquedas en Heraldo y EFE. Se escriben como en Google: `"frase exacta"`, `palabra1 palabra2` (las dos), `A OR B` (una u otra).
-   - **`boletines`**: palabras que se buscan en los **títulos** del BOA y del BOE. Basta con que aparezca una. Da igual mayúsculas o tildes.
-3. Para **añadir** una búsqueda, copia una línea de la lista y cámbiale el texto, respetando los espacios del principio y las comillas simples `'...'`.
-4. Pulsa **Commit changes** (botón verde).
-5. En un par de minutos se genera una **vista previa** con los últimos 7 días: https://arcturus09.github.io/informe-semanal-dt-aragon/borrador.html
+Hay dos archivos, y los dos se editan igual:
+
+| Quiero cambiar... | Archivo |
+|---|---|
+| Qué entra en **Posibles Intel**: palabras, puntos, mínimo, empresas extranjeras, exclusiones | [`config/posibles_intel.yml`](config/posibles_intel.yml) |
+| Los **demás apartados**, los medios y los filtros del BOA y el BOE | [`config/palabras_clave.yml`](config/palabras_clave.yml) |
+
+1. Abre el archivo y pulsa el **lápiz** (arriba a la derecha).
+2. Para **añadir** una palabra, copia una línea de la lista y cámbiale el texto. Respeta los espacios del principio y las comillas simples: `- 'litio'`.
+3. Pulsa **Commit changes** (botón verde).
+4. A los 10-15 minutos hay una **vista previa** con los últimos 7 días, sin enviar ningún correo: https://arcturus09.github.io/informe-semanal-dt-aragon/borrador.html
+
+**Cómo se leen las palabras:** completas, en singular y plural, sin distinguir mayúsculas ni tildes. Con un asterisco al final vale cualquier terminación: `'inaugur*'` sirve para inaugura, inaugurará e inauguración. Las listas `boletines` son distintas: ahí basta el principio de la palabra.
+
+### Cambios habituales en Posibles Intel
+
+- **Entran demasiadas o muy pocas:** cambia `minimo_para_entrar` (ahora 4).
+- **Una empresa extranjera no puntúa:** añádela a la lista `"Empresa extranjera"`.
+- **Un asunto sale repetido:** añádelo a `asuntos`, con las palabras que lo identifican.
+- **Se cuela algo que no interesa:** añade la palabra a `deportes_sucesos_ocio`. Dejará de salir en los demás apartados y restará 3 puntos en Posibles Intel.
+- Las palabras nuevas de temas y empresas **se buscan solas** en Heraldo, elEconomista y EFE.
 
 > Si algo sale mal (por ejemplo, se borró un espacio), la pestaña **Actions** mostrará la ejecución en rojo. Basta con deshacer el cambio desde el historial del archivo (**History**).
-
-Para **quitar ruido** (noticias que se cuelan), añade palabras a `descartar_si_contiene` al final del archivo.
 
 ---
 
@@ -78,7 +90,11 @@ Mientras no se active, el bot **solo** envía a `CORREO_PRUEBAS` y bloquea cualq
 
 ## 6. Si algo falla
 
+- Si una fuente no responde, **el informe sale igual** y lo avisa al final, en «Avisos sobre las fuentes».
 - **Actions** muestra cada ejecución. En rojo = error; al pulsar se ve el motivo.
-- `data/diagnostico.json` indica, para cada fuente, cuántas consultas se hicieron, cuántas coincidencias hubo y los errores.
-- Si una web oficial cambia su formato (BOE o BOA), puede dejar de leerse esa fuente; las demás siguen funcionando.
-- GitHub Actions a veces retrasa las ejecuciones programadas unos minutos (raramente, más de una hora).
+- `data/diagnostico.json` indica, para cada fuente, su estado, cuántos titulares se leyeron y los errores.
+- GitHub retrasa las tareas programadas, a veces varias horas. Por eso las del lunes se piden desde la noche del domingo, y hay varias por si alguna no llega. Solo la primera envía el informe.
+
+## 7. Repetir una semana pasada
+
+Necesita Python: `python -m bot.recoger --desde 2026-12-14 --hasta 2026-12-20` y después `python -m bot.informe --semana 2026-12-21` (el lunes de publicación). No envía correos.

@@ -2,10 +2,14 @@ name: Informe semanal
 
 on:
   schedule:
-    # Todos los días a las 04:20 UTC (05:20 en invierno / 06:20 en verano, hora de Madrid).
-    # Recoge noticias a diario; los lunes, además, publica y envía el informe.
+    # Horas en UTC. GitHub suele ejecutar las tareas con mucho retraso (hasta 7 horas),
+    # así que las de la noche del domingo al lunes se piden muy pronto.
+    # Todos los días: recoge noticias.
     - cron: "20 4 * * *"
-    # Respaldo de los lunes por si GitHub se salta la anterior (no duplica el envío).
+    # Lunes: publica y envía el informe. La primera que llegue lo hace; las demás no lo repiten.
+    - cron: "13 23 * * 0"
+    - cron: "43 0 * * 1"
+    - cron: "23 2 * * 1"
     - cron: "47 5 * * 1"
     - cron: "17 7 * * 1"
   push:
@@ -32,7 +36,7 @@ concurrency:
 jobs:
   ejecutar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     env:
       TZ: Europe/Madrid
       GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}

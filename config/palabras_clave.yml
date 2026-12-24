@@ -321,7 +321,8 @@ boletines_descartar:
   - 'broilers'
   - 'purines'
   # Obras de particulares, riegos y cultivos
-  - 'vivienda unifamiliar'
+  - 'vivienda'
+  - 'para el riego'
   - 'puesta en cultivo'
   - 'puesta en riego'
   - 'concentración parcelaria'

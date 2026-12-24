@@ -72,7 +72,7 @@ class Analizador:
     # --------------------------------------------------------- puntos
     def puntuar(self, n: dict) -> tuple[int, list[str]]:
         # El nombre del departamento no es una pista de que se hable de minas
-        t, p = re.sub(r"(?i)energ[ií]a y minas", "", texto(n)), self.i["puntos"]
+        t, p = re.sub(r"(?i)energ(?:[ií]a|[eé]tica) y minas", "", texto(n)), self.i["puntos"]
         hecho = self.busca(t, self.i["hechos_concretos"])
         cifra = bool(re.search(
             r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores)",
@@ -153,7 +153,7 @@ millones euros nuevo nueva ano anos 2026 2027 orden anuncio resolucion diciembre
 # Titulares que piden, opinan o anuncian posibilidades: no encabezan un grupo si hay uno con el hecho consumado
 SIN_CONSUMAR = ["pide*", "petición", "solicit*", "exig*", "reclam*", "descart*", "consider*", "podría", "critic*",
                 "defiend*", "asegura*", "celebra*", "carga", "cargan", "reaccion*", "desconcierto", "lament*",
-                "argument*", "tras", "sobre"]
+                "argument*"]
 
 
 def _tokens(t: str) -> set[str]:
@@ -177,6 +177,7 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
 
     grupos: list[list[int]] = []
     fijos: dict[str, list[int]] = {}
+    oficiales: dict[str, list[int]] = {}
     for k, n in enumerate(noticias):
         fijo = next((a for a, pal in (an.i.get("asuntos") or {}).items() if an.busca(texto(n), pal)), None)
         if fijo:
@@ -186,7 +187,15 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             fijos[fijo].append(k)
             continue
         if n["fuente"] in ("BOA", "BOE"):
-            grupos.append([k])  # los títulos oficiales se parecen aunque traten de cosas distintas
+            # Los títulos oficiales se parecen aunque traten de cosas distintas: solo se unen
+            # las resoluciones calcadas (misma decisión sobre la misma promotora)
+            m = re.search(r"por (?:la|el) que (se (?:desestima|deniega|inadmite).{36})",
+                          normalizar(n["titulo"]))
+            clave_of = f"oficial {m.group(1)}" if m else f"oficial {k}"
+            if clave_of not in oficiales:
+                oficiales[clave_of] = []
+                grupos.append(oficiales[clave_of])
+            oficiales[clave_of].append(k)
             continue
         mejor, valor = None, 0.0
         for g in grupos:
@@ -211,7 +220,9 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             politica = bool(an.busca(n["titulo"], an.i["politica"]))
             central = sum(parecido(k, j) for j in g if j != k)
             consumado = bool(an.busca(n["titulo"], an.i["hechos_concretos"])) and not an.busca(n["titulo"], SIN_CONSUMAR)
-            return (an.puntuar(n)[0], consumado, not politica, round(central, 2), bool(n.get("entradilla")), n["fecha"])
+            puntos = an.puntuar(n)[0]
+            noticia = not n["titulo"].startswith(("¿", "Así "))
+            return (puntos >= an.i["minimo_para_entrar"], noticia, consumado, puntos, not politica, round(central, 2), bool(n.get("entradilla")), n["fecha"])
         orden = sorted(g, key=clave, reverse=True)
         cabeza = orden[0]
         lista = [noticias[k] for k in orden]
@@ -262,7 +273,7 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
     candidatas = sorted((c for c in entradas if c["puntos"] >= minimo),
                         # Con los mismos puntos: primero las que cuentan un hecho y las que reúnen más pistas
                         key=lambda c: (c["puntos"], "hecho concreto" in [m.lower() for m in c["motivos"]],
-                                       len(c["motivos"]), len(c["tambien"]) + len(c["mas"]), c["fecha"]), reverse=True)
+                                       c["fuente"] not in ("BOA", "BOE"), len(c["motivos"]), len(c["tambien"]) + len(c["mas"]), c["fecha"]), reverse=True)
     elegidas = candidatas[: intel["maximo_de_noticias"]]
     por_apartado[INTEL] = elegidas
     for c in entradas:

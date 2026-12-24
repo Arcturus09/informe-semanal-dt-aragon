@@ -1,22 +1,28 @@
 # Informe semanal de noticias · DT Comercio e ICEX Aragón
 
-Bot que cada día revisa el **BOE**, el **BOA**, **Heraldo de Aragón** y la **Agencia EFE**, guarda las noticias que encajan con las palabras clave y cada **lunes a primera hora** publica el informe de la semana anterior (con enlaces) en una página web y, si está configurado, lo envía por correo.
+Bot que cada día revisa los boletines oficiales y la prensa, guarda lo que encaja con las palabras clave y cada **lunes** publica el informe de la semana anterior en una página web y lo envía por correo.
 
 - **Web del informe:** https://arcturus09.github.io/informe-semanal-dt-aragon/
-- **Cambiar palabras clave:** [`config/palabras_clave.yml`](config/palabras_clave.yml)
+- **Puntos y palabras de Posibles Intel:** [`config/posibles_intel.yml`](config/posibles_intel.yml)
+- **Resto de apartados y medios:** [`config/palabras_clave.yml`](config/palabras_clave.yml)
 - **Manual de uso:** [MANUAL.md](MANUAL.md)
 
 Funciona entero en GitHub Actions: no hay que instalar nada en ningún ordenador.
 
-## Cómo funciona
+## Fuentes
 
-| Cuándo | Qué hace |
+| Fuente | Cómo se lee |
 |---|---|
-| Cada día (≈5:20 h) | Lee el sumario del BOE (API de datos abiertos), el BOA (datos abiertos JSON) y busca en Heraldo y EFE vía Google Noticias. Guarda lo que encaja en `data/noticias.json`. |
-| Cada lunes | Además, monta el informe de lunes a domingo anteriores en `docs/informes/AAAA-MM-DD.html`, actualiza el archivo y envía el correo. |
-| Al cambiar las palabras clave | Genera una vista previa de los últimos 7 días en `docs/borrador.html`, sin enviar nada. |
+| BOE y BOA | Datos abiertos oficiales |
+| Heraldo de Aragón, Aragón Hoy, Go Aragón, Aragón Digital | RSS propio y, para lo que ya no está en él, Google Noticias |
+| elEconomista | Solo titulares, por Google Noticias (su web no admite el acceso automático) |
+| Agencia EFE | Google Noticias (sus canales RSS no funcionan) |
 
-`data/diagnostico.json` resume la última ejecución: cuántas consultas se hicieron a cada fuente, cuántas coincidencias hubo y si alguna falló.
+## Código
+
+- `bot/recoger.py`: lee las fuentes y completa enlaces y entradillas.
+- `bot/analisis.py`: palabras, puntos, apartados y agrupación por asuntos.
+- `bot/informe.py`: página web y correo.
 
 ## Seguro del buzón oficial
 

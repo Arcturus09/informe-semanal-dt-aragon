@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import os
 import re
 import smtplib
@@ -16,13 +17,13 @@ from datetime import date, timedelta
 from email.message import EmailMessage
 from email.utils import formataddr
 
-from bot.comun import WEB, cargar_almacen, cargar_config, hoy
+from bot.analisis import INTEL, cargar_intel, montar
+from bot.comun import DIAGNOSTICO, WEB, cargar_almacen, cargar_config, hoy
 
 URL_WEB = "https://arcturus09.github.io/informe-semanal-dt-aragon/"
 REMITENTE_NOMBRE = "Informe semanal · DT Comercio Aragón"
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
-ORDEN_FUENTES = {"BOE": 0, "BOA": 1, "Heraldo de Aragón": 2, "Agencia EFE": 3}
 
 # =====================================================================
 #  SEGURO DEL BUZÓN OFICIAL
@@ -70,13 +71,36 @@ def seleccionar(inicio: date, fin: date) -> list[dict]:
     return [n for n in cargar_almacen() if i <= n.get("fecha", "") <= f]
 
 
-def agrupar(noticias: list[dict], cfg: dict) -> list[tuple[str, list[dict]]]:
-    grupos = []
-    for ap in cfg["apartados"]:
-        items = [n for n in noticias if n.get("apartado") == ap["nombre"]]
-        items.sort(key=lambda n: (ORDEN_FUENTES.get(n["fuente"], 9), n["fecha"]), reverse=False)
-        grupos.append((ap["nombre"], items))
-    return grupos
+def avisos_fuentes() -> list[str]:
+    """Fuentes que han fallado en la última recogida."""
+    if not DIAGNOSTICO.exists():
+        return []
+    fuentes = json.loads(DIAGNOSTICO.read_text(encoding="utf-8")).get("fuentes", {})
+    avisos = []
+    for nombre, f in fuentes.items():
+        if f.get("estado") == "caida":
+            avisos.append(f"{nombre}: no ha respondido. Puede faltar información de esta fuente.")
+        elif f.get("estado") == "parcial":
+            avisos.append(f"{nombre}: han fallado {len(f['errores'])} de {f['peticiones']} consultas. "
+                          "Puede faltar alguna noticia.")
+    return avisos
+
+
+def nombres_medios(cfg: dict) -> str:
+    n = ["BOE", "BOA"] + [m["nombre"] for m in cfg["medios"]]
+    return ", ".join(n[:-1]) + " y " + n[-1]
+
+
+def marca(n: dict, cfg: dict) -> str:
+    return " (suscriptores)" if any(m["nombre"] == n["fuente"] and m.get("suscriptores") for m in cfg["medios"]) else ""
+
+
+def vacio(nombre: str) -> str:
+    return "Sin candidatos esta semana." if nombre == INTEL else "Sin novedades esta semana."
+
+
+def contar(grupos) -> int:
+    return sum(1 + len(c["tambien"]) + len(c["mas"]) for _, items in grupos for c in items)
 
 
 def ancla(nombre: str) -> str:
@@ -86,7 +110,7 @@ def ancla(nombre: str) -> str:
 # ----------------------------------------------------------- web
 CSS = """
 :root{--bg:#f6f5f2;--card:#fff;--txt:#1d1d1f;--sub:#6b6b70;--line:#e4e2dc;--acc:#a3122a;
---boe:#1f5aa6;--boa:#b8860b;--her:#2e7d4f;--efe:#c2410c}
+--boe:#1f5aa6;--boa:#8a6508;--her:#2e7d4f;--efe:#b53c0b}
 @media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1f1f23;--txt:#ececef;--sub:#a0a0a8;
 --line:#2f2f35;--acc:#ff6b81;--boe:#7fb0ff;--boa:#f0c75e;--her:#6fd39a;--efe:#ff9a5c}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);
@@ -106,7 +130,11 @@ li a{color:var(--txt);text-decoration:none;font-weight:600}li a:hover{text-decor
 .meta{font-size:13px;color:var(--sub);margin-top:3px}
 .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;
 margin-right:6px;border:1px solid currentColor}
-.t-BOE{color:var(--boe)}.t-BOA{color:var(--boa)}.t-Heraldo{color:var(--her)}.t-EFE{color:var(--efe)}
+.tag{color:var(--sub)}.t-BOE{color:var(--boe)}.t-BOA{color:var(--boa)}.t-Heraldo{color:var(--her)}.t-EFE{color:var(--efe)}
+.intro{margin:4px 0 0}.url{font-size:12.5px;color:var(--sub);word-break:break-all;margin-top:3px}
+li a.dir,.url a{font-weight:400;color:var(--sub)}.motivo{color:var(--acc);font-weight:600;font-size:13px;margin-top:3px}
+.otras{font-size:14px;margin:6px 0 0;padding-left:12px;border-left:2px solid var(--line)}.otras p{margin:4px 0}
+.otras a{font-weight:500}section.intel{border:2px solid var(--acc)}
 .vacio{color:var(--sub);font-style:italic;margin:0}
 .aviso{background:color-mix(in srgb,var(--acc) 10%,var(--card));border:1px solid var(--acc);
 border-radius:12px;padding:10px 14px;font-size:14px}
@@ -127,35 +155,53 @@ def pagina(titulo: str, cuerpo: str) -> str:
             f'<style>{CSS}</style>\n</head>\n<body><div class="wrap">\n{cuerpo}\n</div></body>\n</html>\n')
 
 
-def html_informe(grupos, inicio, fin, fecha_inf, borrador: bool) -> str:
-    total = sum(len(g[1]) for g in grupos)
+def html_noticia(c: dict, cfg: dict, intel: bool) -> str:
+    e = html.escape
+    d = date.fromisoformat(c["fecha"])
+    det = f' · {e(c["detalle"])}' if c.get("detalle") else ""
+    p = [f'<li><a href="{e(c["url"])}" target="_blank" rel="noopener">{e(c["titulo"])}</a>']
+    if intel:
+        p.append(f'<div class="motivo">{e(" · ".join(c["motivos"]))} ({c["puntos"]} puntos)</div>')
+    if c.get("entradilla"):
+        p.append(f'<p class="intro">{e(c["entradilla"])}</p>')
+    p.append(f'<div class="meta"><span class="tag t-{clase_fuente(c["fuente"])}">{e(c["fuente"])}</span>'
+             f'{marca(c, cfg).strip()} {d.day}/{d.month}/{d.year}{det}</div>')
+    p.append(f'<div class="url"><a href="{e(c["url"])}">{e(c["url"])}</a></div>')
+
+    def enlaces(lista):
+        return "".join(f'<p><a href="{e(n["url"])}">{e(n["titulo"])}</a> · {e(n["fuente"])}{marca(n, cfg)}'
+                       f'<br><span class="url">{e(n["url"])}</span></p>' for n in lista)
+    if c["tambien"]:
+        p.append(f'<div class="otras"><p class="meta">La misma noticia en:</p>{enlaces(c["tambien"])}</div>')
+    if c["mas"]:
+        p.append(f'<div class="otras"><p class="meta">y {len(c["mas"])} más sobre este tema:</p>{enlaces(c["mas"])}</div>')
+    return "".join(p) + "</li>"
+
+
+def html_informe(grupos, inicio, fin, fecha_inf, borrador: bool, cfg: dict) -> str:
     e = html.escape
     partes = ['<header><div class="kicker">Dirección Territorial de Comercio e ICEX · Aragón</div>',
               f'<h1>Informe semanal de noticias{" (vista previa)" if borrador else ""}</h1>',
-              f'<p class="sub">Del {fecha_larga(inicio)} al {fecha_larga(fin)} · {total} referencias '
-              '· BOE, BOA, Heraldo de Aragón y Agencia EFE</p></header>']
+              f'<p class="sub">Del {fecha_larga(inicio)} al {fecha_larga(fin)} · {contar(grupos)} noticias '
+              f'· {e(nombres_medios(cfg))}</p></header>']
     if borrador:
         partes.append('<p class="aviso">Vista previa generada automáticamente para revisar los filtros. '
                       'No es el informe oficial de la semana.</p>')
     partes.append("<nav>" + "".join(
         f'<a href="#{ancla(n)}">{e(n)}<span>{len(items)}</span></a>' for n, items in grupos) + "</nav>")
     for nombre, items in grupos:
-        partes.append(f'<section id="{ancla(nombre)}"><h2>{e(nombre)}</h2>')
-        if not items:
-            partes.append('<p class="vacio">Sin novedades esta semana.</p></section>')
-            continue
-        partes.append("<ul>")
-        for n in items:
-            d = date.fromisoformat(n["fecha"])
-            det = f' · {e(n["detalle"])}' if n.get("detalle") else ""
-            partes.append(
-                f'<li><a href="{e(n["url"])}" target="_blank" rel="noopener">{e(n["titulo"])}</a>'
-                f'<div class="meta"><span class="tag t-{clase_fuente(n["fuente"])}">{e(n["fuente"])}</span>'
-                f'{d.day}/{d.month}/{d.year}{det}</div></li>')
-        partes.append("</ul></section>")
+        partes.append(f'<section id="{ancla(nombre)}"{" class=intel" if nombre == INTEL else ""}><h2>{e(nombre)}</h2>')
+        if items:
+            partes.append("<ul>" + "".join(html_noticia(c, cfg, nombre == INTEL) for c in items) + "</ul></section>")
+        else:
+            partes.append(f'<p class="vacio">{vacio(nombre)}</p></section>')
+    avisos = avisos_fuentes()
+    if avisos:
+        partes.append('<section id="avisos"><h2>Avisos sobre las fuentes</h2><ul>'
+                      + "".join(f"<li>{e(a)}</li>" for a in avisos) + "</ul></section>")
     partes.append(f'<footer>Generado automáticamente el {fecha_larga(fecha_inf)}. '
-                  f'<a href="index.html">Archivo de informes</a>. Las noticias de prensa se localizan '
-                  'mediante búsquedas por palabras clave; conviene revisarlas antes de difundir.</footer>')
+                  f'<a href="{URL_WEB}">Archivo de informes</a>. Las noticias se seleccionan por palabras clave; '
+                  'conviene revisarlas antes de difundir.</footer>')
     return pagina(f"Informe semanal {fecha_inf:%d-%m-%Y}", "\n".join(partes))
 
 
@@ -170,7 +216,7 @@ def html_indice() -> str:
         filas.append(f'<tr><td><a href="informes/{a.name}">Informe del lunes {fecha_larga(d)}</a></td></tr>')
     cuerpo = ('<header><div class="kicker">Dirección Territorial de Comercio e ICEX · Aragón</div>'
               '<h1>Informes semanales de noticias</h1><p class="sub">Un informe cada lunes con lo publicado '
-              'la semana anterior en BOE, BOA, Heraldo de Aragón y Agencia EFE.</p></header>')
+              'la semana anterior en los boletines oficiales y la prensa.</p></header>')
     if (WEB / "borrador.html").exists():
         cuerpo += '<p><a href="borrador.html">Ver la última vista previa (últimos 7 días)</a></p>'
     cuerpo += "<section><h2>Archivo</h2>" + (
@@ -180,34 +226,73 @@ def html_indice() -> str:
 
 
 # ----------------------------------------------------------- correo
-def html_correo(grupos, inicio, fin, url_informe: str) -> str:
+def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
     e = html.escape
-    total = sum(len(g[1]) for g in grupos)
+    gris = "color:#666;font-size:12px"
+
+    def direccion(u):
+        return f'<br><a href="{e(u)}" style="{gris};word-break:break-all">{e(u)}</a>'
     p = ['<div style="font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#1d1d1f;max-width:760px">',
          '<p style="color:#a3122a;font-weight:bold;font-size:12px;letter-spacing:1px;margin:0">'
          'DIRECCIÓN TERRITORIAL DE COMERCIO E ICEX · ARAGÓN</p>',
          '<h1 style="font-size:22px;margin:4px 0">Informe semanal de noticias</h1>',
          f'<p style="color:#555;margin:0 0 14px">Del {fecha_larga(inicio)} al {fecha_larga(fin)} · '
-         f'{total} referencias · <a href="{e(url_informe)}">Ver en la web</a></p>']
+         f'{contar(grupos)} noticias<br>Versión web: <a href="{e(url_informe)}">{e(url_informe)}</a></p>']
     for nombre, items in grupos:
         p.append(f'<h2 style="font-size:16px;border-bottom:2px solid #a3122a;padding-bottom:3px;'
-                 f'margin:20px 0 6px">{e(nombre)} ({len(items)})</h2>')
+                 f'margin:22px 0 6px">{e(nombre)} ({len(items)})</h2>')
         if not items:
-            p.append('<p style="color:#777;font-style:italic;margin:4px 0">Sin novedades esta semana.</p>')
-            continue
-        p.append('<ul style="margin:0;padding-left:18px">')
-        for n in items:
-            d = date.fromisoformat(n["fecha"])
-            p.append(f'<li style="margin:5px 0"><a href="{e(n["url"])}" style="color:#1d1d1f">'
-                     f'{e(n["titulo"])}</a> <span style="color:#777;font-size:12px">'
-                     f'[{e(n["fuente"])}, {d.day}/{d.month}]</span></li>')
-        p.append("</ul>")
-    p.append('<p style="color:#888;font-size:12px;margin-top:24px">Informe generado automáticamente. '
-             'Las noticias de prensa se localizan por palabras clave; conviene revisarlas antes de difundir.</p></div>')
+            p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{vacio(nombre)}</p>')
+        for c in items:
+            d = date.fromisoformat(c["fecha"])
+            p.append(f'<div style="margin:12px 0"><a href="{e(c["url"])}" style="color:#1d1d1f;font-weight:bold">'
+                     f'{e(c["titulo"])}</a> <span style="{gris}">[{e(c["fuente"])}{marca(c, cfg)}, {d.day}/{d.month}]</span>')
+            if nombre == INTEL:
+                p.append(f'<br><span style="color:#a3122a;font-size:13px">{e(" · ".join(c["motivos"]))}</span>')
+            if c.get("entradilla"):
+                p.append(f'<br>{e(c["entradilla"])}')
+            p.append(direccion(c["url"]))
+            for titulo, lista in (("La misma noticia en:", c["tambien"]),
+                                  (f'y {len(c["mas"])} más sobre este tema:', c["mas"])):
+                if lista:
+                    p.append(f'<div style="margin:6px 0 0 14px"><span style="{gris}">{titulo}</span>')
+                    p += [f'<div style="margin:4px 0;font-size:13px"><a href="{e(n["url"])}" style="color:#1d1d1f">'
+                          f'{e(n["titulo"])}</a> <span style="{gris}">[{e(n["fuente"])}{marca(n, cfg)}]</span>'
+                          f'{direccion(n["url"])}</div>' for n in lista]
+                    p.append("</div>")
+            p.append("</div>")
+    avisos = avisos_fuentes()
+    if avisos:
+        p.append('<h2 style="font-size:16px;margin:22px 0 6px">Avisos sobre las fuentes</h2><ul>'
+                 + "".join(f"<li>{e(a)}</li>" for a in avisos) + "</ul>")
+    p.append(f'<p style="{gris};margin-top:24px">Informe generado automáticamente por palabras clave; '
+             'conviene revisarlo antes de difundir.</p></div>')
     return "".join(p)
 
 
-def enviar(asunto: str, cuerpo_html: str) -> None:
+def texto_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
+    """El mismo informe en texto simple, para programas que no muestran HTML."""
+    t = [f"INFORME SEMANAL DE NOTICIAS\nDel {fecha_larga(inicio)} al {fecha_larga(fin)}\nVersión web: {url_informe}"]
+    for nombre, items in grupos:
+        t.append(f"\n== {nombre.upper()} ==")
+        if not items:
+            t.append(vacio(nombre))
+        for c in items:
+            t.append(f'\n* {c["titulo"]} [{c["fuente"]}{marca(c, cfg)}]')
+            if nombre == INTEL:
+                t.append("  Motivo: " + " · ".join(c["motivos"]))
+            if c.get("entradilla"):
+                t.append("  " + c["entradilla"])
+            t.append("  " + c["url"])
+            for n in c["tambien"] + c["mas"]:
+                t.append(f'  - {n["titulo"]} [{n["fuente"]}{marca(n, cfg)}]\n    {n["url"]}')
+    avisos = avisos_fuentes()
+    if avisos:
+        t.append("\n== AVISOS SOBRE LAS FUENTES ==\n" + "\n".join(avisos))
+    return "\n".join(t)
+
+
+def enviar(asunto: str, cuerpo_html: str, cuerpo_texto: str) -> None:
     usuario = os.environ.get("GMAIL_USUARIO", "").strip()
     clave = os.environ.get("GMAIL_CONTRASENA_APP", "").replace(" ", "").strip()
     if not usuario or not clave:
@@ -221,7 +306,7 @@ def enviar(asunto: str, cuerpo_html: str) -> None:
     msg["Subject"] = asunto
     msg["From"] = formataddr((REMITENTE_NOMBRE, usuario))
     msg["To"] = ", ".join(para)
-    msg.set_content("Este correo necesita un lector compatible con HTML. Versión web: " + URL_WEB)
+    msg.set_content(cuerpo_texto)
     msg.add_alternative(cuerpo_html, subtype="html")
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(usuario, clave)
@@ -235,10 +320,14 @@ def main() -> int:
     a.add_argument("--borrador", action="store_true")
     a.add_argument("--enviar", action="store_true")
     a.add_argument("--forzar", action="store_true", help="rehacer y reenviar aunque ya exista")
+    a.add_argument("--semana", type=date.fromisoformat, help="lunes de publicación, para repetir una semana")
     args = a.parse_args()
     cfg = cargar_config()
     inicio, fin, fecha_inf = periodo(args.borrador)
-    grupos = agrupar(seleccionar(inicio, fin), cfg)
+    if args.semana:  # repetir una semana pasada: se indica el lunes en que se publicó
+        fecha_inf = args.semana
+        inicio, fin = fecha_inf - timedelta(days=7), fecha_inf - timedelta(days=1)
+    grupos = montar(seleccionar(inicio, fin), cfg, cargar_intel())
     (WEB / "informes").mkdir(parents=True, exist_ok=True)
     (WEB / ".nojekyll").write_text("")
     if args.borrador:
@@ -246,19 +335,19 @@ def main() -> int:
     else:
         destino = WEB / "informes" / f"{fecha_inf.isoformat()}.html"
         url = URL_WEB + f"informes/{fecha_inf.isoformat()}.html"
-        if destino.exists() and not args.forzar:
+        if destino.exists() and not args.forzar and not args.semana:
             # Ejecución de respaldo: el informe de esta semana ya se hizo y se envió.
             print(f"El informe {destino.name} ya existe; no se repite ni se reenvía.")
             return 0
-    destino.write_text(html_informe(grupos, inicio, fin, fecha_inf, args.borrador), encoding="utf-8")
+    destino.write_text(html_informe(grupos, inicio, fin, fecha_inf, args.borrador, cfg), encoding="utf-8")
     (WEB / "index.html").write_text(html_indice(), encoding="utf-8")
     print(f"Informe escrito en {destino.relative_to(WEB.parent)} "
-          f"({sum(len(g[1]) for g in grupos)} referencias).")
+          f"({contar(grupos)} noticias).")
     if args.enviar:
         asunto = f"Informe semanal de noticias · {fecha_larga(inicio)} – {fecha_larga(fin)}"
         if args.borrador:
             asunto = "[PRUEBA] " + asunto
-        enviar(asunto, html_correo(grupos, inicio, fin, url))
+        enviar(asunto, html_correo(grupos, inicio, fin, url, cfg), texto_correo(grupos, inicio, fin, url, cfg))
     return 0
 
 

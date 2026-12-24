@@ -4,6 +4,7 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
+from datetime import date
 from functools import lru_cache
 
 import yaml
@@ -64,15 +65,46 @@ class Analizador:
         if self.medios.get(n["fuente"], {}).get("es_aragones"):
             return True
         return "/noticias/aragon/" in n["url"] or bool(
-            self.busca(texto(n), self.i["referencias_aragon"]))
+            self.busca(completo(n), self.i["referencias_aragon"]))
 
     def excluida(self, n: dict) -> bool:
         return bool(self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
 
+    def seguidas(self) -> list[str]:
+        """Empresas y términos que interesan aunque no den puntos."""
+        return [t for k in ("empresas_aragonesas", "otras_empresas", "otros_terminos") for t in self.i.get(k) or []]
+
+    def terminos_de_temas(self) -> list[str]:
+        t = [x for k in ("temas_estrategicos", "logistica_y_automocion", "empresa_y_exterior")
+             for lista in self.i[k].values() for x in lista] + self.seguidas()
+        return list(dict.fromkeys(t))
+
+    def pistas_del_texto(self, cuerpo: str) -> dict:
+        """Del texto público solo se guardan las palabras clave que contiene (repetidas o al principio)."""
+        terminos = self.terminos_de_temas() + self.i["referencias_aragon"]
+        for ap in self.cfg["apartados"]:
+            terminos += ap.get("tambien_en_texto") or []
+        plano, pistas = normalizar(cuerpo), []
+        for t in dict.fromkeys(str(x) for x in terminos):
+            may = t.upper() in self.mayus
+            donde = cuerpo if may else plano
+            if len(_patron(t, may).findall(donde)) >= 2 or _patron(t, may).search(donde[:500]):
+                pistas.append(t)
+        mw, meur = magnitudes(cuerpo)
+        return {"pistas": pistas, "mw": round(mw, 2), "meur": round(meur, 2)}
+
     # --------------------------------------------------------- puntos
+    def energia_suficiente(self, n: dict) -> bool:
+        if self.busca(completo(n), self.i.get("energia_proyectos_grandes")):
+            return True
+        mw, meur = magnitudes(texto(n))
+        return (max(mw, n.get("mw", 0)) >= self.i["energia_minimo_megavatios"]
+                or max(meur, n.get("meur", 0)) >= self.i["energia_minimo_millones_de_euros"])
+
     def puntuar(self, n: dict) -> tuple[int, list[str]]:
         # El nombre del departamento no es una pista de que se hable de minas
         t, p = re.sub(r"(?i)energ(?:[ií]a|[eé]tica) y minas", "", texto(n)), self.i["puntos"]
+        t_todo = t + " | " + " | ".join(n.get("pistas") or [])
         hecho = self.busca(t, self.i["hechos_concretos"])
         cifra = bool(re.search(
             r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores)",
@@ -82,14 +114,21 @@ class Analizador:
         def grupos(clave: str) -> list[str]:
             hallados = []
             for nombre, lista in self.i[clave].items():
-                ok = [x for x in self.busca(t, lista) if normalizar(x) not in self.ambiguas or apoyo]
+                ok = [x for x in self.busca(t_todo, lista) if normalizar(x) not in self.ambiguas or apoyo]
                 if ok:
                     hallados.append(nombre)
             return hallados
 
         temas, empresa, sector = (grupos(k) for k in (
             "temas_estrategicos", "empresa_y_exterior", "logistica_y_automocion"))
+        if "Energía" in temas and not self.energia_suficiente(n):
+            temas.remove("Energía")
+        operacion = (self.busca(n["titulo"], self.i["operaciones_corporativas"])
+                     and self.busca(t, self.i["empresas_aragonesas"]))
         total, motivos = 0, []
+        if operacion:
+            total += p["operacion_corporativa"]
+            motivos.append("operación corporativa")
         if temas:
             total += p["tema_estrategico"]
             motivos += temas
@@ -109,6 +148,9 @@ class Analizador:
             total += p["politica_sin_hecho"]
         if self.excluida(n):
             total += p["deportes_sucesos_ocio"]
+        for clave in ("policial_o_judicial", "actos_y_formacion"):
+            if self.busca(n["titulo"], self.i[clave]):
+                total += p[clave]
         if motivos:
             motivos[0] = motivos[0][0].upper() + motivos[0][1:]
         return total, motivos
@@ -119,11 +161,23 @@ class Analizador:
             return n.get("apartado")
         if self.excluida(n):
             return None
+        titulo, aragon = n["titulo"], self.de_aragon(n)
         for ap in sorted(self.cfg["apartados"], key=lambda a: a.get("prioridad", 50)):
-            filtro = ap["titular_debe_contener"]
-            if not filtro or self.busca(n["titulo"], ap.get("titular_no_debe_contener")):
+            if not aragon:  # noticia nacional: solo por los términos previstos para ello
+                if self.busca(texto(n), ap.get("terminos_nacionales")):
+                    return ap["nombre"]
                 continue
-            if not self.busca(n["titulo"], filtro):
+            filtro = ap["titular_debe_contener"]
+            if not filtro or self.busca(titulo, ap.get("titular_no_debe_contener")):
+                continue
+            if self.busca(titulo, ap.get("solo_grandes_cadenas")) and not self.busca(titulo, ap.get("grandes_cadenas")):
+                continue
+            if self.busca(completo(n), ap.get("tambien_en_texto")):
+                return ap["nombre"]
+            seguida = ap.get("exige_empresa") and self.busca(titulo, self.seguidas() + self.i["empresa_y_exterior"]["Empresa extranjera"])
+            if seguida:
+                return ap["nombre"]
+            if not self.busca(titulo, filtro):
                 continue
             # Segundo filtro opcional: que además se hable de empresas (titular o entradilla)
             if ap.get("exige_empresa") and not (
@@ -135,12 +189,44 @@ class Analizador:
         return None
 
     def interesa(self, n: dict) -> bool:
-        """¿Merece guardarse (y buscar su entradilla)?"""
-        return bool(self.apartado(n)) or self.puntuar(n)[0] >= 2
+        """¿Merece guardarse?"""
+        return es_economia(n) or bool(self.apartado(n)) or self.puntuar(n)[0] >= 2
+
+
+def es_economia(n: dict) -> bool:
+    """De la sección de Economía del Heraldo, que se lee entera."""
+    return bool(n.get("economia")) or "heraldo.es/noticias/economia/" in n["url"]
 
 
 def texto(n: dict) -> str:
     return f'{n["titulo"]}. {n.get("entradilla", "")}'
+
+
+def completo(n: dict) -> str:
+    """Titular, entradilla y palabras clave halladas en el texto público."""
+    return texto(n) + " | " + " | ".join(n.get("pistas") or [])
+
+
+def _numero(t: str) -> float:
+    t = t.strip(".,")
+    if "," in t:
+        t = t.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(?:\.\d{3})+", t):
+        t = t.replace(".", "")
+    try:
+        return float(t)
+    except ValueError:
+        return 0.0
+
+
+def magnitudes(t: str) -> tuple[float, float]:
+    """Mayor potencia (MW) y mayor cantidad (millones de euros) que se citan."""
+    t = normalizar(t)
+    mw = [_numero(a) / (1000 if u.startswith("k") else 1) for a, u in
+          re.findall(r"(\d[\d.,]*)\s*(mwp|mwn|mw|megavatios?|kwp|kwn|kw|kilovatios?)(?!h|\w)", t)]
+    eur = [_numero(a) for a in re.findall(r"(\d[\d.,]*)\s*(?:millones de euros|millones|m€)", t)]
+    eur += [_numero(a) / 1e6 for a in re.findall(r"(\d[\d.,]*)\s*(?:euros|€)", t)]
+    return max(mw, default=0.0), max(eur, default=0.0)
 
 
 # ------------------------------------------------------------ agrupación
@@ -161,25 +247,39 @@ def _tokens(t: str) -> set[str]:
 
 
 def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
-    """Une las noticias del mismo asunto. Devuelve listas de noticias."""
-    toks = [_tokens(n["titulo"]) for n in noticias]
-    df = Counter(t for s in toks for t in s)
+    """Une las noticias que cuentan el mismo hecho (no las que solo comparten empresa o tema)."""
+    tit = [_tokens(n["titulo"]) for n in noticias]
+    todo = [_tokens(texto(n)) for n in noticias]
+    nombres = [set(an.busca(n["titulo"], an.terminos_de_temas())) for n in noticias]
     total = max(len(noticias), 2)
+    df = Counter(t for s in todo for t in s)
 
     def peso(s):
         return sum(math.log(1 + total / df[t]) for t in s)
 
+    def coseno(x: set, y: set) -> float:
+        comunes = x & y
+        return peso(comunes) / math.sqrt(max(peso(x) * peso(y), 1e-9)) if len(comunes) >= 2 else 0.0
+
+    def dias(a: int, b: int) -> int:
+        return abs((date.fromisoformat(noticias[a]["fecha"]) - date.fromisoformat(noticias[b]["fecha"])).days)
+
     def parecido(a: int, b: int) -> float:
-        comunes = toks[a] & toks[b]
-        if len(comunes) < 2:
+        """0 a 1; a partir de 0,4 se considera el mismo hecho."""
+        if dias(a, b) > 4:
             return 0.0
-        return peso(comunes) / math.sqrt(max(peso(toks[a]) * peso(toks[b]), 1e-9))
+        v = coseno(tit[a], tit[b])
+        # Misma empresa en los dos titulares, fechas seguidas y además el mismo contenido
+        if nombres[a] & nombres[b] and dias(a, b) <= 2 and len(todo[a] & todo[b]) >= 5:
+            v = max(v, coseno(todo[a], todo[b]) + 0.15)
+        return v
 
     grupos: list[list[int]] = []
     fijos: dict[str, list[int]] = {}
     oficiales: dict[str, list[int]] = {}
     for k, n in enumerate(noticias):
-        fijo = next((a for a, pal in (an.i.get("asuntos") or {}).items() if an.busca(texto(n), pal)), None)
+        fijo = next((a for a, c in (an.i.get("asuntos") or {}).items()
+                     if an.busca(texto(n), c["palabras"]) and an.busca(texto(n), c["y_ademas"])), None)
         if fijo:
             if fijo not in fijos:
                 fijos[fijo] = []
@@ -189,8 +289,7 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
         if n["fuente"] in ("BOA", "BOE"):
             # Los títulos oficiales se parecen aunque traten de cosas distintas: solo se unen
             # las resoluciones calcadas (misma decisión sobre la misma promotora)
-            m = re.search(r"por (?:la|el) que (se (?:desestima|deniega|inadmite).{36})",
-                          normalizar(n["titulo"]))
+            m = re.search(r"por (?:la|el) que (se (?:desestima|deniega|inadmite).{36})", normalizar(n["titulo"]))
             clave_of = f"oficial {m.group(1)}" if m else f"oficial {k}"
             if clave_of not in oficiales:
                 oficiales[clave_of] = []
@@ -199,22 +298,27 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             continue
         mejor, valor = None, 0.0
         for g in grupos:
-            if noticias[g[0]]["fuente"] in ("BOA", "BOE") and not any(g is f for f in fijos.values()):
+            if noticias[g[0]]["fuente"] in ("BOA", "BOE") or any(g is f for f in fijos.values()):
                 continue
-            if any(g is f for f in fijos.values()):
-                v = max(parecido(k, j) for j in g)
-                v = v if v >= 0.55 else 0
-            else:
-                v = sum(parecido(k, j) for j in g) / len(g)
+            v = sum(parecido(k, j) for j in g) / len(g)
             if v > valor:
                 mejor, valor = g, v
-        if mejor is not None and valor >= 0.38:
+        if mejor is not None and valor >= 0.4:
             mejor.append(k)
         else:
             grupos.append([k])
 
+    # Un acto oficial y la noticia que lo cuenta: el BOA cita el nombre entre comillas y el titular lo repite
+    for g in [g for g in grupos if noticias[g[0]]["fuente"] in ("BOA", "BOE")]:
+        for nombre in re.findall(r'["“«]([^"”»]{8,60})["”»]', noticias[g[0]]["titulo"]):
+            for h in grupos:
+                if h is not g and h and noticias[h[0]]["fuente"] not in ("BOA", "BOE") and dias(g[0], h[0]) <= 4 \
+                        and any(normalizar(nombre) in normalizar(noticias[j]["titulo"]) for j in h):
+                    g.extend(h)
+                    h.clear()
+
     salida = []
-    for g in grupos:
+    for g in [g for g in grupos if g]:
         def clave(k):
             n = noticias[k]
             politica = bool(an.busca(n["titulo"], an.i["politica"]))
@@ -222,13 +326,9 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             consumado = bool(an.busca(n["titulo"], an.i["hechos_concretos"])) and not an.busca(n["titulo"], SIN_CONSUMAR)
             puntos = an.puntuar(n)[0]
             noticia = not n["titulo"].startswith(("¿", "Así "))
-            return (puntos >= an.i["minimo_para_entrar"], noticia, consumado, puntos, not politica, round(central, 2), bool(n.get("entradilla")), n["fecha"])
-        orden = sorted(g, key=clave, reverse=True)
-        cabeza = orden[0]
-        lista = [noticias[k] for k in orden]
-        for k, n in zip(orden, lista):
-            n["_misma"] = k != cabeza and n["fuente"] != noticias[cabeza]["fuente"] and parecido(k, cabeza) >= 0.5
-        salida.append(lista)
+            return (puntos >= an.i["minimo_para_entrar"], noticia, consumado, puntos, not politica,
+                    round(central, 2), bool(n.get("entradilla")), n["fecha"])
+        salida.append([noticias[k] for k in sorted(g, key=clave, reverse=True)])
     return salida
 
 
@@ -237,49 +337,66 @@ def es_suscriptores(n: dict, an: Analizador) -> bool:
 
 
 def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list[dict]]]:
-    """Apartados del informe: cada entrada es la noticia principal con 'tambien' y 'mas'."""
+    """Apartados del informe: cada entrada es la noticia principal, con 'otras' y el número de 'restantes'."""
     an = Analizador(intel, cfg)
+    resto = cfg.get("apartado_resto_economia") or ""
     utiles = []
     for n in noticias:
         n = dict(n)
-        if not an.de_aragon(n):
+        aragon = an.de_aragon(n)
+        if not aragon and not es_economia(n):
             continue
-        n["puntos"], n["motivos"] = an.puntuar(n)
+        n["puntos"], n["motivos"] = an.puntuar(n) if aragon else (0, [])
         n["apartado"] = an.apartado(n)
-        if n["apartado"] or n["puntos"] >= 2:
+        n["_aragon"] = aragon
+        if n["apartado"] or n["puntos"] >= 2 or (resto and es_economia(n) and not an.excluida(n)):
             utiles.append(n)
     utiles.sort(key=lambda n: (n["fecha"], n["titulo"]))
     por_apartado: dict[str, list[dict]] = {INTEL: []}
     for ap in cfg["apartados"]:
         por_apartado[ap["nombre"]] = []
-    minimo = intel["minimo_para_entrar"]
+    if resto:
+        por_apartado[resto] = []
+    minimo, maximo = intel["minimo_para_entrar"], intel.get("maximo_noticias_por_grupo", 3)
     entradas = []
     for g in agrupar_asuntos(utiles, an):
-        cab = dict(g[0])
-        cab["tambien"] = [n for n in g[1:] if n["_misma"]]
-        cab["mas"] = [n for n in g[1:] if not n["_misma"]]
-        # Primero el enlace abierto; el de suscriptores, después
+        cab = g[0]
+        # Entre dos que cuentan lo mismo, primero la que está en abierto
         if es_suscriptores(cab, an):
-            abierta = next((n for n in cab["tambien"] if not es_suscriptores(n, an)), None)
-            if abierta:
-                original = {k: v for k, v in cab.items() if k not in ("tambien", "mas")}
-                nueva = dict(abierta)
-                nueva.update(puntos=cab["puntos"], motivos=cab["motivos"], apartado=cab["apartado"] or abierta["apartado"],
-                             entradilla=abierta.get("entradilla") or cab.get("entradilla", ""),
-                             tambien=[original] + [n for n in cab["tambien"] if n is not abierta], mas=cab["mas"])
-                cab = nueva
-        cab["apartado"] = cab["apartado"] or next((n["apartado"] for n in g if n["apartado"]), None)
-        entradas.append(cab)
+            abierta = next((n for n in g[1:] if not es_suscriptores(n, an) and n["fuente"] not in ("BOA", "BOE")
+                            and n["puntos"] >= min(cab["puntos"], minimo)), None)
+            cab = abierta or cab
+        demas = [n for n in g if n is not cab]
+        vistos, variadas, repetidas = {cab["fuente"]}, [], []
+        for n in demas:  # se prefieren enlaces de medios distintos
+            (repetidas if n["fuente"] in vistos else variadas).append(n)
+            vistos.add(n["fuente"])
+        demas = variadas + repetidas
+        c = dict(cab)
+        c["otras"], c["restantes"] = demas[: maximo - 1], max(0, len(demas) - (maximo - 1))
+        orden = [a["nombre"] for a in sorted(cfg["apartados"], key=lambda a: a.get("prioridad", 50))]
+        posibles = [n["apartado"] for n in g if n["apartado"]]
+        c["apartado"] = cab["apartado"] or min(posibles, key=orden.index, default=None)
+        c["_eco"] = any(es_economia(n) for n in g)
+        entradas.append(c)
     candidatas = sorted((c for c in entradas if c["puntos"] >= minimo),
                         # Con los mismos puntos: primero las que cuentan un hecho y las que reúnen más pistas
                         key=lambda c: (c["puntos"], "hecho concreto" in [m.lower() for m in c["motivos"]],
-                                       c["fuente"] not in ("BOA", "BOE"), len(c["motivos"]), len(c["tambien"]) + len(c["mas"]), c["fecha"]), reverse=True)
+                                       c["fuente"] not in ("BOA", "BOE"), len(c["motivos"]),
+                                       len(c["otras"]) + c["restantes"], c["fecha"]), reverse=True)
     elegidas = candidatas[: intel["maximo_de_noticias"]]
     por_apartado[INTEL] = elegidas
     for c in entradas:
-        if not any(c is x for x in elegidas) and c["apartado"] in por_apartado:
+        if any(c is x for x in elegidas):
+            continue
+        if c["apartado"] in por_apartado:
             por_apartado[c["apartado"]].append(c)
+        elif resto and c["_eco"]:
+            c["breve"] = True
+            por_apartado[resto].append(c)
     for nombre, lista in por_apartado.items():
-        if nombre != INTEL:
+        if nombre == resto:
+            lista.sort(key=lambda c: (not c["_aragon"], c["fecha"]))  # primero las de Aragón
+        elif nombre != INTEL:
             lista.sort(key=lambda c: ({"BOE": 0, "BOA": 1}.get(c["fuente"], 2), c["fecha"]))
     return list(por_apartado.items())

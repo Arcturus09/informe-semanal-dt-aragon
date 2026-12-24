@@ -99,7 +99,7 @@ apartados:
     boletines: []
 
   - nombre: "Comercio exterior"
-    prioridad: 4
+    prioridad: 1            # orden en que se prueba cada noticia (1 = primero)
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'exportación'
       - 'exportador'
@@ -116,6 +116,25 @@ apartados:
       - 'ICEX'
       - 'balanza comercial'
       - 'misión comercial'
+      - 'Eurocámara'
+      - 'denominación de origen'
+      - 'indicación geográfica'
+      - 'DOP'
+    # Estas, más precisas, valen también si solo están en la entradilla o el texto público
+    tambien_en_texto:
+      - 'internacionalización'
+      - 'misión comercial'
+      - 'comercio exterior'
+      - 'crédito a la exportación'
+      - 'CESCE'
+      - 'COFIDES'
+      - 'FIEM'
+      - 'insumo estratégico'
+      - 'Ley de Aceleración Industrial'
+      - 'freight forwarding'
+      - 'carga aérea'
+    # En noticias de Economía del Heraldo que no son de Aragón, solo cuentan estas
+    terminos_nacionales: ['Eurocámara', 'CESCE', 'COFIDES', 'FIEM', 'crédito a la exportación', 'insumo estratégico', 'Ley de Aceleración Industrial']
     prensa:
       - 'exportaciones Aragón'
       - 'internacionalización empresas aragonesas'
@@ -125,6 +144,10 @@ apartados:
       - 'comercio exterior'
       - 'internacionalización'
       - 'exportación'
+      - 'denominación de origen'
+      - 'denominaciones de origen'
+      - 'indicación geográfica'
+      - 'indicaciones geográficas'
     fuentes_boletin: [BOA]
 
   - nombre: "Comercio interior y minorista"
@@ -132,11 +155,12 @@ apartados:
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'comercio'
       - 'comerciante'
-      - 'tienda'
       - 'minorista'
       - 'rebajas'
       - 'Black Friday'
-      - 'ventas'
+      - 'gran superficie'
+      - 'horario comercial'
+      - 'cadena de tiendas'
       - 'mercado municipal'
       - 'festivo de apertura'
       - 'festivo comercial'
@@ -158,6 +182,15 @@ apartados:
       - 'Francia'
       - 'coche'
       - 'corte'
+      - 'restaurante'
+      - 'bar'
+      - 'cafetería'
+      - 'solidario'
+      - 'solidaria'
+      - 'comercio exterior'
+    # Aperturas y tiendas: solo interesan si son de una gran cadena
+    solo_grandes_cadenas: ['abre', 'abrirá', 'apertura', 'inaugura', 'tienda', 'local', 'traspaso', 'barrio', 'cierra']
+    grandes_cadenas: ['Mercadona', 'Lidl', 'Aldi', 'Carrefour', 'Alcampo', 'Eroski', 'Dia', 'Consum', 'Ikea', 'El Corte Inglés', 'Inditex', 'Zara', 'Primark', 'Leroy Merlin', 'Brico Depôt', 'Decathlon', 'MediaMarkt', 'Costco', 'Puerto Venecia', 'La Torre Outlet', 'GranCasa', 'Plaza Imperial', 'festivo', 'horario comercial']
     prensa:
       - '"comercio minorista" Aragón'
       - '"pequeño comercio" Zaragoza OR Huesca OR Teruel'
@@ -173,7 +206,8 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Aragón Exterior y Cámaras de Comercio"
-    prioridad: 1            # orden en que se prueba cada noticia (1 = primero)
+    prioridad: 2
+    tambien_en_texto: ['Aragón Exterior', 'AREX', 'Hub de Defensa']
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'Aragón Exterior'
       - 'AREX'
@@ -205,7 +239,7 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Planes de Interés General de Aragón (PIGA)"
-    prioridad: 2
+    prioridad: 3
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'interés general'
       - 'PIGA'
@@ -220,7 +254,7 @@ apartados:
     fuentes_boletin: [BOA]
 
   - nombre: "Federaciones, asociaciones y clústeres"
-    prioridad: 3
+    prioridad: 4
     titular_debe_contener:   # la noticia solo entra si el TITULAR contiene alguna
       - 'clúster'
       - 'federación de empresario*'
@@ -296,13 +330,27 @@ apartados:
       - 'Huesca'
       - 'Teruel'
 
-  - nombre: "ICEX en el BOE"
+  - nombre: "ICEX y Ministerio de Economía, Comercio y Empresa (BOE)"
     prioridad: 7
     prensa: []
     boletines:
       - 'ICEX'
       - 'Exportación e Inversiones'
+    # Órdenes y resoluciones del Ministerio de Economía, Comercio y Empresa sobre:
+    boletines_ministerio_economia:
+      - 'exportación'
+      - 'internacionaliza'
+      - 'inversiones exteriores'
+      - 'inversión exterior'
+      - 'inversiones extranjeras'
+      - 'comercio exterior'
     fuentes_boletin: [BOE]
+
+# ---------------------------------------------------------------------
+# Último apartado: las noticias de la sección de Economía del Heraldo que no
+# encajan en ningún otro. Solo titular y enlace. Con "" se quita del informe.
+# ---------------------------------------------------------------------
+apartado_resto_economia: "Otras noticias económicas"
 
 # ---------------------------------------------------------------------
 # BOA y BOE: si el título contiene alguna, se descarta (granjas)
@@ -369,7 +417,8 @@ palabras_de_empresa:
 medios:
   - nombre: Heraldo de Aragón
     dominio: heraldo.es
-    rss: ['https://www.heraldo.es/rss/', 'https://www.heraldo.es/rss/aragon/']
+    rss: ['https://www.heraldo.es/rss/economia/', 'https://www.heraldo.es/rss/', 'https://www.heraldo.es/rss/aragon/']
+    seccion_completa: 'heraldo.es/noticias/economia'   # se leen todas las noticias de esta sección
     suscriptores: true
     buscar_temas: true
     buscar_apartados: true

@@ -95,12 +95,20 @@ def marca(n: dict, cfg: dict) -> str:
     return " (suscriptores)" if any(m["nombre"] == n["fuente"] and m.get("suscriptores") for m in cfg["medios"]) else ""
 
 
-def vacio(nombre: str) -> str:
-    return "Sin candidatos esta semana." if nombre == INTEL else "Sin novedades esta semana."
+def vacio(nombre: str, grupos) -> str:
+    if nombre == INTEL:
+        return "Sin candidatos esta semana."
+    intel = next((items for n, items in grupos if n == INTEL), [])
+    return f"Ver «{INTEL}»." if any(c.get("apartado") == nombre for c in intel) else "Sin novedades esta semana."
+
+
+def restantes(c: dict) -> str:
+    n = c.get("restantes", 0)
+    return f"y {n} más sobre este tema" if n else ""
 
 
 def contar(grupos) -> int:
-    return sum(1 + len(c["tambien"]) + len(c["mas"]) for _, items in grupos for c in items)
+    return sum(1 + len(c["otras"]) + c["restantes"] for _, items in grupos for c in items)
 
 
 def ancla(nombre: str) -> str:
@@ -135,6 +143,7 @@ margin-right:6px;border:1px solid currentColor}
 li a.dir,.url a{font-weight:400;color:var(--sub)}.motivo{color:var(--acc);font-weight:600;font-size:13px;margin-top:3px}
 .otras{font-size:14px;margin:6px 0 0;padding-left:12px;border-left:2px solid var(--line)}.otras p{margin:4px 0}
 .otras a{font-weight:500}section.intel{border:2px solid var(--acc)}
+li.breve{padding:7px 0}li.breve>a{font-weight:500}
 .vacio{color:var(--sub);font-style:italic;margin:0}
 .aviso{background:color-mix(in srgb,var(--acc) 10%,var(--card));border:1px solid var(--acc);
 border-radius:12px;padding:10px 14px;font-size:14px}
@@ -171,11 +180,17 @@ def html_noticia(c: dict, cfg: dict, intel: bool) -> str:
     def enlaces(lista):
         return "".join(f'<p><a href="{e(n["url"])}">{e(n["titulo"])}</a> · {e(n["fuente"])}{marca(n, cfg)}'
                        f'<br><span class="url">{e(n["url"])}</span></p>' for n in lista)
-    if c["tambien"]:
-        p.append(f'<div class="otras"><p class="meta">La misma noticia en:</p>{enlaces(c["tambien"])}</div>')
-    if c["mas"]:
-        p.append(f'<div class="otras"><p class="meta">y {len(c["mas"])} más sobre este tema:</p>{enlaces(c["mas"])}</div>')
+    if c["otras"] or c["restantes"]:
+        fin = f'<p class="meta">{restantes(c)}</p>' if c["restantes"] else ""
+        p.append(f'<div class="otras"><p class="meta">También sobre este tema:</p>{enlaces(c["otras"])}{fin}</div>')
     return "".join(p) + "</li>"
+
+
+def html_breve(c: dict, cfg: dict) -> str:
+    e = html.escape
+    return (f'<li class="breve"><a href="{e(c["url"])}" target="_blank" rel="noopener">{e(c["titulo"])}</a>'
+            f'<span class="meta">{marca(c, cfg)} {restantes(c)}</span>'
+            f'<div class="url"><a href="{e(c["url"])}">{e(c["url"])}</a></div></li>')
 
 
 def html_informe(grupos, inicio, fin, fecha_inf, borrador: bool, cfg: dict) -> str:
@@ -192,9 +207,9 @@ def html_informe(grupos, inicio, fin, fecha_inf, borrador: bool, cfg: dict) -> s
     for nombre, items in grupos:
         partes.append(f'<section id="{ancla(nombre)}"{" class=intel" if nombre == INTEL else ""}><h2>{e(nombre)}</h2>')
         if items:
-            partes.append("<ul>" + "".join(html_noticia(c, cfg, nombre == INTEL) for c in items) + "</ul></section>")
+            partes.append("<ul>" + "".join(html_breve(c, cfg) if c.get("breve") else html_noticia(c, cfg, nombre == INTEL) for c in items) + "</ul></section>")
         else:
-            partes.append(f'<p class="vacio">{vacio(nombre)}</p></section>')
+            partes.append(f'<p class="vacio">{vacio(nombre, grupos)}</p></section>')
     avisos = avisos_fuentes()
     if avisos:
         partes.append('<section id="avisos"><h2>Avisos sobre las fuentes</h2><ul>'
@@ -242,8 +257,12 @@ def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
         p.append(f'<h2 style="font-size:16px;border-bottom:2px solid #a3122a;padding-bottom:3px;'
                  f'margin:22px 0 6px">{e(nombre)} ({len(items)})</h2>')
         if not items:
-            p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{vacio(nombre)}</p>')
+            p.append(f'<p style="color:#666;font-style:italic;margin:4px 0">{vacio(nombre, grupos)}</p>')
         for c in items:
+            if c.get("breve"):
+                p.append(f'<div style="margin:7px 0"><a href="{e(c["url"])}" style="color:#1d1d1f">{e(c["titulo"])}</a>'
+                         f'<span style="{gris}">{marca(c, cfg)} {restantes(c)}</span>{direccion(c["url"])}</div>')
+                continue
             d = date.fromisoformat(c["fecha"])
             p.append(f'<div style="margin:12px 0"><a href="{e(c["url"])}" style="color:#1d1d1f;font-weight:bold">'
                      f'{e(c["titulo"])}</a> <span style="{gris}">[{e(c["fuente"])}{marca(c, cfg)}, {d.day}/{d.month}]</span>')
@@ -252,14 +271,12 @@ def html_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
             if c.get("entradilla"):
                 p.append(f'<br>{e(c["entradilla"])}')
             p.append(direccion(c["url"]))
-            for titulo, lista in (("La misma noticia en:", c["tambien"]),
-                                  (f'y {len(c["mas"])} más sobre este tema:', c["mas"])):
-                if lista:
-                    p.append(f'<div style="margin:6px 0 0 14px"><span style="{gris}">{titulo}</span>')
-                    p += [f'<div style="margin:4px 0;font-size:13px"><a href="{e(n["url"])}" style="color:#1d1d1f">'
-                          f'{e(n["titulo"])}</a> <span style="{gris}">[{e(n["fuente"])}{marca(n, cfg)}]</span>'
-                          f'{direccion(n["url"])}</div>' for n in lista]
-                    p.append("</div>")
+            if c["otras"] or c["restantes"]:
+                p.append(f'<div style="margin:6px 0 0 14px"><span style="{gris}">También sobre este tema:</span>')
+                p += [f'<div style="margin:4px 0;font-size:13px"><a href="{e(n["url"])}" style="color:#1d1d1f">'
+                      f'{e(n["titulo"])}</a> <span style="{gris}">[{e(n["fuente"])}{marca(n, cfg)}]</span>'
+                      f'{direccion(n["url"])}</div>' for n in c["otras"]]
+                p.append(f'<span style="{gris}">{restantes(c)}</span></div>')
             p.append("</div>")
     avisos = avisos_fuentes()
     if avisos:
@@ -276,16 +293,18 @@ def texto_correo(grupos, inicio, fin, url_informe: str, cfg: dict) -> str:
     for nombre, items in grupos:
         t.append(f"\n== {nombre.upper()} ==")
         if not items:
-            t.append(vacio(nombre))
+            t.append(vacio(nombre, grupos))
         for c in items:
             t.append(f'\n* {c["titulo"]} [{c["fuente"]}{marca(c, cfg)}]')
             if nombre == INTEL:
                 t.append("  Motivo: " + " · ".join(c["motivos"]))
-            if c.get("entradilla"):
+            if c.get("entradilla") and not c.get("breve"):
                 t.append("  " + c["entradilla"])
             t.append("  " + c["url"])
-            for n in c["tambien"] + c["mas"]:
+            for n in c["otras"]:
                 t.append(f'  - {n["titulo"]} [{n["fuente"]}{marca(n, cfg)}]\n    {n["url"]}')
+            if c["restantes"]:
+                t.append("  " + restantes(c))
     avisos = avisos_fuentes()
     if avisos:
         t.append("\n== AVISOS SOBRE LAS FUENTES ==\n" + "\n".join(avisos))

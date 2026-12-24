@@ -18,15 +18,25 @@ maximo_de_noticias: 10
 
 puntos:
   tema_estrategico: 3
+  operacion_corporativa: 3    # compra, venta o fusión de una empresa aragonesa
   empresa_o_exterior: 2
   hecho_concreto: 2
   logistica_o_automocion: 1
   cifra: 1                    # euros o empleos (se detecta solo)
   politica_sin_hecho: -3
   deportes_sucesos_ocio: -3
+  policial_o_judicial: -3
+  actos_y_formacion: -3
+
+# La energía solo puntúa como tema estratégico si el proyecto llega a uno de
+# estos tamaños (se busca en el titular, la entradilla y el texto público)
+energia_minimo_megavatios: 10
+energia_minimo_millones_de_euros: 5
+# Proyectos que ya se sabe que superan el mínimo, aunque la noticia no lo diga
+energia_proyectos_grandes: ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'macroparque eólico del Maestrazgo']
 
 # Estas palabras solo cuentan escritas EN MAYÚSCULAS (PLAZA sí, "plaza" no)
-solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA']
+solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA', 'CAF', 'GLS', 'BSH', 'SAMCA', 'FIEM', 'CESCE', 'CIP', 'UCO']
 
 # Estas solo cuentan si el titular o la entradilla llevan además otro
 # término económico o una referencia a Aragón
@@ -101,6 +111,11 @@ logistica_y_automocion:
     - 'autopista ferroviaria'
     - 'Canfranc'
     - 'corredor Cantábrico-Mediterráneo'
+    - 'freight forwarding'
+    - 'carga aérea'
+    - 'aeropuerto de Zaragoza'
+    - 'polígono industrial'
+    - 'polígono empresarial'
   "Automoción":
     - 'gigafactoría'
     - 'CATL'
@@ -130,8 +145,15 @@ empresa_y_exterior:
     - 'Blackstone'
     - 'QTS'
     - 'Diamond Foundry'
+    - 'Hitachi Energy'
     - 'BSH'
     - 'Schindler'
+    - 'Adient'
+    - 'GLS'
+    - 'Dachser'
+    - 'Roche'
+    - 'CIP'                      # fondo danés del Clúster del Maestrazgo
+    - 'fondo danés'
     - 'Lear'
     - 'Advent'
     - 'multinacional'
@@ -152,6 +174,66 @@ empresa_y_exterior:
     - 'arancel'
     - 'misión comercial'
     - 'internacionalización'
+    - 'crédito a la exportación'
+    - 'CESCE'
+    - 'COFIDES'
+    - 'FIEM'
+    - 'insumo estratégico'
+    - 'Ley de Aceleración Industrial'
+
+# ------------------------------------------- EMPRESAS Y TÉRMINOS A SEGUIR
+# No dan puntos por sí solos, pero el bot los busca y sus noticias entran en
+# el informe. Las aragonesas suman 3 si se compran, se venden o se fusionan.
+empresas_aragonesas:
+  - 'Sesé'
+  - 'Hiberus'
+  - 'Pikolin'
+  - 'Saica'
+  - 'SAMCA'
+  - 'Lecitrailer'
+  - 'Fersa'
+  - 'Contazara'
+  - 'Arvensis'
+  - 'Delso'
+  - 'Grupo Jorge'
+  - 'Litera Meat'
+  - 'Ibercaja'
+  - 'Espúblico'
+  - 'Forestalia'
+  - 'empresa aragonesa'
+  - 'firma aragonesa'
+  - 'compañía aragonesa'
+  - 'grupo aragonés'
+otras_empresas:
+  - 'Logista'
+  - 'CAF'
+  - 'Inditex'
+  - 'Navantia'
+  - 'Indra'
+otros_terminos:
+  - 'Hub de Defensa'
+  - 'Feindef'
+  - 'Eurocámara'
+  - 'AREX'
+  - 'CAAR'
+  - 'polígono'
+
+operaciones_corporativas:
+  - 'compra'
+  - 'compran'
+  - 'comprará'
+  - 'adquier*'
+  - 'adquisición'
+  - 'venta'
+  - 'vende'
+  - 'venden'
+  - 'venderá'
+  - 'fusión'
+  - 'fusiona*'
+  - 'absorbe*'
+  - 'absorberá'
+  - 'toma el control'
+  - 'entra en el capital'
 
 # ------------------------------------------------------- HECHO CONCRETO
 hechos_concretos:
@@ -210,6 +292,45 @@ politica:
   - 'Azcón'
   - 'Vaquero'
   - 'Pilar Alegría'
+
+# Noticias policiales o judiciales (se busca en el TITULAR)
+policial_o_judicial:
+  - 'Guardia Civil'
+  - 'Policía'
+  - 'UCO'
+  - 'Ucoma'
+  - 'UDEF'
+  - 'detenid*'
+  - 'detención'
+  - 'detenciones'
+  - 'investigado'
+  - 'imputad*'
+  - 'juez'
+  - 'jueza'
+  - 'juzgado'
+  - 'trama'
+  - 'mordida'
+  - 'Fiscalía'
+  - 'soborno'
+  - 'cohecho'
+
+# Hackathones, cursos, premios y actos con estudiantes (en el TITULAR)
+actos_y_formacion:
+  - 'hackathon'
+  - 'hackatón'
+  - 'cursos'
+  - 'curso de'
+  - 'curso para'
+  - 'premio'
+  - 'premia*'
+  - 'galardón'
+  - 'galardon*'
+  - 'alumno'
+  - 'estudiante'
+  - 'beca'
+  - 'olimpiada'
+  - 'campus'
+  - 'taller'
 
 # Si el TITULAR contiene algo de esto, resta puntos aquí y además la
 # noticia NO sale en ningún otro apartado del informe.
@@ -293,15 +414,31 @@ referencias_aragon:
   - 'Pikolin'
   - 'Ibercaja'
   - 'Forestalia'
+  - 'Sesé'
+  - 'Hiberus'
+  - 'SAMCA'
+  - 'Lecitrailer'
+  - 'Fersa'
+  - 'Contazara'
+  - 'Arvensis'
+  - 'Grupo Jorge'
+  - 'Litera Meat'
+  - 'Espúblico'
+  - 'Hitachi Energy'
 
 # ------------------------------------------------------ ASUNTOS A AGRUPAR
-# El bot agrupa solo las noticias parecidas. Si un asunto largo sigue
-# saliendo repetido, apúntalo aquí: todas las que contengan alguna de sus
-# palabras saldrán como una sola.
+# El bot une las noticias que cuentan el mismo hecho. Si un hecho largo sigue
+# saliendo repetido, apúntalo aquí. Para que se una, la noticia tiene que
+# contener alguna de las "palabras" y también alguna de "y_ademas". Así no se
+# juntan noticias distintas solo por compartir empresa o tema.
+maximo_noticias_por_grupo: 3
 asuntos:
-  "Clúster del Maestrazgo": ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'clúster eólico del Maestrazgo']
-  "Microsoft en Aragón": ['Microsoft']
-  "Investigación sobre las renovables": ['Forestalia', 'amaño', 'trama de las renovables', 'trama de mordidas', 'permisos de renovables', 'corrupción por las renovables', 'sede del Inaga']
-  "Amazon en Aragón": ['Amazon', 'AWS']
-  "BYD en Aragón": ['BYD']
-  "Venta de Espúblico": ['Espúblico', 'Blackstone y Advent', 'Advent y Blackstone']
+  "Paralización del Clúster del Maestrazgo":
+    palabras: ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'macroparque eólico del Maestrazgo', 'alcaldes del Maestrazgo']
+    y_ademas: ['paraliza*', 'parar', 'suspen*', 'para las obras']
+  "Investigación del caso Forestalia":
+    palabras: ['Forestalia', 'permisos de renovables', 'trama de las renovables']
+    y_ademas: ['investig*', 'detenid*', 'Guardia Civil', 'UCO', 'Ucoma', 'mordida']
+  "Venta de Espúblico":
+    palabras: ['Espúblico', 'Blackstone y Advent', 'Advent y Blackstone']
+    y_ademas: ['compra', 'venta', 'vende*', 'adquier*', 'Blackstone', 'Advent']

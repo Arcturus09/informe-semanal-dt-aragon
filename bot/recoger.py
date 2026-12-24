@@ -6,6 +6,7 @@ Uso:  python -m bot.recoger [--dias N]
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -18,15 +19,15 @@ from urllib.parse import quote, quote_plus, urlsplit, urlunsplit
 import feedparser
 import requests
 
-from bot.analisis import Analizador, cargar_intel
-from bot.comun import (DIAGNOSTICO, MADRID, cargar_almacen, cargar_config, clave_titulo,
+from bot.analisis import CONFIG_INTEL, Analizador, cargar_intel, es_economia
+from bot.comun import (CONFIG, DATOS, DIAGNOSTICO, VISTAS, MADRID, cargar_almacen, cargar_config, clave_titulo,
                        contiene_alguna, fusionar, guardar_almacen, hoy, normalizar)
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"}
 TIMEOUT = (12, 40)  # segundos para conectar y para recibir
 MAX_FALLOS = 3      # fallos seguidos tras los que se deja de insistir en una fuente
-MINUTOS_FICHAS = 12  # tiempo máximo para completar enlaces y entradillas
-MAX_FICHAS = 150  # noticias por ejecución de las que se busca enlace original y entradilla
+MINUTOS_FICHAS = 15  # tiempo máximo para completar enlaces y entradillas
+MAX_FICHAS = 260  # noticias por ejecución de las que se busca enlace original y entradilla
 diag: dict = {"ejecucion": datetime.now(MADRID).isoformat(timespec="seconds"), "fuentes": {}}
 
 
@@ -70,9 +71,14 @@ def recortar(t: str, maximo: int = 280) -> str:
 
 
 # -------------------------------------------------------------- boletines
-def clasificar_boletin(titulo: str, fuente: str, cfg: dict) -> tuple[str, str] | None:
+def clasificar_boletin(titulo: str, fuente: str, cfg: dict, emisor: str = "") -> tuple[str, str] | None:
     if contiene_alguna(titulo, cfg.get("boletines_descartar") or []):
         return None
+    if fuente == "BOE" and ("economia, comercio y empresa" in normalizar(emisor) or titulo.startswith("Orden ECM/")):
+        for ap in cfg["apartados"]:
+            termino = contiene_alguna(titulo, ap.get("boletines_ministerio_economia") or [])
+            if termino:
+                return ap["nombre"], termino
     for ap in cfg["apartados"]:
         if fuente not in ap["fuentes_boletin"] or not ap["boletines"]:
             continue
@@ -85,19 +91,20 @@ def clasificar_boletin(titulo: str, fuente: str, cfg: dict) -> tuple[str, str] |
     return None
 
 
-def items_boe(nodo, departamento=""):
-    """Recorre el sumario del BOE (listas y diccionarios anidados)."""
+def items_boe(nodo, departamento="", clave=""):
+    """Recorre el sumario del BOE (listas y diccionarios anidados) y da cada anuncio con su ministerio."""
     if isinstance(nodo, list):
         for x in nodo:
-            yield from items_boe(x, departamento)
+            yield from items_boe(x, departamento, clave)
     elif isinstance(nodo, dict):
         if "titulo" in nodo and "identificador" in nodo:
             yield nodo, departamento
             return
-        dep = nodo.get("nombre", departamento) if "epigrafe" in nodo or "item" in nodo else departamento
-        for v in nodo.values():
+        if clave == "departamento":
+            departamento = nodo.get("nombre", departamento)
+        for k, v in nodo.items():
             if isinstance(v, (list, dict)):
-                yield from items_boe(v, dep)
+                yield from items_boe(v, departamento, k)
 
 
 def recoger_boe(dia: date, cfg: dict) -> list[dict]:
@@ -110,7 +117,7 @@ def recoger_boe(dia: date, cfg: dict) -> list[dict]:
     salida = []
     for item, dep in items_boe(r.json().get("data", {}).get("sumario", {})):
         titulo = limpio(item.get("titulo"))
-        encaje = clasificar_boletin(titulo, "BOE", cfg)
+        encaje = clasificar_boletin(titulo, "BOE", cfg, dep)
         if not encaje:
             continue
         enlace = item.get("url_html") or item.get("url_pdf") or ""
@@ -215,23 +222,20 @@ def leer_google(consulta: str, medio: dict, desde: date, hasta: date) -> list:
         time.sleep(2)
 
 
-def consultas_de_temas(intel: dict) -> list[str]:
+def consultas_de_temas(an: Analizador) -> list[str]:
     """Convierte las palabras de «Posibles Intel» en búsquedas: lo que se añada allí se busca solo."""
-    terminos: list[str] = []
-    for clave in ("temas_estrategicos", "logistica_y_automocion", "empresa_y_exterior"):
-        for lista in intel[clave].values():
-            terminos += [t for t in lista if t not in terminos]
+    terminos = an.terminos_de_temas()
     trozos = [terminos[i:i + 9] for i in range(0, len(terminos), 9)]
     return ["(" + " OR ".join(f'"{t}"' for t in tr) + ") Aragón" for tr in trozos]
 
 
-def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analizador) -> list[dict]:
+def recoger_prensa(desde: date, hasta: date, cfg: dict, an: Analizador, vistas: dict) -> list[dict]:
     salida: dict = {}
     ini, fin = desde.isoformat(), hasta.isoformat()
     reciente = hasta >= hoy() - timedelta(days=1)
     dias = [desde + timedelta(days=i) for i in range((hasta - desde).days + 1)]
 
-    def guardar(e, medio, google: bool):
+    def guardar(e, medio, google: bool, economia: bool = False):
         # Google cuela a veces noticias de otros medios: se comprueba la procedencia
         if google and not (e.get("source") or {}).get("href", "").rstrip("/").endswith(medio["dominio"]):
             anotar(medio["nombre"], de_otros_medios=1)
@@ -249,9 +253,14 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analiza
         entradilla = "" if google else re.sub(r"\s*(?:The post|La entrada) .*$", "", limpio(e.get("summary")))
         clave = (medio["nombre"], clave_titulo(titulo))
         if clave in salida and (google or "news.google" not in salida[clave]["url"]):
+            if economia:
+                salida[clave]["economia"] = True
             return
+        economia = economia or bool(salida.get(clave, {}).get("economia"))
         salida[clave] = {"titulo": titulo, "url": sin_rastreo(e.get("link", "")), "fecha": fecha,
                          "fuente": medio["nombre"], "entradilla": recortar(entradilla)}
+        if economia:
+            salida[clave]["economia"] = True
 
     for medio in cfg["medios"]:
         rss = medio.get("rss") or []
@@ -259,13 +268,18 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analiza
             for url in rss:
                 for e in leer_rss(url, medio):
                     guardar(e, medio, False)
+        # Sección que se lee entera (Economía del Heraldo)
+        if medio.get("seccion_completa"):
+            for d in dias:
+                for e in leer_google("", {**medio, "dominio": medio["seccion_completa"]}, d, d):
+                    guardar(e, medio, True, economia=True)
         # El RSS solo guarda lo último: para días anteriores se completa con Google Noticias
         if not rss or not reciente or len(dias) > 3 or medio.get("suscriptores"):
             for d in dias:
                 for e in leer_google(medio.get("consulta_google", ""), medio, d, d):
                     guardar(e, medio, True)
         if medio.get("buscar_temas"):
-            for consulta in consultas_de_temas(intel):
+            for consulta in consultas_de_temas(an):
                 for e in leer_google(consulta, medio, desde, hasta):
                     guardar(e, medio, True)
         if medio.get("buscar_apartados"):
@@ -274,11 +288,16 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, intel: dict, an: Analiza
                     for e in leer_google(consulta, medio, desde, hasta):
                         guardar(e, medio, True)
     utiles = []
-    for (medio, _), n in salida.items():
+    for (medio, clave), n in salida.items():
         anotar(medio, titulares_leidos=1)
+        directa = "news.google" not in n["url"]
         # De un medio nacional interesa lo que cita Aragón o, si aún no hay entradilla, lo que trae varias pistas
-        if an.interesa(n) and (an.de_aragon(n) or ("news.google" in n["url"] and an.puntuar(n)[0] >= 4)):
+        if an.interesa(n) and (es_economia(n) or an.de_aragon(n) or (not directa and an.puntuar(n)[0] >= 4)):
             anotar(medio, coincidencias=1)
+            utiles.append(n)
+        # El titular no dice nada, pero puede decirlo el texto: se abre una vez y se decide
+        elif f"{medio}|{clave}" not in vistas and not an.excluida(n) and (directa or an.busca(n["titulo"], an.i["referencias_aragon"])):
+            n["por_ver"] = True
             utiles.append(n)
     return utiles
 
@@ -325,33 +344,44 @@ def permitido(url: str) -> bool:
     return _robots[p.netloc].can_fetch("lector-rss", url)
 
 
-def entradilla_publica(url: str) -> str:
-    """La descripción que el propio medio publica para buscadores y redes."""
+def pagina_publica(url: str) -> tuple[str, str]:
+    """(entradilla, texto) que el medio publica en abierto."""
     try:
         if not permitido(url):
-            return ""
+            return "", ""
         r = obtener(url, esperas=(None,))
         if not r.ok:
-            return ""
+            return "", ""
         if "charset" not in r.headers.get("Content-Type", ""):
             r.encoding = "utf-8"
-        for etiqueta in re.findall(r"<meta[^>]+>", r.text[:200000]):
-            if re.search(r'(?:property|name)=["\'](?:og:description|description)["\']', etiqueta):
-                m = re.search(r'content="([^"]*)"', etiqueta) or re.search(r"content='([^']*)'", etiqueta)
-                if m and len(m.group(1)) > 40:
-                    return recortar(limpio(m.group(1)))
     except Exception:  # noqa: BLE001
-        pass
-    return ""
+        return "", ""
+    t, entradilla = r.text, ""
+    for etiqueta in re.findall(r"<meta[^>]+>", t[:200000]):
+        if re.search(r'(?:property|name)=["\'](?:og:description|description)["\']', etiqueta):
+            m = re.search(r'content="([^"]*)"', etiqueta) or re.search(r"content='([^']*)'", etiqueta)
+            if m and len(m.group(1)) > 40:
+                entradilla = recortar(limpio(m.group(1)))
+                break
+    m = re.search(r'"articleBody"\s*:\s*"((?:[^"\\]|\\.)*)"', t)
+    if m:
+        try:
+            return entradilla, limpio(json.loads(f'"{m.group(1)}"', strict=False))
+        except ValueError:
+            return entradilla, limpio(m.group(1))
+    if re.search(r'isAccessibleForFree"?\s*:\s*"?false', t, re.I):
+        return entradilla, ""  # solo para suscriptores: no se toca
+    parrafos = [limpio(x) for x in re.findall(r"<p[ >].*?</p>", t, re.S)]
+    return entradilla, " ".join(x for x in parrafos if len(x) > 60)
 
 
-def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int) -> None:
+def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int, minutos: int) -> None:
     medios = {m["nombre"]: m for m in cfg["medios"]}
-    pendientes = [n for n in noticias if n["fuente"] in medios and not n.get("ficha")
-                  and ("news.google" in n["url"] or not n.get("entradilla"))]
-    pendientes.sort(key=lambda n: (n["fecha"][:7], an.puntuar(n)[0]), reverse=True)
+    pendientes = [n for n in noticias if n["fuente"] in medios and not n.get("leida")
+                  and not ("news.google" not in n["url"] and medios[n["fuente"]].get("solo_titulares"))]
+    pendientes.sort(key=lambda n: (not n.get("por_ver"), an.puntuar(n)[0], n["fecha"]), reverse=True)
     hechas = fallos = 0
-    limite = time.monotonic() + MINUTOS_FICHAS * 60
+    limite = time.monotonic() + minutos * 60
     for n in pendientes[:maximo]:
         if time.monotonic() > limite:
             break
@@ -364,12 +394,25 @@ def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int) -> N
             fallos += 1
             continue
         fallos = 0
-        if not n.get("entradilla") and not medios[n["fuente"]].get("solo_titulares"):
-            n["entradilla"] = entradilla_publica(n["url"])
-            time.sleep(0.5)
-        n["ficha"] = True
+        if not medios[n["fuente"]].get("solo_titulares"):
+            entradilla, cuerpo = pagina_publica(n["url"])
+            n["entradilla"] = n.get("entradilla") or entradilla
+            n.update(an.pistas_del_texto(cuerpo))
+            time.sleep(0.4)
+        n["leida"] = True
         hechas += 1
     diag["fichas"] = {"pendientes": len(pendientes), "completadas": hechas, "google_ha_frenado": fallos >= 6}
+
+
+def cargar_vistas() -> tuple[dict, str]:
+    """Noticias ya abiertas y descartadas. Si cambian las palabras clave, se vuelven a mirar."""
+    huella = hashlib.sha1(CONFIG.read_bytes() + CONFIG_INTEL.read_bytes()).hexdigest()[:12]
+    if VISTAS.exists():
+        d = json.loads(VISTAS.read_text(encoding="utf-8"))
+        if d.get("huella") == huella:
+            limite = (hoy() - timedelta(days=30)).isoformat()
+            return {k: v for k, v in d["vistas"].items() if v >= limite}, huella
+    return {}, huella
 
 
 # ------------------------------------------------------------------- main
@@ -379,11 +422,13 @@ def main() -> int:
     p.add_argument("--desde", type=date.fromisoformat)
     p.add_argument("--hasta", type=date.fromisoformat)
     p.add_argument("--max-fichas", type=int, default=MAX_FICHAS)
+    p.add_argument("--minutos-fichas", type=int, default=MINUTOS_FICHAS)
     a = p.parse_args()
     hasta = a.hasta or hoy()
     desde = a.desde or hasta - timedelta(days=a.dias - 1)
     cfg, intel = cargar_config(), cargar_intel()
     an = Analizador(intel, cfg)
+    vistas, huella = cargar_vistas()
     nuevas: list[dict] = []
     seguidos = {"BOE": 0, "BOA": 0}
     for i in range((hasta - desde).days + 1):
@@ -398,15 +443,25 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001
                 seguidos[nombre] += 1
                 anotar(nombre, error=f"{dia}: {type(e).__name__}: {e}")
-    nuevas += recoger_prensa(desde, hasta, cfg, intel, an)
+    nuevas += recoger_prensa(desde, hasta, cfg, an, vistas)
 
     ahora = datetime.now(MADRID).isoformat(timespec="seconds")
     for n in nuevas:
         n["recogido"] = ahora
     almacen, anadidas = fusionar(cargar_almacen(), nuevas)
-    completar(almacen, cfg, an, a.max_fichas)
-    # Con la entradilla ya se sabe si trata de Aragón: lo demás no se guarda
-    almacen = [n for n in almacen if not n.get("ficha") or an.de_aragon(n)]
+    completar(almacen, cfg, an, a.max_fichas, a.minutos_fichas)
+    # Con la entradilla y el texto ya se sabe si interesa: lo demás no se guarda
+    conservar = []
+    for n in almacen:
+        if n.get("leida") and not (an.interesa(n) and (es_economia(n) or an.de_aragon(n))):
+            vistas[f'{n["fuente"]}|{clave_titulo(n["titulo"])}'] = n["fecha"]
+            continue
+        if n.get("leida"):
+            n.pop("por_ver", None)
+        conservar.append(n)
+    almacen = conservar
+    DATOS.mkdir(exist_ok=True)
+    VISTAS.write_text(json.dumps({"huella": huella, "vistas": vistas}, ensure_ascii=False, indent=0), encoding="utf-8")
     guardar_almacen(almacen)
     diag["nuevas_guardadas"] = anadidas
     for f in diag["fuentes"].values():

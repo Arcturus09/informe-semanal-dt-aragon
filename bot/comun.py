@@ -14,6 +14,7 @@ import yaml
 RAIZ = Path(__file__).resolve().parent.parent
 CONFIG = RAIZ / "config" / "palabras_clave.yml"
 DATOS = RAIZ / "data"
+VISTAS = DATOS / "vistas.json"
 ALMACEN = DATOS / "noticias.json"
 DIAGNOSTICO = DATOS / "diagnostico.json"
 WEB = RAIZ / "docs"
@@ -92,6 +93,8 @@ def fusionar(existentes: list[dict], nuevas: list[dict]) -> tuple[list[dict], in
         if previa is not None:
             if not previa.get("entradilla") and n.get("entradilla"):
                 previa["entradilla"] = n["entradilla"]
+            if n.get("economia"):
+                previa["economia"] = True
             if "news.google" in previa["url"] and "news.google" not in n["url"]:
                 previa["url"] = n["url"]
             if n["fuente"] in ("BOE", "BOA"):

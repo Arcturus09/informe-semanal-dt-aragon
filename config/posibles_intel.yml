@@ -447,7 +447,8 @@ asuntos:
     y_ademas: ['paraliza*', 'parar', 'suspen*', 'para las obras']
   "Investigación del caso Forestalia":
     palabras: ['Forestalia', 'permisos de renovables', 'trama de las renovables']
-    y_ademas: ['caso Forestalia', 'investig*', 'detenid*', 'Guardia Civil', 'UCO', 'Ucoma', 'mordida']
+    judicial: true              # resta los puntos de "policial_o_judicial"
+    y_ademas: ['caso Forestalia', 'Inaga', 'presunt*', 'investig*', 'detenid*', 'Guardia Civil', 'UCO', 'Ucoma', 'mordida']
   "Línea eléctrica para el centro de datos de Microsoft":
     palabras: ['Microsoft']
     y_ademas: ['media tensión']

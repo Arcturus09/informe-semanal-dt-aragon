@@ -91,6 +91,7 @@ apartados:
       - 'Guardia Civil'
       - 'UCO'
       - 'trama'
+      - 'banda'
       - 'Ibercaja Estadio'
       - 'Fundación Ibercaja'
       - 'hackathon'
@@ -197,6 +198,9 @@ apartados:
       - 'solidario'
       - 'solidaria'
       - 'calderilla'
+      - 'OCU'
+      - 'roscón'
+      - 'socavón'
       - 'regalo'
       - 'comercio exterior'
     # Aperturas y tiendas: solo interesan si son de una gran cadena

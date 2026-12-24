@@ -156,9 +156,15 @@ class Analizador:
             total += p["politica_sin_hecho"]
         if self.excluida(n):
             total += p["deportes_sucesos_ocio"]
-        for clave in ("policial_o_judicial", "actos_y_formacion"):
-            if self.busca(n["titulo"], self.i[clave]):
-                total += p[clave]
+        judicial = self.busca(n["titulo"], self.i["policial_o_judicial"]) or any(
+            a.get("judicial") and self.busca(t, a["palabras"]) and self.busca(t, a["y_ademas"])
+            for a in (self.i.get("asuntos") or {}).values())
+        if judicial:
+            total += p["policial_o_judicial"]
+        if self.busca(n["titulo"], self.i["actos_y_formacion"]):
+            total += p["actos_y_formacion"]
+        if n["fuente"] == "BOE" and not self.busca(t, self.i["referencias_aragon"]):
+            total = 0  # disposiciones nacionales: van a su apartado, no a Posibles Intel
         if motivos:
             motivos[0] = motivos[0][0].upper() + motivos[0][1:]
         return total, motivos

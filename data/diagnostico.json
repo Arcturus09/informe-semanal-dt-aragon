@@ -1,70 +1,70 @@
 {
- "ejecucion": "2026-12-24T19:07:31+01:00",
+ "ejecucion": "2026-12-25T12:32:03+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 8,
+   "peticiones": 2,
    "errores": [],
    "coincidencias": 3,
    "estado": "bien"
   },
   "BOA": {
-   "peticiones": 8,
+   "peticiones": 2,
    "errores": [],
-   "coincidencias": 15,
-   "registros_leidos": 214,
-   "dias_sin_boletin": 2,
+   "coincidencias": 7,
+   "dias_sin_boletin": 1,
+   "registros_leidos": 36,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 60,
+   "peticiones": 48,
    "errores": [],
-   "coincidencias": 112,
-   "de_otros_medios": 291,
-   "titulares_leidos": 776,
+   "coincidencias": 12,
+   "de_otros_medios": 292,
+   "titulares_leidos": 151,
    "estado": "bien"
   },
   "Aragón Hoy": {
-   "peticiones": 10,
+   "peticiones": 2,
    "errores": [],
-   "coincidencias": 12,
-   "titulares_leidos": 53,
+   "coincidencias": 0,
+   "titulares_leidos": 2,
    "estado": "bien"
   },
   "Go Aragón": {
-   "peticiones": 9,
+   "peticiones": 1,
    "errores": [],
-   "coincidencias": 23,
-   "titulares_leidos": 58,
+   "coincidencias": 7,
+   "titulares_leidos": 13,
    "estado": "bien"
   },
   "Aragón Digital": {
-   "peticiones": 9,
+   "peticiones": 1,
    "errores": [],
-   "coincidencias": 34,
-   "titulares_leidos": 388,
+   "coincidencias": 8,
+   "titulares_leidos": 45,
    "estado": "bien"
   },
   "elEconomista": {
-   "peticiones": 24,
+   "peticiones": 18,
    "errores": [],
-   "coincidencias": 17,
-   "de_otros_medios": 414,
-   "titulares_leidos": 691,
+   "coincidencias": 1,
+   "de_otros_medios": 415,
+   "titulares_leidos": 70,
    "estado": "bien"
   },
   "Agencia EFE": {
-   "peticiones": 24,
+   "peticiones": 18,
    "errores": [],
-   "coincidencias": 8,
+   "coincidencias": 0,
    "de_otros_medios": 328,
-   "titulares_leidos": 686,
+   "titulares_leidos": 117,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 592,
+  "pendientes": 415,
   "completadas": 260,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 425
+ "nuevas_guardadas": 85
 }

@@ -71,6 +71,14 @@ class Analizador:
         return bool(re.search(r"/(?:deportes|ocio|gastronomia)/", n["url"])
                     or self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
 
+    def es_guia(self, n: dict) -> bool:
+        """Artículos permanentes o PDF que no son noticias."""
+        m = self.medios.get(n["fuente"], {})
+        if n["fuente"] in self.medios and n["url"].lower().endswith(".pdf"):
+            return True
+        return bool(m.get("guias") and m.get("direccion_de_noticia", "") not in n["url"]
+                    and "news.google" not in n["url"] and self.busca(n["titulo"], m["guias"]))
+
     def seguidas(self) -> list[str]:
         """Empresas y términos que interesan aunque no den puntos."""
         return [t for k in ("empresas_aragonesas", "otras_empresas", "otros_terminos") for t in self.i.get(k) or []]
@@ -204,6 +212,8 @@ class Analizador:
 
     def interesa(self, n: dict) -> bool:
         """¿Merece guardarse?"""
+        if self.es_guia(n):
+            return False
         return es_economia(n) or bool(self.apartado(n)) or self.puntuar(n)[0] >= 2
 
 
@@ -361,7 +371,7 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
     for n in noticias:
         n = dict(n)
         aragon = an.de_aragon(n)
-        if not aragon and not es_economia(n):
+        if (not aragon and not es_economia(n)) or an.es_guia(n):
             continue
         n["puntos"], n["motivos"] = an.puntuar(n) if aragon else (0, [])
         n["apartado"] = an.apartado(n)
@@ -408,7 +418,9 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
             continue
         if c["apartado"] in por_apartado:
             por_apartado[c["apartado"]].append(c)
-        elif resto and c["_eco"]:
+        elif c["puntos"] >= cfg.get("puntos_apartado_por_defecto", 99) and cfg.get("apartado_por_defecto") in por_apartado:
+            por_apartado[cfg["apartado_por_defecto"]].append(c)
+        elif resto and c["_eco"] and (c["_aragon"] or not cfg.get("resto_economia_solo_aragon")):
             c["breve"] = True
             por_apartado[resto].append(c)
     for nombre, lista in por_apartado.items():

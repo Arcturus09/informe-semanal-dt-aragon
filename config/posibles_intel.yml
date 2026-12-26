@@ -13,7 +13,7 @@
 #   - Lo que va detrás de "#" es un comentario.
 # =====================================================================
 
-minimo_para_entrar: 4
+minimo_para_entrar: 5
 maximo_de_noticias: 10
 
 puntos:
@@ -40,7 +40,7 @@ solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'ARE
 
 # Estas solo cuentan si el titular o la entradilla llevan además otro
 # término económico o una referencia a Aragón
-ambiguas: ['mina', 'cobre', 'filial', 'Microsoft']
+ambiguas: ['mina', 'cobre', 'Microsoft']
 
 # --------------------------------------------------- TEMAS ESTRATÉGICOS
 temas_estrategicos:
@@ -158,7 +158,8 @@ empresa_y_exterior:
     - 'Advent'
     - 'multinacional'
     - 'inversión extranjera'
-    - 'filial'
+    - 'filial española'
+    - 'filial en España'
     - 'grupo chino'
     - 'empresa china'
     - 'inversión china'
@@ -211,6 +212,7 @@ otras_empresas:
   - 'Navantia'
   - 'Indra'
 otros_terminos:
+  - 'filial'
   - 'Hub de Defensa'
   - 'Feindef'
   - 'Eurocámara'

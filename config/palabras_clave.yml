@@ -367,6 +367,11 @@ apartados:
 # encajan en ningún otro. Solo titular y enlace. Con "" se quita del informe.
 # ---------------------------------------------------------------------
 apartado_resto_economia: "Otras noticias económicas"
+resto_economia_solo_aragon: true    # con false salen también las nacionales
+
+# Noticias con 4 puntos que no encajan en ningún apartado ni llegan a Posibles Intel
+apartado_por_defecto: "Empresas aragonesas e inversión extranjera"
+puntos_apartado_por_defecto: 4
 
 # ---------------------------------------------------------------------
 # BOA y BOE: si el título contiene alguna, se descarta (granjas)
@@ -445,6 +450,10 @@ medios:
   - nombre: Go Aragón
     dominio: goaragon.es
     rss: ['https://www.goaragon.es/feed/']
+    # Go Aragón publica también guías ("Cómo crear una empresa en 2027"). Se descartan
+    # si el titular contiene algo de esto y la dirección no es la de una noticia
+    guias: ['cómo', 'en Aragón en 20*', 'en Zaragoza en 20*', 'de Aragón en 20*', 'desde Aragón en 20*']
+    direccion_de_noticia: 'noticias-aragon-espana'
     es_aragones: true
   - nombre: Aragón Digital
     dominio: aragondigital.es

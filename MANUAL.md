@@ -25,9 +25,10 @@ Hay dos archivos, y los dos se editan igual:
 - **Empresa que quieres vigilar:** añádela a `empresas_aragonesas` (suma 3 puntos si se compra, se vende o se fusiona) o a `otras_empresas`. El bot la buscará sola.
 - **Proyectos de energía:** solo puntúan desde 10 MW o 5 millones de euros. Se cambia en `energia_minimo_...`. Si un proyecto grande no lo dice en sus noticias, apúntalo en `energia_proyectos_grandes`.
 - **Noticias judiciales, cursos o premios:** las palabras que restan están en `policial_o_judicial` y `actos_y_formacion`.
-- **Entran demasiadas o muy pocas:** cambia `minimo_para_entrar` (ahora 4).
+- **Entran demasiadas o muy pocas:** cambia `minimo_para_entrar` (ahora 5).
 - **Una empresa extranjera no puntúa:** añádela a la lista `"Empresa extranjera"`.
 - **Un mismo hecho sale repetido:** añádelo a `asuntos`, con sus `palabras` y lo que tiene que aparecer además (`y_ademas`).
+- **Ver también las noticias nacionales en «Otras noticias económicas»:** en `palabras_clave.yml`, pon `resto_economia_solo_aragon: false`.
 - **Quitar «Otras noticias económicas»:** en `palabras_clave.yml`, deja `apartado_resto_economia: ""`.
 - **Se cuela algo que no interesa:** añade la palabra a `deportes_sucesos_ocio`. Dejará de salir en los demás apartados y restará 3 puntos en Posibles Intel.
 - Las palabras nuevas de temas y empresas **se buscan solas** en Heraldo, elEconomista y EFE.

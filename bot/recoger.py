@@ -264,9 +264,11 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, an: Analizador, vistas: 
 
     for medio in cfg["medios"]:
         rss = medio.get("rss") or []
+        rss_responde = False
         if reciente:
             for url in rss:
                 for e in leer_rss(url, medio):
+                    rss_responde = True
                     guardar(e, medio, False)
         # Sección que se lee entera (Economía del Heraldo)
         if medio.get("seccion_completa"):
@@ -274,7 +276,8 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, an: Analizador, vistas: 
                 for e in leer_google("", {**medio, "dominio": medio["seccion_completa"]}, d, d):
                     guardar(e, medio, True, economia=True)
         # El RSS solo guarda lo último: para días anteriores se completa con Google Noticias
-        if not rss or not reciente or len(dias) > 3 or medio.get("suscriptores"):
+        # o si el medio no deja leer su RSS
+        if not rss_responde or len(dias) > 3 or medio.get("suscriptores"):
             for d in dias:
                 for e in leer_google(medio.get("consulta_google", ""), medio, d, d):
                     guardar(e, medio, True)

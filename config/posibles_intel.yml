@@ -186,6 +186,17 @@ empresa_y_exterior:
 # No dan puntos por sí solos, pero el bot los busca y sus noticias entran en
 # el informe. Las aragonesas suman 3 si se compran, se venden o se fusionan.
 empresas_aragonesas:
+  - 'Megasa'
+  - 'con planta en Zaragoza'
+  - 'con planta en Huesca'
+  - 'con planta en Teruel'
+  - 'con planta en Aragón'
+  - 'con fábrica en Zaragoza'
+  - 'con fábrica en Aragón'
+  - 'con sede en Zaragoza'
+  - 'con sede en Huesca'
+  - 'con sede en Teruel'
+  - 'con sede en Aragón'
   - 'Sesé'
   - 'Hiberus'
   - 'Pikolin'

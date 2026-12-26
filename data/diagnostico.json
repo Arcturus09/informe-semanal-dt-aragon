@@ -1,70 +1,69 @@
 {
- "ejecucion": "2026-12-25T12:32:03+01:00",
+ "ejecucion": "2026-12-26T11:58:52+01:00",
  "fuentes": {
   "BOE": {
    "peticiones": 2,
    "errores": [],
-   "coincidencias": 3,
+   "coincidencias": 2,
    "estado": "bien"
   },
   "BOA": {
    "peticiones": 2,
    "errores": [],
-   "coincidencias": 7,
-   "dias_sin_boletin": 1,
-   "registros_leidos": 36,
+   "coincidencias": 0,
+   "dias_sin_boletin": 2,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
    "peticiones": 48,
    "errores": [],
-   "coincidencias": 12,
-   "de_otros_medios": 292,
-   "titulares_leidos": 151,
+   "coincidencias": 13,
+   "de_otros_medios": 288,
+   "titulares_leidos": 160,
    "estado": "bien"
   },
   "Aragón Hoy": {
    "peticiones": 2,
    "errores": [],
-   "coincidencias": 0,
-   "titulares_leidos": 2,
+   "coincidencias": 1,
+   "titulares_leidos": 4,
    "estado": "bien"
   },
   "Go Aragón": {
    "peticiones": 1,
    "errores": [],
-   "coincidencias": 7,
-   "titulares_leidos": 13,
+   "coincidencias": 0,
    "estado": "bien"
   },
   "Aragón Digital": {
    "peticiones": 1,
-   "errores": [],
-   "coincidencias": 8,
-   "titulares_leidos": 45,
-   "estado": "bien"
+   "errores": [
+    "RSS https://www.aragondigital.es/rss/: HTTPError: 403 Client Error: Forbidden for url: https://www.aragondigital.es/rss/"
+   ],
+   "coincidencias": 0,
+   "estado": "caida"
   },
   "elEconomista": {
    "peticiones": 18,
    "errores": [],
-   "coincidencias": 1,
-   "de_otros_medios": 415,
-   "titulares_leidos": 70,
+   "coincidencias": 2,
+   "de_otros_medios": 412,
+   "titulares_leidos": 72,
    "estado": "bien"
   },
   "Agencia EFE": {
    "peticiones": 18,
    "errores": [],
-   "coincidencias": 0,
-   "de_otros_medios": 328,
-   "titulares_leidos": 117,
+   "coincidencias": 1,
+   "de_otros_medios": 326,
+   "titulares_leidos": 100,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 415,
-  "completadas": 260,
+  "pendientes": 221,
+  "completadas": 221,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 85
+ "nuevas_guardadas": 66
 }

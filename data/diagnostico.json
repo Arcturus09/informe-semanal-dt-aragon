@@ -1,69 +1,70 @@
 {
- "ejecucion": "2026-12-26T11:58:52+01:00",
+ "ejecucion": "2026-12-26T13:04:16+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 2,
+   "peticiones": 8,
    "errores": [],
-   "coincidencias": 2,
+   "coincidencias": 4,
    "estado": "bien"
   },
   "BOA": {
-   "peticiones": 2,
+   "peticiones": 8,
    "errores": [],
-   "coincidencias": 0,
-   "dias_sin_boletin": 2,
+   "coincidencias": 12,
+   "dias_sin_boletin": 4,
+   "registros_leidos": 130,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 48,
+   "peticiones": 60,
    "errores": [],
-   "coincidencias": 13,
-   "de_otros_medios": 288,
-   "titulares_leidos": 160,
+   "coincidencias": 84,
+   "de_otros_medios": 230,
+   "titulares_leidos": 672,
    "estado": "bien"
   },
   "Aragón Hoy": {
-   "peticiones": 2,
+   "peticiones": 10,
    "errores": [],
-   "coincidencias": 1,
-   "titulares_leidos": 4,
+   "coincidencias": 10,
+   "titulares_leidos": 38,
    "estado": "bien"
   },
   "Go Aragón": {
-   "peticiones": 1,
+   "peticiones": 9,
    "errores": [],
-   "coincidencias": 0,
+   "coincidencias": 3,
+   "titulares_leidos": 34,
    "estado": "bien"
   },
   "Aragón Digital": {
-   "peticiones": 1,
-   "errores": [
-    "RSS https://www.aragondigital.es/rss/: HTTPError: 403 Client Error: Forbidden for url: https://www.aragondigital.es/rss/"
-   ],
-   "coincidencias": 0,
-   "estado": "caida"
+   "peticiones": 9,
+   "errores": [],
+   "coincidencias": 26,
+   "titulares_leidos": 343,
+   "estado": "bien"
   },
   "elEconomista": {
-   "peticiones": 18,
+   "peticiones": 24,
    "errores": [],
-   "coincidencias": 2,
-   "de_otros_medios": 412,
-   "titulares_leidos": 72,
+   "coincidencias": 9,
+   "de_otros_medios": 344,
+   "titulares_leidos": 610,
    "estado": "bien"
   },
   "Agencia EFE": {
-   "peticiones": 18,
+   "peticiones": 24,
    "errores": [],
-   "coincidencias": 1,
-   "de_otros_medios": 326,
-   "titulares_leidos": 100,
+   "coincidencias": 6,
+   "de_otros_medios": 256,
+   "titulares_leidos": 628,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 221,
-  "completadas": 221,
+  "pendientes": 449,
+  "completadas": 259,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 66
+ "nuevas_guardadas": 449
 }

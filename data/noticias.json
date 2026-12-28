@@ -181,6 +181,21 @@
   "leida": true
  },
  {
+  "titulo": "La lista de espera quirúrgica de Aragón desciende por tercer mes consecutivo y cierra noviembre con 9.136 pacientes",
+  "url": "https://www.aragondigital.es/articulo/sanidad/lista-espera-quirurgica-desciende-tercer-mes-consecutivo-cierra-noviembre-9136-pacientes/202612281642081030810.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "Este descenso mantiene la tendencia a la baja iniciada en septiembre, después de seis meses consecutivos de incremento",
+  "recogido": "2026-12-28T18:58:44+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "La inversión extranjera en Aragón repunta en el tercer trimestre hasta los 444 millones",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/28/inversion-extranjera-aragon-repunta-tercer-trimestre-hasta-los-444-millones-2080224.html",
   "fecha": "2026-12-28",
@@ -209,6 +224,32 @@
   "pistas": [],
   "mw": 0.0,
   "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "La Inventoneta llega a Zaragoza: robótica, programación y sensores en el Parque Grande",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/28/inventoneta-llega-zaragoza-robotica-programacion-sensores-parque-grande-2080484.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La iniciativa, impulsada por Microsoft, recorrerá este año a 111 municipios y más de 2.600 niños de 6 a 14 años podrán beneficiarse del proyecto.",
+  "recogido": "2026-12-28T18:58:44+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Inversión de 50 millones para levantar en Zaragoza un centro de referencia estatal en discapacidad intelectual",
+  "url": "https://www.eleconomista.es/actualidad/noticias/14040522/12/26/inversion-de-50-millones-para-levantar-en-zaragoza-un-centro-de-referencia-estatal-en-discapacidad-intelectual.html",
+  "fecha": "2026-12-28",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-28T18:58:44+01:00",
   "leida": true
  },
  {
@@ -333,6 +374,22 @@
   "leida": true
  },
  {
+  "titulo": "Cerca de 3.000 personas pasan en 2026 por los programas de formación y empleo de CEOE Aragón",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/28/cerca-3-000-personas-pasan-2026-por-los-programas-formacion-empleo-ceoe-aragon-2080462.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La organización empresarial ha desarrollado durante el año diferentes iniciativas que han permitido cualificar a más de 2.300 participantes.",
+  "economia": true,
+  "recogido": "2026-12-28T18:58:44+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "Aragón amplía de 120 a 200 las plazas de formación para futuros directores de centros educativos",
   "url": "https://www.aragondigital.es/articulo/educacion/aragon-amplia-120-200-plazas-formacion-futuros-directores-centros-educativos/202612281219381030763.html",
   "fecha": "2026-12-28",
@@ -345,6 +402,21 @@
    "aragonés",
    "Zaragoza",
    "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Aragón amplía a 200 las plazas de formación de los equipos directivos de colegios e institutos ante la demanda de perfiles",
+  "url": "https://www.heraldo.es/noticias/aragon/2026/12/28/aragon-amplia-200-las-plazas-formacion-los-equipos-directivos-colegios-institutos-ante-demanda-perfiles-2080444.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La DGA asegura que el objetivo es profesionalizar esta función e incentivar el interés de los docentes por liderar los centros educativos en los próximos cursos.",
+  "recogido": "2026-12-28T18:58:44+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón"
   ],
   "mw": 0.0,
   "meur": 0.0,
@@ -1800,15 +1872,6 @@
   "leida": true
  },
  {
-  "titulo": "¿Ha subido tu factura del agua en Zaragoza? Cómo detectar fugas ocultas en casa y evitar gastos innecesarios",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeWVsU0wwMmJRTlVBM0RSblJzUWQxWllHN2NGQjFTMG5TZDkxU1l5dVRLX0c3UG52bUhWNFlQLVFNdTNGdHloLWkzMHVXS2FkejlzNVViVDZRdUVVNzZJamk1alFCWmR3dU1vRzBVakVxTXpvckZVaU92Q0E0cGJVdm9Sd3c3OWJBVXo4VC01SWE1cDIwVXdwNEdBQTJnOGhwcEZGdHpMVnVGVUc1MEtoNWY2TkoxYkJKcjduTnU4cUF6TkVXQVJGYmlGLWZpWE1vMnVNakhLV0IyWU1TbG4ydTljNXZheEM4MkRlOVNwQlgxQ3ZnMEJ6ONIB_gFBVV95cUxPVnduNDcxenJBRUNhZFNXd2sybmpPUmJzVnNmSE5nNkxFR1ZIV05uY2VtMlo5eXJUVV9CRzJ0WFpvNl9CaFlqOE9FQWRxMFBCb1loUHF4ZkpYMkNlb1ZmQTNvOXpUYXBpUDRYN050TzlTMEF5eTFva09xeVlDQ2VWMWZ1NXVmclJFS3dISE5ldDYwd0g0X1ZqUnlDU1I3MnpQaHVxM0NEX2lmd2U1TWJJMUdxNnluWVRKN2pFSW5VZFZzck9yckdNQUhqX3c2dWhrcEJGTFkwdS1PRUtJNUs4Nk1TZkJLdGZEMXZTWC1LTlBra0VqYWVEdDJqNC0zQQ?oc=5",
-  "fecha": "2026-12-22",
-  "fuente": "Aragón Digital",
-  "entradilla": "",
-  "por_ver": true,
-  "recogido": "2026-12-28T14:14:14+01:00"
- },
- {
   "titulo": "bonÀrea alcanza las 70 tiendas en Zaragoza con la apertura de su primer supermercado en Pina de Ebro",
   "url": "https://www.eleconomista.es/retail-consumo/noticias/14038946/12/26/bonrea-alcanza-las-70-tiendas-en-zaragoza-con-la-apertura-de-su-primer-supermercado-en-pina-de-ebro.html",
   "fecha": "2026-12-22",
@@ -1835,15 +1898,6 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
- },
- {
-  "titulo": "Zaragoza elaborará un Plan Director de equipamientos y servicios para Arcosur",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlFsWDlJYTEzYXZuanBCeFpMS005eDkzd0h1R0t0S2w2TkgxV0RXRmRwRkFPQWhaakZNYVh4QWM1TXdjbm5DVG9MTGlvazRmVGlDZ1loU250dG1GM2xuRGIyODNlLWFpQjgzeDA5WXN4cW5sb2x6SjJNMlNuS19EVHh1VW5Od2h1YmlyYzBYX2dPNHd5NTcwaV9FUkt4T0hCbUFTS0pGZEQxVjRTWkNxQU5SUGZrb0tNSmlOdHVPZ2FlQjVDbmx6LVFLRV9zWjk3aC15OUR0WFFMc2hFWndWNDVqMTl0U1VJV1gyNV9WbXpneFHSAd4BQVVfeXFMTnBPQloyeXlTU1drcmMtZExfUHNmNmY2RVRyeHNuTjhYRHpnOTY3b2s3NEJGZFVhN0pwSXNpcXhqaTJFNjdpR3VNTkxrQnR2OTVKdlZtbGFobS1yNTg0enMtN1ZKWWJPMVRIRjU2TUNJRVFFY3ZoamJGUEVGOE9ud3cxb1hsM3RMNGEyTGxEVGxFaWJqZk1mX1JPSU9Fd1JLdmZRTVJndEJxVzltVldmeW4xdHJjUEVxalh1dnlDU0wtUzh2Q3R5d2QxZDY2TTdTY1NyYU9JeFdqM0J5dVhn?oc=5",
-  "fecha": "2026-12-22",
-  "fuente": "elEconomista",
-  "entradilla": "",
-  "por_ver": true,
-  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Un nuevo supermercado llega a Pina de Ebro: 1.900 productos y apertura todos los días",
@@ -1880,15 +1934,6 @@
   "meur": 9594.0,
   "publicada": "2026-12-22",
   "leida": true
- },
- {
-  "titulo": "Otro temporal de nieve complica el tráfico en más de 300 kilómetros de carreteras del Pirineo aragonés",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0dFOFVSQ09iSWZJbVJ5ZW52QnI1dFRBRXp5MlRYYklOVUNKcXpIbk5yRUVoOFhkdV9waXlDZnQ5M0RqcGNkbTZVUlhQYUQ0bTN5ZjZYX1VtbW5seENSb3QzNW54NHFFUDU5dFBCQVlKZG93d2lNbGVURDZQWWJ2VmViZ3d6X1djUVJhaW1UazNwN1Q1RVllc09wMmJrM1RKWUdHMTN2REJGZmRHcG56LXhfZHQ5MlVFN3pxWVhWS0lYU3NUVXpDRHVBd01JNVRCNmxwM3RGUWJaQXlqUEZJTHhFM2lOQkFV?oc=5",
-  "fecha": "2026-12-22",
-  "fuente": "Heraldo de Aragón",
-  "entradilla": "",
-  "por_ver": true,
-  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "ORDEN VFL/1800/2026, de 18 de diciembre, por la que se modifica la Orden FOM/1698/2025, de 1 de diciembre, por la que se aprobó inicialmente el Plan de Interés General de Aragón \"Instalación de un centro de datos en el término municipal de La Puebla de Alfindén\" promovido por la mercantil ACS DC Infra La Puebla, SL, al objeto de incluir en dicho Plan de Interés General de Aragón nueva documentación y aprobar inicialmente el Proyecto de urbanización exterior, Proyecto de edificación y urbanización interior y documentación ambiental.",
@@ -1967,15 +2012,6 @@
   "leida": true
  },
  {
-  "titulo": "La tregua de las bandas latinas en las calles de Zaragoza no frena la lluvia de condenas a prisión: nuevo castigo a los Black Panther",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb3pfQ2ZKUlVhSnhSME15dTUwc3lvZUhwMnN1UlZjejFIcmh5RnJhUUY3QkttTmVrcTROQzdCb0t4X2VyLVdlbHdreS1PV2pWR0pwa0NFckp4MjZCX2s2Yms3S0tSU1VOX2I1ckdXT3RkTWJuT25yRldyZjhYOW12N0hZTFRNN2ZXU1BSQnBCeXluSTRYMkR1MzVscXBUUGlTZTZnYWQ1eFduaHFkWGt5dGJXV1VtRUFZWS01ZFhLbnFsOXkzZG1EZWRkNDhyaHg1NXJ5TDRNUENiR0d6U3ZNREhjSGhkRFhITnlzV0dlbG04c1BiSEo0X1ExM0s4S2tSXzZoS2RZa0prMmd5UDMwRHNFNXIzaFBQ?oc=5",
-  "fecha": "2026-12-22",
-  "fuente": "Heraldo de Aragón",
-  "entradilla": "",
-  "por_ver": true,
-  "recogido": "2026-12-28T14:14:14+01:00"
- },
- {
   "titulo": "La producción de Higos de Fraga crece un 29 % en 2026 y alcanza los 935.000 kilos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/22/produccion-higos-fraga-crece-un-29-2026-alcanza-los-935-000-kilos-2079211.html",
   "fecha": "2026-12-22",
@@ -2050,15 +2086,6 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
- },
- {
-  "titulo": "La Navidad en el Ayuntamiento de Zaragoza: de 200 cenas solidarias para familias vulnerables a una comida para mayores",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV05yRHRWRFNpUzRxNXI4cGk2a21iU2Fma2Z2MWN4b3dlOTQ3dWJfVm9Zbm1QMGlVclJpbkxFNXZWNUlKMUZPYXl5XzhhX09IeF9qcDk5bFkzNFZwZ3BXLVJqYjRJUURHbU9YOUFzaGMyOFAwR19HZ0dzM0lyMUNGVFhfZVhJRkU2dkxwQmo1U1ZKanVXMXhlUUZtRW5iZGZlZk5lS0Z4MGpsT2hkVVdlYjNYSlE0TGUxdTJVcDBfZll0VGZiUzZ4d3hpN29tenhzS3JwSWZJWWVaZ01jeUJUYzZ0dVRiMDhmMUlyQkpIUUdyNGhNbkxVSUxoMWpwZ0JxbVE?oc=5",
-  "fecha": "2026-12-22",
-  "fuente": "Heraldo de Aragón",
-  "entradilla": "",
-  "por_ver": true,
-  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "La Guardia Civil sostiene que el cuñado de Alfonso Gómez Gámez formó parte del sistema de testaferros de Forestalia",

@@ -31,6 +31,11 @@ Hay dos archivos, y los dos se editan igual:
 - **Ver también las noticias nacionales en «Otras noticias económicas»:** en `palabras_clave.yml`, pon `resto_economia_solo_aragon: false`.
 - **Quitar «Otras noticias económicas»:** en `palabras_clave.yml`, deja `apartado_resto_economia: ""`.
 - **Se cuela algo que no interesa:** añade la palabra a `deportes_sucesos_ocio`. Dejará de salir en los demás apartados y restará 3 puntos en Posibles Intel.
+- **Una empresa se llama como una palabra corriente** (Avanza): añádela también a `distinguir_mayusculas`. Solo contará con mayúscula y si no abre la frase.
+- **Contratos públicos:** solo interesan si los gana una empresa extranjera o si una aragonesa gana uno en el exterior. Se cambia en `contratos_publicos` y `fuera_de_espana`.
+- **Judicial, huelgas, obras y actos solidarios:** se quitan de Empresas y Federaciones con la lista `ruido` de `palabras_clave.yml`. Lo judicial, las huelgas y las obras se mantienen si afectan a un tema estratégico, a la logística o a una empresa de las listas. Si falta una empresa grande, añádela.
+- **Aranceles y treguas sin relación con Aragón:** máximo 3 por semana (`maximo_nacionales_limitados`).
+- **Fecha:** manda la de publicación original. Lo publicado antes de la semana no entra, aunque el medio lo vuelva a mover.
 - Las palabras nuevas de temas y empresas **se buscan solas** en Heraldo, elEconomista y EFE.
 
 > Si algo sale mal (por ejemplo, se borró un espacio), la pestaña **Actions** mostrará la ejecución en rojo. Basta con deshacer el cambio desde el historial del archivo (**History**).

@@ -497,6 +497,12 @@ asuntos:
   "Centro de datos de ACS en La Puebla de Alfindén":
     palabras: ['ACS']
     y_ademas: ['centro de datos', 'PIGA', 'Plan de Interés General']
+  "Tarmac en el aeropuerto de Teruel":
+    palabras: ['Tarmac']
+    y_ademas: ['aeropuerto de Teruel', 'Campa']
+  "Nuevo contrato del autobús de Zaragoza":
+    palabras: ['autobús', 'autobuses', 'bus']
+    y_ademas: ['adjudica*', 'contrato', 'líneas mejoran', 'nuevas líneas']
   "Gala de CEOE Aragón":
     palabras: ['CEOE', 'Garamendi', 'Miguel Carreras']
     y_ademas: ['gala', 'Cumbre por la Competitividad', 'Premio de Honor', 'premia', 'concede una mención']

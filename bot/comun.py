@@ -64,9 +64,28 @@ def contiene_alguna(texto: str, terminos: list[str]) -> str | None:
 
 
 # ------------------------------------------------------------- almacén
+def fecha_en_url(url: str) -> str:
+    """Muchos medios ponen en la dirección el día en que se publicó la noticia."""
+    m = re.search(r"/(20\d\d)/(\d\d)/(\d\d)/", url) or re.search(r"/(20\d\d)(\d\d)(\d\d)\d{6,}\.html", url)
+    if not m:
+        return ""
+    try:
+        return date(*map(int, m.groups())).isoformat()
+    except ValueError:
+        return ""
+
+
+def con_fecha_original(n: dict) -> dict:
+    """Si la noticia se publicó antes de lo que dice el buscador o el RSS, manda la fecha original."""
+    if n.get("fuente") not in ("BOE", "BOA"):
+        fechas = [f for f in (n.get("fecha"), n.get("publicada"), fecha_en_url(n.get("url", ""))) if f]
+        n["fecha"] = min(fechas)
+    return n
+
+
 def cargar_almacen() -> list[dict]:
     if ALMACEN.exists():
-        return json.loads(ALMACEN.read_text(encoding="utf-8"))
+        return [con_fecha_original(n) for n in json.loads(ALMACEN.read_text(encoding="utf-8"))]
     return []
 
 

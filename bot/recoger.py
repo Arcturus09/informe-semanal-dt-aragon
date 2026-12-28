@@ -21,7 +21,7 @@ import requests
 
 from bot.analisis import CONFIG_INTEL, Analizador, cargar_intel, es_economia
 from bot.comun import (CONFIG, DATOS, DIAGNOSTICO, VISTAS, MADRID, cargar_almacen, cargar_config, clave_titulo,
-                       contiene_alguna, fusionar, guardar_almacen, hoy, normalizar)
+                       con_fecha_original, contiene_alguna, fusionar, guardar_almacen, hoy, normalizar)
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"}
 TIMEOUT = (12, 40)  # segundos para conectar y para recibir
@@ -224,7 +224,8 @@ def leer_google(consulta: str, medio: dict, desde: date, hasta: date) -> list:
 
 def consultas_de_temas(an: Analizador) -> list[str]:
     """Convierte las palabras de «Posibles Intel» en búsquedas: lo que se añada allí se busca solo."""
-    terminos = an.terminos_de_temas()
+    # Los nombres que también son palabras corrientes darían miles de resultados
+    terminos = [t for t in an.terminos_de_temas() if t not in an.nombres]
     trozos = [terminos[i:i + 9] for i in range(0, len(terminos), 9)]
     return ["(" + " OR ".join(f'"{t}"' for t in tr) + ") Aragón" for tr in trozos]
 
@@ -347,19 +348,33 @@ def permitido(url: str) -> bool:
     return _robots[p.netloc].can_fetch("lector-rss", url)
 
 
-def pagina_publica(url: str) -> tuple[str, str]:
-    """(entradilla, texto) que el medio publica en abierto."""
+def fecha_en_pagina(t: str) -> str:
+    """Fecha original de publicación que declara la propia página."""
+    m = (re.search(r'"datePublished"\s*:\s*"([^"]+)"', t)
+         or re.search(r'article:published_time["\'][^>]*content=["\']([^"\']+)', t))
+    if not m:
+        return ""
+    try:
+        d = datetime.fromisoformat(m.group(1).strip().replace("Z", "+00:00"))
+        return (d.astimezone(MADRID) if d.tzinfo else d).date().isoformat()
+    except ValueError:
+        return ""
+
+
+def pagina_publica(url: str) -> tuple[str, str, str]:
+    """(entradilla, texto, fecha original) que el medio publica en abierto."""
     try:
         if not permitido(url):
-            return "", ""
+            return "", "", ""
         r = obtener(url, esperas=(None,))
         if not r.ok:
-            return "", ""
+            return "", "", ""
         if "charset" not in r.headers.get("Content-Type", ""):
             r.encoding = "utf-8"
     except Exception:  # noqa: BLE001
-        return "", ""
+        return "", "", ""
     t, entradilla = r.text, ""
+    fecha = fecha_en_pagina(t)
     for etiqueta in re.findall(r"<meta[^>]+>", t[:200000]):
         if re.search(r'(?:property|name)=["\'](?:og:description|description)["\']', etiqueta):
             m = re.search(r'content="([^"]*)"', etiqueta) or re.search(r"content='([^']*)'", etiqueta)
@@ -369,13 +384,13 @@ def pagina_publica(url: str) -> tuple[str, str]:
     m = re.search(r'"articleBody"\s*:\s*"((?:[^"\\]|\\.)*)"', t)
     if m:
         try:
-            return entradilla, limpio(json.loads(f'"{m.group(1)}"', strict=False))
+            return entradilla, limpio(json.loads(f'"{m.group(1)}"', strict=False)), fecha
         except ValueError:
-            return entradilla, limpio(m.group(1))
+            return entradilla, limpio(m.group(1)), fecha
     if re.search(r'isAccessibleForFree"?\s*:\s*"?false', t, re.I):
-        return entradilla, ""  # solo para suscriptores: no se toca
+        return entradilla, "", fecha  # solo para suscriptores: no se toca
     parrafos = [limpio(x) for x in re.findall(r"<p[ >].*?</p>", t, re.S)]
-    return entradilla, " ".join(x for x in parrafos if len(x) > 60)
+    return entradilla, " ".join(x for x in parrafos if len(x) > 60), fecha
 
 
 def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int, minutos: int) -> None:
@@ -398,10 +413,13 @@ def completar(noticias: list[dict], cfg: dict, an: Analizador, maximo: int, minu
             continue
         fallos = 0
         if not medios[n["fuente"]].get("solo_titulares"):
-            entradilla, cuerpo = pagina_publica(n["url"])
+            entradilla, cuerpo, publicada = pagina_publica(n["url"])
+            if publicada:
+                n["publicada"] = publicada
             n["entradilla"] = n.get("entradilla") or entradilla
             n.update(an.pistas_del_texto(cuerpo))
             time.sleep(0.4)
+        con_fecha_original(n)
         n["leida"] = True
         hechas += 1
     diag["fichas"] = {"pendientes": len(pendientes), "completadas": hechas, "google_ha_frenado": fallos >= 6}

@@ -36,11 +36,15 @@ energia_minimo_millones_de_euros: 5
 energia_proyectos_grandes: ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'macroparque eólico del Maestrazgo']
 
 # Estas palabras solo cuentan escritas EN MAYÚSCULAS (PLAZA sí, "plaza" no)
-solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA', 'CAF', 'GLS', 'BSH', 'SAMCA', 'FIEM', 'CESCE', 'CIP', 'UCO']
+solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA', 'CAF', 'GLS', 'BSH', 'SAMCA', 'FIEM', 'CESCE', 'CIP', 'UCO', 'CSE', 'ACS']
+
+# Nombres que también son palabras corrientes: solo cuentan con mayúscula inicial
+# y sin ser la primera palabra de la frase (Avanza la empresa; "avanza la obra" no)
+distinguir_mayusculas: ['Avanza']
 
 # Estas solo cuentan si el titular o la entradilla llevan además otro
 # término económico o una referencia a Aragón
-ambiguas: ['mina', 'cobre', 'Microsoft']
+ambiguas: ['mina', 'cobre', 'Microsoft', 'batería']
 
 # --------------------------------------------------- TEMAS ESTRATÉGICOS
 temas_estrategicos:
@@ -75,6 +79,13 @@ temas_estrategicos:
     - 'permiso de investigación minera'
     - 'concesión de explotación'
     - 'reciclaje de baterías'
+  # "batería" no cuenta si es el almacenamiento de un parque eólico o solar
+  "Baterías y gigafactoría":
+    - 'gigafactoría'
+    - 'fábrica de baterías'
+    - 'planta de baterías'
+    - 'celda de batería'
+    - 'batería'
   "Semiconductores":
     - 'semiconductor'
     - 'microchip'
@@ -114,10 +125,13 @@ logistica_y_automocion:
     - 'freight forwarding'
     - 'carga aérea'
     - 'aeropuerto de Zaragoza'
+    - 'puerto de Tarragona'
     - 'polígono industrial'
     - 'polígono empresarial'
+  "Aeroespacial":
+    - 'aeroespacial'
+    - 'aeropuerto de Teruel'
   "Automoción":
-    - 'gigafactoría'
     - 'CATL'
     - 'Contemporary Star Energy'
     - 'Stellantis'
@@ -134,6 +148,13 @@ empresa_y_exterior:
     - 'BYD'
     - 'CATL'
     - 'Contemporary Star Energy'
+    - 'CSE'
+    - 'Tarmac'
+    - 'Avanza'
+    - 'Avanza Zaragoza'
+    - 'Linde+Wiemann'
+    - 'Shenghe'
+    - 'Derichebourg'
     - 'Leapmotor'
     - 'Stellantis'
     - 'Sphere España'
@@ -287,6 +308,14 @@ hechos_concretos:
   # Cuentan como hecho aunque la empresa solo lo esté estudiando
   - 'nueva fábrica'
   - 'nueva planta'
+
+  - 'adjudica*'
+
+# ---------------------------------------------------- CONTRATOS PÚBLICOS
+# Solo interesan si los gana una empresa extranjera (el nombre se busca también
+# en el texto) o si una empresa aragonesa gana un contrato fuera de España.
+contratos_publicos: ['adjudica*', 'licita*', 'licitación', 'concesión', 'contrata pública']
+fuera_de_espana: ['extranjero', 'Alemania', 'Francia', 'Portugal', 'Italia', 'Reino Unido', 'Polonia', 'Países Bajos', 'Bélgica', 'Suecia', 'Noruega', 'Rumanía', 'Turquía', 'Marruecos', 'Argelia', 'Egipto', 'Sudáfrica', 'Arabia Saudí', 'Emiratos', 'Catar', 'India', 'China', 'Japón', 'Corea', 'Australia', 'Estados Unidos', 'Canadá', 'México', 'Colombia', 'Perú', 'Chile', 'Argentina', 'Brasil']
 
 # --------------------------------------------------------------- RESTAN
 politica:
@@ -465,6 +494,12 @@ asuntos:
   "Línea eléctrica para el centro de datos de Microsoft":
     palabras: ['Microsoft']
     y_ademas: ['media tensión']
+  "Centro de datos de ACS en La Puebla de Alfindén":
+    palabras: ['ACS']
+    y_ademas: ['centro de datos', 'PIGA', 'Plan de Interés General']
+  "Gala de CEOE Aragón":
+    palabras: ['CEOE', 'Garamendi', 'Miguel Carreras']
+    y_ademas: ['gala', 'Cumbre por la Competitividad', 'Premio de Honor', 'premia', 'concede una mención']
   "Venta de Espúblico":
     palabras: ['Espúblico', 'Blackstone y Advent', 'Advent y Blackstone']
     y_ademas: ['compra', 'venta', 'vende*', 'adquier*', 'Blackstone', 'Advent']

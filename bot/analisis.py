@@ -45,6 +45,7 @@ class Analizador:
         self.i, self.cfg = intel, cfg
         self.mayus = {t.upper() for t in intel.get("solo_en_mayusculas") or []}
         self.ambiguas = {normalizar(t) for t in intel.get("ambiguas") or []}
+        self.nombres = set(intel.get("distinguir_mayusculas") or [])
         self.medios = {m["nombre"]: m for m in cfg["medios"]}
 
     def busca(self, texto: str, terminos: list[str]) -> list[str]:
@@ -53,6 +54,10 @@ class Analizador:
         salida = []
         for t in terminos or []:
             t = str(t)
+            if t in self.nombres:  # nombre propio que también es una palabra corriente
+                if re.search(r"(?<![.!?:¿¡\"“«] )(?<!^)(?<!\w)" + re.escape(t) + r"(?!\w)", texto):
+                    salida.append(t)
+                continue
             may = t.upper() in self.mayus
             if _patron(t, may).search(texto if may else plano):
                 salida.append(t)
@@ -68,7 +73,7 @@ class Analizador:
             self.busca(completo(n), self.i["referencias_aragon"]))
 
     def excluida(self, n: dict) -> bool:
-        return bool(re.search(r"/(?:deportes|ocio|gastronomia)/", n["url"])
+        return bool(re.search(r"/(?:deportes|ocio|gastronomia|motor)/", n["url"])
                     or self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
 
     def es_guia(self, n: dict) -> bool:
@@ -97,6 +102,10 @@ class Analizador:
         for t in dict.fromkeys(str(x) for x in terminos):
             if normalizar(t) in self.ambiguas:
                 continue  # las ambiguas solo cuentan en el titular o la entradilla
+            if t in self.nombres:
+                if self.busca(cuerpo, [t]):
+                    pistas.append(t)
+                continue
             may = t.upper() in self.mayus
             donde = cuerpo if may else plano
             if len(_patron(t, may).findall(donde)) >= 2 or _patron(t, may).search(donde[:500]):
@@ -137,6 +146,13 @@ class Analizador:
 
         temas, empresa, sector = (grupos(k) for k in (
             "temas_estrategicos", "empresa_y_exterior", "logistica_y_automocion"))
+        if "Baterías y gigafactoría" in temas and "Energía" in temas and not self.busca(t_todo, ["gigafactoría", "fábrica de baterías"]):
+            temas.remove("Baterías y gigafactoría")  # es el almacenamiento de un parque, no una fábrica
+        contrato = self.contrato(n)
+        if contrato == "extranjera" and "Empresa extranjera" not in empresa:
+            empresa.append("Empresa extranjera")
+        elif contrato == "exterior" and not empresa:
+            empresa.append("Contrato en el exterior")
         if "Energía" in temas and not self.energia_suficiente(n):
             temas.remove("Energía")
         operacion = (self.busca(n["titulo"], self.i["operaciones_corporativas"])
@@ -173,9 +189,34 @@ class Analizador:
             total += p["actos_y_formacion"]
         if n["fuente"] == "BOE" and not self.busca(t, self.i["referencias_aragon"]):
             total = 0  # disposiciones nacionales: van a su apartado, no a Posibles Intel
+        if n["fuente"] == "BOA" and "modificacion no sustancial" in normalizar(t):
+            total = min(total, 0)  # trámite menor de una planta que ya funciona
         if motivos:
             motivos[0] = motivos[0][0].upper() + motivos[0][1:]
         return total, motivos
+
+    # ------------------------------------------------ contratos y ruido
+    def contrato(self, n: dict) -> str:
+        """'' si no es un contrato público; si lo es, por qué interesa ('extranjera', 'exterior') o 'no'."""
+        if n["fuente"] in ("BOA", "BOE") or not self.busca(n["titulo"], self.i.get("contratos_publicos")):
+            return ""
+        if self.busca(completo(n), self.i["empresa_y_exterior"]["Empresa extranjera"]):
+            return "extranjera"
+        if self.busca(texto(n), self.i["empresas_aragonesas"]) and self.busca(texto(n), self.i.get("fuera_de_espana")):
+            return "exterior"
+        return "no"
+
+    def es_ruido(self, n: dict) -> bool:
+        """Judicial, huelgas, obras ordinarias y acciones solidarias, salvo que afecten a algo grande."""
+        r = self.cfg.get("ruido") or {}
+        if self.busca(n["titulo"], r.get("siempre")) or self.contrato(n) == "no":
+            return True
+        if not self.busca(n["titulo"], (r.get("salvo_gran_empresa") or []) + self.i["policial_o_judicial"]):
+            return False
+        grandes = [x for x in self.i["empresas_aragonesas"] if x[0].isupper()] + self.i["otras_empresas"]
+        for clave in ("temas_estrategicos", "logistica_y_automocion"):
+            grandes += [x for lista in self.i[clave].values() for x in lista]
+        return not self.busca(texto(n), grandes + self.i["empresa_y_exterior"]["Empresa extranjera"])
 
     # ------------------------------------------------------ apartados
     def apartado(self, n: dict) -> str | None:
@@ -186,9 +227,14 @@ class Analizador:
         titulo, aragon = n["titulo"], self.de_aragon(n)
         for ap in sorted(self.cfg["apartados"], key=lambda a: a.get("prioridad", 50)):
             if not aragon:  # noticia nacional: solo por los términos previstos para ello
-                if self.busca(texto(n), ap.get("terminos_nacionales")):
+                if (self.busca(texto(n), ap.get("terminos_nacionales"))
+                        or self.busca(titulo, ap.get("terminos_nacionales_limitados"))):
                     return ap["nombre"]
                 continue
+            if ap.get("quitar_ruido") and self.es_ruido(n):
+                continue
+            if any(self.busca(titulo, c["palabras"]) and self.busca(titulo, c["con"]) for c in ap.get("combinadas") or []):
+                return ap["nombre"]
             filtro = ap["titular_debe_contener"]
             if not filtro or self.busca(titulo, ap.get("titular_no_debe_contener")):
                 continue
@@ -314,7 +360,9 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
             # Los títulos oficiales se parecen aunque traten de cosas distintas: solo se unen
             # las resoluciones calcadas (misma decisión sobre la misma promotora)
             m = re.search(r"por (?:la|el) que (se (?:desestima|deniega|inadmite).{36})", normalizar(n["titulo"]))
-            clave_of = f"oficial {m.group(1)}" if m else f"oficial {k}"
+            # y los actos distintos del mismo plan de interés general
+            plan = re.search(r'plan de interes general de aragon\s*["“«]([^"”»]+)', normalizar(n["titulo"]))
+            clave_of = f"oficial {(m or plan).group(1)}" if m or plan else f"oficial {k}"
             if clave_of not in oficiales:
                 oficiales[clave_of] = []
                 grupos.append(oficiales[clave_of])
@@ -422,7 +470,17 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
             por_apartado[cfg["apartado_por_defecto"]].append(c)
         elif resto and c["_eco"] and (c["_aragon"] or not cfg.get("resto_economia_solo_aragon")):
             c["breve"] = True
+            c["restantes"] += len(c["otras"])  # aquí solo se enseña un titular
+            c["otras"] = []
             por_apartado[resto].append(c)
+    for ap in cfg["apartados"]:  # aranceles y treguas sin relación con Aragón: con un tope
+        tope = ap.get("maximo_nacionales_limitados")
+        if tope is None:
+            continue
+        lista = por_apartado[ap["nombre"]]
+        limitadas = [c for c in lista if not c["_aragon"] and not an.busca(texto(c), ap.get("terminos_nacionales"))]
+        limitadas.sort(key=lambda c: (len(an.busca(completo(c), ap["terminos_nacionales_limitados"])), c["fecha"]), reverse=True)
+        por_apartado[ap["nombre"]] = [c for c in lista if not any(c is x for x in limitadas[tope:])]
     for nombre, lista in por_apartado.items():
         if nombre == resto:
             lista.sort(key=lambda c: (not c["_aragon"], c["fecha"]))  # primero las de Aragón

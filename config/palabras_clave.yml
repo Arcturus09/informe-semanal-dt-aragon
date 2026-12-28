@@ -58,6 +58,17 @@ apartados:
       - 'sede'
       - 'centro logístico'
       - 'plataforma logística'
+      - 'logística'
+      - 'logístico'
+      - 'aeropuerto de Teruel'
+      - 'puerto de Tarragona'
+      - 'aeroespacial'
+      - 'gigafactoría'
+    # Estas palabras solo cuentan si van acompañadas
+    combinadas:
+      - palabras: ['pyme']
+        con: ['ayuda', 'subvención', 'convocatoria']
+    quitar_ruido: true          # ver "ruido" más abajo
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'Universidad'
       - 'Unizar'
@@ -88,10 +99,7 @@ apartados:
       - 'subvención'
       - 'IVA'
       - 'árbol'
-      - 'Guardia Civil'
-      - 'UCO'
-      - 'trama'
-      - 'banda'
+      - 'jóvenes'
       - 'Ibercaja Estadio'
       - 'Fundación Ibercaja'
       - 'hackathon'
@@ -127,6 +135,11 @@ apartados:
       - 'balanza comercial'
       - 'misión comercial'
       - 'Eurocámara'
+      - 'Intrastat'
+      - 'aduana'
+      - 'aduanero'
+      - 'tregua comercial'
+      - 'guerra comercial'
       - 'denominación de origen'
       - 'indicación geográfica'
       - 'DOP'
@@ -145,6 +158,9 @@ apartados:
       - 'carga aérea'
     # En noticias de Economía del Heraldo que no son de Aragón, solo cuentan estas
     terminos_nacionales: ['Eurocámara', 'CESCE', 'COFIDES', 'FIEM', 'crédito a la exportación', 'insumo estratégico', 'Ley de Aceleración Industrial']
+    # Y estas, en el titular y con un máximo por semana
+    terminos_nacionales_limitados: ['arancel', 'tregua comercial', 'guerra comercial', 'aduana', 'aduanero']
+    maximo_nacionales_limitados: 3
     prensa:
       - 'exportaciones Aragón'
       - 'internacionalización empresas aragonesas'
@@ -178,6 +194,7 @@ apartados:
       - 'centro comercial'
       - 'hipermercado'
       - 'supermercado'
+      - 'Volveremos'
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'desaloj*'
       - 'gas'
@@ -205,7 +222,7 @@ apartados:
       - 'comercio exterior'
     # Aperturas y tiendas: solo interesan si son de una gran cadena
     solo_grandes_cadenas: ['abre', 'abrirá', 'apertura', 'inaugura', 'tienda', 'local', 'traspaso', 'barrio', 'cierra']
-    grandes_cadenas: ['Mercadona', 'Lidl', 'Aldi', 'Carrefour', 'Alcampo', 'Eroski', 'Dia', 'Consum', 'Ikea', 'El Corte Inglés', 'Inditex', 'Zara', 'Primark', 'Leroy Merlin', 'Brico Depôt', 'Decathlon', 'MediaMarkt', 'Costco', 'Puerto Venecia', 'La Torre Outlet', 'GranCasa', 'Plaza Imperial', 'festivo', 'horario comercial']
+    grandes_cadenas: ['bonÀrea', 'Mercadona', 'Lidl', 'Aldi', 'Carrefour', 'Alcampo', 'Eroski', 'Dia', 'Consum', 'Ikea', 'El Corte Inglés', 'Inditex', 'Zara', 'Primark', 'Leroy Merlin', 'Brico Depôt', 'Decathlon', 'MediaMarkt', 'Costco', 'Puerto Venecia', 'La Torre Outlet', 'GranCasa', 'Plaza Imperial', 'festivo', 'horario comercial']
     prensa:
       - '"comercio minorista" Aragón'
       - '"pequeño comercio" Zaragoza OR Huesca OR Teruel'
@@ -292,6 +309,7 @@ apartados:
       - 'ZINNAE'
       - 'IDIA'
       - 'Arahealth'
+    quitar_ruido: true
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'Maestrazgo'            # es un proyecto eólico, no un clúster de empresas
       - 'Montañismo'
@@ -401,6 +419,17 @@ boletines_descartar:
   - 'abastecimiento municipal'
   - 'forestal'
   - 'pistas de esquí'
+
+# ---------------------------------------------------------------------
+# Ruido en los apartados con "quitar_ruido: true". Lo judicial usa además la
+# lista policial_o_judicial de posibles_intel.yml.
+#   siempre: se quita en todo caso.
+#   salvo_gran_empresa: se quita, salvo que afecte a un tema estratégico, a la
+#     logística o a una de las empresas de posibles_intel.yml.
+# ---------------------------------------------------------------------
+ruido:
+  siempre: ['solidaridad', 'solidario', 'solidaria', 'inclusión social', 'juguete']
+  salvo_gran_empresa: ['Audiencia', 'TSJA', 'absuelve', 'absuelto', 'absolver', 'sentencia', 'juicio', 'huelga', 'riders', 'instituto', 'obras de urbanización', 'archiva la causa']
 
 # ---------------------------------------------------------------------
 # Para los apartados con "exige_empresa: true": el titular o la entradilla

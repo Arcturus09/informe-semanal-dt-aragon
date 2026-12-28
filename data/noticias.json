@@ -1,5 +1,22 @@
 [
  {
+  "titulo": "¿Cuándo comienzan las rebajas de enero? Estas son las tiendas donde puedes encontrar ya descuentos",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/cuando-comienzan-rebajas-enero-son-tiendas-donde-puedes-encontrar-descuentos/202612281340381030793.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "Sin necesidad de esperar a que finalicen las fiestas navideñas, algunas firmas ya han colgado el cartel de rebajas",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Inditex",
+   "Aragón",
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "Ya es oficial por la Seguridad Social: jubilación a los 52 años en 2027 sin recortes para personas con un 65 % de discapacidad, siempre que cumplan estos dos requisitos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/28/confirmado-seguridad-social-jubilacion-52-anos-sin-recortes-personas-discapacidad-requisitos-2027-2075491.html",
   "fecha": "2026-12-28",
@@ -11,6 +28,15 @@
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
+ },
+ {
+  "titulo": "Vox saca pecho de su influencia en el Ayuntamiento de Zaragoza: \"Hemos sido determinantes\"",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/vivienda-arbolado-residuos-barrios-temas-que-zec-ha-sacado-debate-ano-zaragoza/202612281318251030783.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "Vox defiende que en este año su apoyo ha sido clave para sacar adelante acuerdos y presupuestos municipales",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Vecinos y empresarios de Benasque se movilizan para reclamar la apertura de la telecabina de Cerler",
@@ -25,6 +51,70 @@
   "leida": true
  },
  {
+  "titulo": "Trump señala a la Reserva Federal como el mayor enemigo de Estados Unidos",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/28/trump-senala-reserva-federal-mayor-enemigo-estados-unidos-2080337.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El inquilino de la Casa Blanca lamentaba que los gastos por intereses constituyen el principal coste para la economía estadounidense, destruyendo la riqueza del país.",
+  "economia": true,
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Tres días para gastar el saldo de Volveremos en Zaragoza: en los monederos virtuales aún queda medio millón de euros",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/28/tres-dias-para-gastar-saldo-volveremos-zaragoza-los-monederos-virtuales-aun-queda-medio-millon-euros-2080387.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Este año, la aplicación ofrece la posibilidad de transferir el saldo pendiente a familiares y amigos.",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.56,
+  "leida": true
+ },
+ {
+  "titulo": "Serbia confirma su giro político con la victoria de los estudiantes en las elecciones presidenciales",
+  "url": "https://www.heraldo.es/noticias/internacional/2026/12/28/serbia-confirma-su-giro-politico-con-victoria-los-estudiantes-las-elecciones-presidenciales-2080276.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La joven plataforma, que se impuso en octubre en los comicios a primer ministro, pone fin a más de una década del nacionalista Vucic en el poder.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Rosalía Machín, mando de ciberseguridad de la Guardia Civil: \"Los ciberataques iban dirigidos a empresas privadas, pero ya van un 31,8 % a las administraciones públicas\"",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/rosalia-machin-mando-ciberseguridad-guardia-civil-ciberataques-iban-dirigidos-empresas-privadas-administraciones-publicas-2078926.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La comandante ha advertido de que las administraciones públicas se encuentran en el punto de mira de quienes están detrás de los ciberataques.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Robótica, programación o química para los más pequeños: así es la caravana que convertirá diferentes pueblos de Aragón en un laboratorio",
+  "url": "https://www.aragondigital.es/articulo/sociedad/robotica-programacion-quimica-mas-pequenos-asi-es-caravana-que-convertira-diferentes-pueblos-aragon-laboratorios/202612281339201030791.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "\"La Inventoneta\", impulsada por Microsoft y desarrollada por la Academia de Inventores, ha parado hoy en Zaragoza y recorrerá diferentes localidades con talleres gratuitos",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "Resolución de 17 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con Landaluz Asociación Empresarial Clúster Agroalimentario de Andalucía, para la organización de la extensión de misión inversa de compradores y/o prescriptores de opinión del sector alimentos y bebidas a celebrar en la Comunidad Autónoma de Andalucía.",
   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27406",
   "fecha": "2026-12-28",
@@ -33,6 +123,15 @@
   "motivo": "exportación",
   "detalle": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
   "recogido": "2026-12-28T08:33:02+01:00"
+ },
+ {
+  "titulo": "Ornella Bankolé: \"Estamos tristes por la marcha de Mariona, pero vamos a disfrutar del último partido con ella\"",
+  "url": "https://www.aragondigital.es/articulo/basket-zaragoza/ornella-bankole-estamos-tristes-marcha-mariona-vamos-disfrutar-ultimo-partido-ella/202612281345191030796.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "La alero francesa y Yarden Garzón visitan el Campus de Navidad de Casademont Zaragoza y este martes se enfrentan a Valencia Basket en el último partido de Mariona Ortiz",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "ORDEN ECE/1823/2026, de 10 de diciembre, por la que se da publicidad al Acuerdo de 9 de septiembre de 2026, del Gobierno de Aragón, por el que se declara como inversión de interés autonómico el proyecto \"Campus ATADES - Inclusión y Vida en Comunidad\", promovido por ATADES, que se desarrollará en el municipio de Zaragoza.",
@@ -71,6 +170,22 @@
   "leida": true
  },
  {
+  "titulo": "Limpieza, reformas y mantenimiento: la inversión de Zaragoza en 2026 en sus 88 colegios públicos",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/queda-saldo-volveremos-asi-puedes-aprovecharlo-antes-que-termine-ano/202612281003021030730.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "La inversión total asciende concretamente a 15.207.466 euros",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Zaragoza",
+   "zaragozano"
+  ],
+  "mw": 0.0,
+  "meur": 65.0,
+  "leida": true
+ },
+ {
   "titulo": "La inversión extranjera en Aragón repunta en el tercer trimestre hasta los 444 millones",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/28/inversion-extranjera-aragon-repunta-tercer-trimestre-hasta-los-444-millones-2080224.html",
   "fecha": "2026-12-28",
@@ -96,6 +211,20 @@
   "entradilla": "Santander, BBVA y Sabadell refuerzan en Miami su negocio de gestión patrimonial, mientras CaixaBank prepara su desembarco en 2027",
   "economia": true,
   "recogido": "2026-12-28T08:33:02+01:00",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Iberia protagonizará el último anuncio del año antes de las campanadas por su centenario",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/28/iberia-protagonizara-ultimo-anuncio-ano-antes-campanadas-centenario-2080339.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": ". El spot, que contará con la voz y la música de dos destacadas personalidades de la cultura española.",
+  "economia": true,
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
   "pistas": [],
   "mw": 0.0,
   "meur": 0.0,
@@ -129,6 +258,72 @@
   "leida": true
  },
  {
+  "titulo": "Frente Amplio quiere ser la voz alternativa de la izquierda a PP-Vox sin ir a la guerra con el PSOE",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/frente-amplio-quiere-ser-voz-alternativa-izquierda-pp-vox-sin-ir-guerra-con-psoe-2080254.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La coalición de Ada Colau diseña una hoja de ruta común tras el batacazo del 29-N y la merma de escaños, en plena reconfiguración del espacio progresista.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El aeropuerto de Teruel, un referente de la ingeniería aeronáutica con tres hangares únicos en el país",
+  "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/28/aeropuerto-teruel-un-referente-ingenieria-aeronautica-con-tres-hangares-unicos-pais-2080232.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Presume de tener la nave más alta de España, la única con capacidad para dos A380 y la más grande del mundo con cubierta de metalotextil.",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "aeropuerto de Teruel",
+   "Teruel",
+   "turolense"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El absentismo laboral alcanza el 7,5 % de las horas en Aragón, por encima de la media nacional",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/28/absentismo-laboral-alcanza-7-5-las-horas-aragon-por-encima-media-nacional-2080362.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Industria es el sector con los datos más altos de la comunidad autónoma (7,8 %), seguido de servicios (7,6 %) y construcción (5,8 %).",
+  "economia": true,
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Gobierno de Ayuso intenta vender por tercera vez su ático de lujo en pleno día de los Inocentes",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/tribunales-gobierno-ayuso-intenta-vender-tercera-vez-su-atico-lujo-pleno-dia-inocentes-2080210.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Este 28 de diciembre vence el nuevo plazo para presentar ofertas por la vivienda de Chamberí, cuyo precio sigue inalterado en 6,7 millones de euros.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El Ayuntamiento de Zaragoza destina más de 2,3 millones de euros a la operación Coles: los barrios más beneficiados",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/28/ayuntamiento-zaragoza-destina-mas-2-3-millones-euros-operacion-coles-estos-son-los-barrios-mas-beneficiados-2080341.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Durante el actual mandato, en solo tres años, se han invertido unos 67 millones, alcanzando un récord histórico, según los datos municipales.",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 67.0,
+  "leida": true
+ },
+ {
   "titulo": "Educación amplía a 200 las plazas de formación directiva para dar respuesta a la demanda de perfiles en los centros",
   "url": "https://www.aragonhoy.es/educacion-ciencia-y-universidades/educacion-amplia-200-plazas-formacion-directiva-dar-respuesta-demanda-perfiles-centros-107509",
   "fecha": "2026-12-28",
@@ -147,6 +342,60 @@
   "leida": true
  },
  {
+  "titulo": "ERC, Bildu y el BNG se alían y superan a Vox como tercer grupo del Senado",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/politica-erc-bildu-bng-se-alian-superan-vox-como-tercer-grupo-senado-2080215.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Las tres formaciones soberanistas, que suman doce escaños, anuncian una oposición \"firme, contundente y coordinada\" frente a unas derechas \"nostálgicas del imperio español\".",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Detenido en La Palma un fugitivo buscado en Luxemburgo por tentativa de asesinato",
+  "url": "https://www.aragondigital.es/articulo/espana/detenido-palma-fugitivo-buscado-luxemburgo-tentativa-asesinato/202612281258481030773.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "El arrestado vivía bajo una identidad de otra persona y se enfrenta a una pena de hasta 30 años de prisión",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "CHA e IU Aragón condenan el ataque de Estados Unidos a Cuba y piden respeto al derecho internacional",
+  "url": "https://www.heraldo.es/noticias/internacional/2026/12/28/cha-iu-aragon-condenan-ataque-estados-unidos-cuba-piden-respeto-derecho-internacional-2080364.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "CHA se cuestiona además cuál va a ser la posición de los dos partidos que van a apoyar al nuevo Gobierno de España, PP y Vox, ante \"esta nueva agresión\".",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Aragón amplía de 120 a 200 las plazas de formación para futuros directores de centros educativos",
+  "url": "https://www.aragondigital.es/articulo/educacion/aragon-amplia-120-200-plazas-formacion-futuros-directores-centros-educativos/202612281219381030763.html",
+  "fecha": "2026-12-28",
+  "fuente": "Aragón Digital",
+  "entradilla": "La falta de candidaturas voluntarias ha obligado a realizar nombramientos extraordinarios en 118 centros aragoneses",
+  "recogido": "2026-12-28T14:14:14+01:00",
+  "publicada": "2026-12-28",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza",
+   "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Abrir la escuela al barrio y que nadie se sienta invisible tiene premio",
+  "url": "https://www.heraldo.es/noticias/aragon/2026/12/28/abrir-escuela-barrio-premio-colegio-domingo-miral-zaragoza-2080230.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El colegio público Domingo Miral del barrio zaragozano de Torrero se ha llevado el gordo de los galardones del Ministerio de Inclusión por su proyecto ‘Educar desde la ciencia’ que cumple ya nueve años",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 11 de diciembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se otorga la prórroga de la vigencia de la declaración de impacto ambiental formulada con fecha 13 de mayo de 2022, para el proyecto de instalación de generación eléctrica solar fotovoltaica \"Fuente vieja I\" de 40,25 MW nominales y 50 MWp, en los términos municipales de Azuara y Herrera de los Navarros (Zaragoza), promovido por Energías Renovables de Aventino, SL. (Número de Expediente: INAGA 500306/01/2026/04169).",
   "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480963932323",
   "fecha": "2026-12-28",
@@ -155,6 +404,15 @@
   "motivo": "impacto ambiental",
   "detalle": "DEPARTAMENTO DE MEDIO AMBIENTE Y TURISMO",
   "recogido": "2026-12-28T03:56:28+01:00"
+ },
+ {
+  "titulo": "\"No hay épica en la desconsideración\": Feijóo critica el plantón de 5 partidos al Rey",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/28/politica-no-hay-epica-desconsideracion-feijoo-critica-planton-cinco-partidos-rey-2080203.html",
+  "fecha": "2026-12-28",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El líder del PP les pide que \"reconsideren su posición\" y les reprocha que pretendan \"disfrazar de rebeldía lo que en realidad es mala educación\".",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Ya se vislumbra la nueva fachada de un icónico edificio del centro de Zaragoza: 30 pisos de lujo para el verano de 2027",
@@ -171,6 +429,24 @@
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
+ },
+ {
+  "titulo": "Una testigo clave declarará ante el juez de Zaragoza que investiga si el cambio de sexo de un maltratador reincidente constituye fraude de ley",
+  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNV01TUTlqVzVpcDlsNGFmNjM4V2RSM3h2bERCbjNHY2g3NWRKd1dERk1URDZVYV9EVjNuZW8yZkdxUTNnbjNzMWZWZ2x5WWt2RW1KYTF4cjNTeVowVTlzV0hldTltMmM3UktOSnQ1S0ZoU3FSaV9tY3JYTS1qYTFFVEZuNjF0Q1JDeTdLblRxX29FalA0MFdDV0JKVTFDWFl4RVhkQ3RYaUlfMTFyR2plcmJQZFhpZzJTUlJET0ZHbElLR05sMUFwMWNDUnRVdmpDamRJcUdLSlotWDRQaFhlOGkybHRKUkg5TG5ZN21qNk9BazhWUGZaT3QxZlRTMXU4akhlalFaS0Etb1ZIeXdnSEZ4eHlESE52eUdBM3J6cjZDZw?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Se hunde el techo de un taller mecánico de coches en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1RwWWRHYUFabmdSZm5OMXlZal9qV2FNYnZJSnk2WHVmak5mS0JjX19GaDhfQ2M2YXZZZ2dVeGF5dnd3TXdGUGRBWXRJRzhNUWs5MEVtUUZ1RlJfY1ZBUF96NGRaLVpIaWl0RTRjb3hwa3huWS1yUjN6Q2R2djNIaHJTOUlEWjZ0T3ItanZWUEZ4OTZhYVM2RF9iUWpsRjc1b2hNUHdZc1VwMGNLNmRfNHFBNm81WFc2WEtZSzIxYkRkUU1YTUxNOHJBRDU0Mm140gHWAUFVX3lxTFA3LVE3ZUFUblRvTXV5MmVueFlLUjl2WDZVa1M3b21xMmFBYnQ1UUlETklsRUJFUGh6UkNmUmdDd2NVekdYbThtU0RLYUo2QVJpaDR2Tjc5ZjR6cllsVUdXY1IyOVNCUncxOURiRnBMVHZJZEZDYzNmcEVWd25OOWFiMXhYWHUtXzJ4VHhtcjR3b1FuaHhES09HbzhGaGJkTjhLNDk5Y3dtRU1RV2JYWVRtc1h6MVJrdGVrUlZ5YXEtNTdCOHEwMzNITWc3ekYzbzYyNExPS1E?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Miguel A. Poveda, asesor: \"La legislación laboral debería ser menos farragosa, más clara\"",
@@ -251,6 +527,15 @@
   "leida": true
  },
  {
+  "titulo": "La prensa de Huesca premia a los mejores deportistas de 2026 en una gala que se traslada a Albelda",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS3ZMT3RrWTAxelZDbVNrd3BxWTBlWVhTWkZzOS1wQVdZVHVXZm1YS3lNa1U1VVhLeWZrUUJSZlpSN0hZRWFYSmhfZk8xWDBNWk5XZnZnRHdxX0hRcE9iUTVWemxxbnpQOEtTOHlnYWZ1WW9WUXNYQmFmNkk0UUVYeGZyWnVONFl1WW9zQ0NLVDUxYUxUUURoZE5XS1lIU0tkVnlDdDB6UG10M05laUxqRndxSFljU1hjN2U4bGpJZGZCTjBvbnZrS010UXNfOHlCRHNnVU5vLWtCY3pY?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La orla este avanza en su expansión residencial con 2.993 viviendas proyectadas junto a la Z-30 de Zaragoza",
   "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/27/orla-este-avanza-expansion-residencial-viviendas-proyectadas-junto-z-30-zaragoza-2080077.html",
   "fecha": "2026-12-27",
@@ -284,6 +569,42 @@
   "leida": true
  },
  {
+  "titulo": "La Fiscalía de Zaragoza recurre la absolución del joven que mató a un hombre a patadas tras una pelea en Delicias",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaVJ5SHpaZEtZV1NwOVFjNklTS25rQ3lTLUVJMS1qa3VoX3RmTkFkb2Z0WEZEbHBOUlB6LVU1X3hCbVJtZHJCSFFMR1A4eGsyNVVFYmV5ZHExamhaSUh3TzVoS0dGVDV5TXYyZ3pPQ2MxV2Rfa3dHMkZJa3ZCdzYxeWdiUFJTMi11R3R6X2IwVzUxTkpEajMwalpzQWFTR19zNkNya0ZvdHJnQmFFVDd1LVVZYVRhLXhBczNwMWhYellxX2g4NkRxc2VGOVZlLU5vbXNodG9URU90emlrV2dsSWJfdVFhTVRkX0HSAe8BQVVfeXFMTWNzWmRENjdEdXJac2N5RzBNN0g4Z2pXdmZUM0RWNjAtU3dmTzFtYy1tVWJFcUtHRnhnNy15Y09GblVnQzlQeU45dFlEbllEdU5WVlVvYmxSMWFQSHFwbFg1M1JsTlZDT2pHR0ZLSnl1dTV5NWp4b1F2eGt6elR0Q2tuWUR2TW00aU5oR1I5X01vVkVnWFZlNDM0N3FPTXF5RmhFSU9jTGVQX1pvajdPZVJHS1pOMXFmNndJaDQ5SDlEaVgxSHdIVVB3ZXgwcU9vZkg4LUNydy0zRk94M2hfQi1mdHhFMkhVNzEyZEJoamM?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Estudiante zaragozano Erasmus en Italia: \"Es una experiencia superpositiva\"",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdVZFUEJ6VnBlVnEwU2M3Zm9OQlhMcWxKYUhKZjhWcjlVazctWUJ3RXQ0a0Q0RXROcmlnRlBaUGZHVXdkZUh5ekxSblROUlI5UHI3YW56RV9RY3VHTWJMV2xBemZ3VnEzTzgyVV9yckNDNElxbDJzNzFlUGNiT01Yc0RlSElBQnJBTkhFVjJ6c2V0R2RrN29FRVBxakN5cmNQQWxVc2NUUWR6aGpoZW1vTWNPZjRidWhWOEp0aENZQm9Qdm4yekpuMFRsSzI?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "En vídeo | La Guardia Civil analiza los archivos de un detenido en Teruel por presunta corrupción de menores",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbC1FRS1XeU9PNjl3aUpGTzhJUHZuRnB2T25WN19YU2RhNWg3WDNhNnd5SFg1MUVldW9VM0R5b0NGOFBLTEZvVWVqZFUwX05NR2ZxYUl5RHFhbjNnanMtUmh1bnpzcXZJb3F3YmpwSEtZS0lLeTRjQUVmc05YRjhLOUJGT05NZjcyYnlvajI0Umt6SWVTUWd5UzY4c0xvT2pTZ2xJVnpndnZTRjRiMVZGbGVlRGhWM1NXeGEtR3lNUW4xSFktcmpndU84U2loT3ZjSVpSVjRhbHl0RWc?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El proyecto aragonés de Enfermería del Trabajo ‘Cuídate para cuidar’, Premio Estrategia NAOS en el ámbito laboral",
+  "url": "https://www.aragonhoy.es/sanidad/proyecto-aragones-enfermeria-cuidate-cuidar-premio-estrategia-naos-ambito-laboral-107525",
+  "fecha": "2026-12-27",
+  "fuente": "Aragón Hoy",
+  "entradilla": "Es un galardón de la Agencia Española de Seguridad Alimentaria y Nutrición, entregado este mes",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El campo aragonés deja atrás un año para olvidar y encara otro repleto de incertidumbre",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/27/campo-aragones-deja-atras-un-ano-para-olvidar-encara-otro-repleto-incertidumbre-2079161.html",
   "fecha": "2026-12-27",
@@ -312,6 +633,42 @@
   "meur": 0.0,
   "publicada": "2026-12-27",
   "leida": true
+ },
+ {
+  "titulo": "El alcalde de Nueva York sorprende con su felicitación navideña al ritmo del burrito sabanero y sus muletas",
+  "url": "https://www.heraldo.es/noticias/internacional/2026/12/27/alcalde-nueva-york-mamdani-felicitacion-navidad-burrito-sabanero-sus-muletas-2080167.html",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Zohran Mamdani graba un vídeo para desear felices fiestas a los neoyorkinos de habla hispana y elige el conocido villancico latino para acompañarla.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El PSOE reclama más policías locales en Zaragoza y pide llegar a los 1.400 efectivos",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGJaUnN3UDFDTWJCODktMzMtOUhFVkVSdFdYVmhxcDJZNnBHQnJSZS16TkNvSktzUzhHVFFrbW9lVE5XYllGUDM0YjJmUUxJXzVhUm5PaDJuOER0QlA0NkgwUk9YZy1EUHNlbGV3QzlZWm5VLW85YkVjXzZHZDQzWUlTN3FqSnFJd0Npd3k3Tng3Z19wZDN0SXRyRFpqOTd1YWFrblQ0Slp2aWFiQWlhTEg0SnJNN1d0ajFIWXZfUlVCUGNET2dvMEJ6RkZFd0Robkt0YW1NTHAtcTTSAeABQVVfeXFMTWZUZzNsVElJUlRJOHhhMHlpVXBZWEVaSnpaOC1jb2Rmcm5ncUEtU2lLbWdkNlJWZGtLV1lwRmEwQ01mMVh1X1gxMldraHZEeEE4TmJxeGFxUTl1WGs5eHp4UXRnVlM4djBwcXZ4OVNBNm90eU9TTUZWSldkZjFkTDhBR0lrUThXNE9jNVVVTnVpc2xNdW5DbmNON0E4bndNNXlZUnZmbTVON1JTSEl0VnViMlVzU0FSY293YjBtSjhIRUxleE9xUlNub3ZPd3hvUVZZUXpWelZJZEV6a3RpalI?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Detenido un hombre en Teruel por hacer ofertas falsas de modelo a menores y conseguir fotos sexuales",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYm9Gdm15UFZ4RmlVOUVLU1dxNFYwVVRkb2NPSWdCN3ZWeVEtdWpxM3ZkVENpNGJsOEhSNFhIVG50WldnMWk0NjNFeGxjakdGdXdqelNkRHU5eGdHaHpiM1J2UDRXWlNZNHlpek5reFRBT3Q2ZHJaZWFEb3kxVUgwbWlzRjVmWkIwNkVUSzl6bTNrM0xRNnJEQTVHbXRaR25BVHZPWVdLTzAtRWo5cngxeWhEUjJVLV9ReHp2T2xxT0plMkdxdTFMdHFMbnVGbGh6dE9SNEZjNS1USkFLMDVHNmdMczBOZmRjNU8yMdIB8gFBVV95cUxNdnBpMG9lVXdJMHlLZm00MS1CRVVXMFZBWmJoU043S3RQNUY1RVlSbGpXNUs4TjFuR0xqZkhzN0pJek9RMWNpTENQYjUzNi1OYzVZd2ZnamtPV2JSeHY3SG5FdzhDQ2hwa3IyMDRTVnVFeWVDbndXV3FsT3lGOTVWM2Z2UF9oVWZicmhpZHlMQlcyMGljalZBcXNZbEdfam1vRE04dDRyamFITExNMGlXaWlQTkdFOURCSTdHZWlrT1QxV2x3OHJCa3hoTTRLaEpmb2xEcFRWZ3c1dWRGYUo4YnlKcENkWHNsQlJfMjVtT3d5QQ?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
+  "url": "https://www.heraldo.es/noticias/nacional/2026/12/27/detenida-mujer-guardia-civil-que-aparecio-con-heridas-arma-blanca-inconsciente-pontevedra-2080267.html",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La Guardia Civil de Pontevedra ha detenido a la mujer del guardia civil de Poio que a primera hora de este domingo apareció con heridas de arma blanca e inconsciente en el puente de A Barca, que une ...",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Cómo invertir un premio de la lotería a los 40, 50 o 60 años para que dure toda la vida",
@@ -376,6 +733,15 @@
   "meur": 47000.0,
   "publicada": "2026-12-27",
   "leida": true
+ },
+ {
+  "titulo": "'Cuídate para cuidar', el proyecto aragonés de Enfermería del Trabajo, ganador de uno de los Premio Estrategia NAOS",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOHNHdVV2WlhTNHhfdkkyM2V0VlIwZmNYenZ6SndUQk5NQUJxcEljS3RMME1LSnZhcHpXUndzNWZERjVONTBBMS1VaEpjS09DVUYtUDQ0bWlmU2VSTzlna056b19fbml0cTNMUC1pQjRiWEVuYmt1N3pqaEVLMW5IYnMzTE5hQjFzWWtGSzJRVmlvZDVMdHZxNC1iS2pzQjcyeC1aXzcxbDVuQWpyOXJvelBHZEhHVjZQWi03R0VJWkdDOFBtdTE1MkNncG5wdmMwZC1wU1Y3SDg0T0JYOXY1dTNwdk12b1dKQms2MUpwZw?oc=5",
+  "fecha": "2026-12-27",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Vecinos de Arcosur cuestionan la prolongación del tranvía: \"Una línea con trasbordos no es una ampliación\"",
@@ -466,6 +832,15 @@
   "leida": true
  },
  {
+  "titulo": "Guillermo Moubax, influencer de viajes: \"Busco alguien que me adopte durante 24 horas en Aragón. Si Teruel existe, demostradlo\"",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWTZKRUs0ek9SX0ltQXBseVUxN0ZILW5SYzVlS2IzeFJDLWlMRm9mRXVkeE9ob0VaQlRiV0hGa3N0dDN5cGpZTnZrNGVGeXU1MWdlRmt2TmMxcWZSdmdxZURxaGFHV19kWG9uWEdiWnpCMFhrb2Z3cXdGNEI5YVY4MjBaRjdkWEI4TXFLZElzblBFcWZzQXZWbTR5cEhiRUpYVGFIdmMzYVF0X2pWTi1mNmdPTmJLTE9sRzVPbmpqVVppTERmcE9FOG9Ea2tMSFdyaFFLd0hLZUM0QkUyUF9PMHhWSllkbk5FMFFTNnJMZG7SAfYBQVVfeXFMTllBTl85Tk51WFdLSm15OHJrWHZnYTR4LVJjOXZhRUUtM1MyNU9keXA0UGktd0VRb0lqVnNhZ3VCUTBqcjRHREVWcWxlWUhIV09Md19XVTZuSmdmNUpoVUdqUEFLTV80bjU5WERzVDBWSGJDd2FsZ3BzSHRxdExxQkpBd3otaWhDREE0ZDFfM2RFVDRCT1Z3ZUlwWW1lLVFmZTRWSnRaNkRuY2JESG8xWDk0WE9RTjl6NURzQVZab3pEOFdjUXdVc1pMQjNHdFpVT3dLMU1aQzNZMDMyRXQwQ1duWjlTb2w4OTRZeWhhNU5QNks1cE9R?oc=5",
+  "fecha": "2026-12-26",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Escala Aragón, la hoja de ruta para el crecimiento empresarial: \"El mayor riesgo es pensar que ya sabes hacer las cosas\"",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/26/escala-aragon-hoja-ruta-para-crecimiento-empresarial-mayor-riesgo-es-pensar-que-ya-sabes-hacer-las-cosas-2079722.html",
   "fecha": "2026-12-26",
@@ -530,6 +905,15 @@
   "leida": true
  },
  {
+  "titulo": "El caso Forestalia no descansa ni en Navidad: el PP carga contra Pilar Alegría por unos mensajes",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmhLWEdpTzE1TlgwOGhLc1N5RXFSVHRmekhQbnFCa1ZuN2hTaW1kU1QtS0EwTWFtYjlIRGE1Y0w0eTNMY3JaOUpsblprczl3WjdTSzhVTjBKeWYtU0hGZFVzcG9qZ0hWME1FclFZSzl6QkVLM2R6Z2lHX2RzNGp4TW5rcEtzc0JtSFJNUFJvUWFMUWJFZVZYUmRuek51d3owaGdFOUUtUzFuQjI4ejRKU1YtejlHdVhJSFFRR29DMTdvS1A3NlZsMXl0Q3NjS1ZNU2JXaTIwYmHSAd4BQVVfeXFMTWZSY0psUDR2N2lHYkZHWWJXbjFTR21TaWZMbjhrY3lUdjVsREpqb3R6Z1BoWkpNdHBRTHhhZE85ZmU5eF9mcFo4TGxYbF9KcDZFbVJOTHBQQzhFRHp5SFpqVkxtbk9RS3ZIZ0JzY2RYMmRFQWtPbWZjMnNhNWI4UVJiZmZ0RVFkUE56ak1Ed2Zta0MycG1leEJ0cExOOC1lbHVnS3RicTZOUkpsbWdEZVpwNjhtcDN3dDY2Rkx1NW0wVGRWdFZ1bDF5VUh4ZzZWMVhNUlNfSVRMZFhRVVF3?oc=5",
+  "fecha": "2026-12-26",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El Hospital de Barbastro renueva las lámparas de cuatro quirófanos y dos paritorios con una inversión de más de 75.000 euros",
   "url": "https://www.aragonhoy.es/sanidad/inversiones-hospital-barbastro-107526",
   "fecha": "2026-12-26",
@@ -558,6 +942,15 @@
   "meur": 0.08,
   "publicada": "2026-12-26",
   "leida": true
+ },
+ {
+  "titulo": "El Gobierno de Aragón acerca a los estudiantes de Jaca las profesiones y oportunidades laborales del sector forestal",
+  "url": "https://www.aragonhoy.es/medio-ambiente-turismo/gobierno-aragon-acerca-estudiantes-jaca-profesiones-oportunidades-laborales-sector-forestal-107500",
+  "fecha": "2026-12-26",
+  "fuente": "Aragón Hoy",
+  "entradilla": "La iniciativa Escuelas del Bosque , desarrollada en el IES Pirineos de Jaca en el marco del proyecto europeo FoResil, busca despertar el interés de los jóvenes por la gestión forestal y el medio natural",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Aínsa ofrecerá transporte gratis para ir al médico o de compras a los vecinos de sus 25 pueblos",
@@ -685,6 +1078,15 @@
   "leida": true
  },
  {
+  "titulo": "La Guardia Civil rescata a tres jóvenes senderistas por \"agotamiento\" en el Pirineo aragonés",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQmlKWEFhaDkzTmpLMjlGbGUxNTV2aElKLWpBTDJTT1ZBVkhrU0RJa0hEM0NSMFBuUmZ6a0FlUGtvYVctVjh5cnExYkduZ3F4QVprRDMtRlUzRklzbFVlVTZlV1RqOEtmLWFnRkpiZFlCdURDRnBldi1rMUlaSERyU2x1NGM4N19Wbno0WEJrS1VEakhrVGFyd0dpM1RoNkxTVnd4SzYzdTFWX2x2cEFmb1hkQnI0WTBqaTVaVFVyVFZzemRoUjVWYV8tUm1ReWdYa096akxGRzJ4LTR2am9aSDVB0gHnAUFVX3lxTE1fVlFfT3VfMUJCT3pHTmtJOFNXc1JxT0pUZV9PcVhHWlFGWmF6d2RKeHMzenZyTlRCallsT2M2Mk9ZWHd2aTVZSWRTWGw1a1NBTDQ4RkxaTWZvZkVKdG40MVR4QThTWi1wUkFITkwxY1BZQVVZX2ptOEhGMUFnZjhfSXF6dHNmaDhJc1JZVlptVHJ0MVRuS3Z5OWppTVlMei1Fd0lib1RET0VnLWZidzFyRTZ1OEdaNkY3MThFM1cyTGIwanpuNlpDVEE1cEdSR0VRSHJXSml3bzc2YmZKV0NJTWlibHJBRQ?oc=5",
+  "fecha": "2026-12-25",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Ikea se suma a la oleada de ciberataques: informa de que un incidente expone los nombres y correos electrónicos de sus clientes",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/25/ikea-ciberataque-incidente-expone-nombres-correos-electronicos-clientes-2079913.html",
   "fecha": "2026-12-25",
@@ -713,6 +1115,24 @@
   "meur": 0.0,
   "publicada": "2026-12-25",
   "leida": true
+ },
+ {
+  "titulo": "El ático de lujo en pleno corazón de Zaragoza con una espectacular terraza de 29 metros cuadrados y vistas al Coso que cuesta 765.000 euros",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcHc1c0VZOXFxMkRVR0NFRWZIQVctMkIwanM5MnRWMDN6Y0paRUQ3NFhEX0lqakctVGpYU0JXaUtTd29wTE1mZWljbDFTQVdlbzNwV1BYMGdUa2RTZzhBNHJXZXdCd2Z6WUEwQzdyNFFScWdtNEx6cDVCbGF1WFRldVBBSTdtQkoteUFVRFBIQ2pxTUJsQXNUOEt3OWczTFBvWlV4UDBHalV1UnlYbUlHQkFvMVJwVk1xYVVOZXdOSXoxUEZzSUd2SEhNdmk4Szlpb050c1U5LWlWTFI4RWpqOS04NEN5N09UV1h2RDRjTVV0aG9sQXBab1JFOVVsLXdqbkoxMWF0RXo2OUJKVEd1VXdB0gGXAkFVX3lxTFB5Xzd5M0s1d0ZhRTNiOG1oSFI4c1M2ZHVKYURhWHBvUzFPR1NEMVBtazctUEdNdkw2NUVKWTMwd3NzVjZlcVJiSC1LODg4U3RhUE1fVHc0MjI0NXN3bGowNEw2UEYyTkJwQkVYYUxZZ3E0LUZVRWx4ZnJNNWZXdEIyZWQ0aHRWYndwSU5Hc3VtcVhMZDl5Sng2YXMtdmswOWhxeFo2eEJLVVFUWU8tY3p0b2lYMkxfV3VpZ29aTkNidHZLTG5PYk1sWVp3ODFXb2RRM2hQc3lCUUtFZTNLOHRzejF3NHA1TGtUM0VWZ1pqeE9QQXY0bkY2RUlaM3VmLW5TXzNmcmFvdTREQURMcXVoaWZfT0l6VQ?oc=5",
+  "fecha": "2026-12-25",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El juez archiva la causa contra el empresario aragonés Juan Carlos Barrabés del caso Begoña Gómez",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHZpTnlxanJKOFp3WkxOVEpNS3JpUlZMUFVzNllNWnpkWFdZRmJFZVBLX1V4NkxPangzR2loT0dXZDFrM1ZraUlZbi1FR3pqbGFYTmEzR3NtN0J5QlJvSTJTYlJLaHltdnVlZmtERjAzZzY2akdlaGJEazRBb0U5N2JhQUhHeEVNZGp5VnRaRVprbTlHVHpCN0RzaE9McHNReDV1UXh4eDRFQ1JtakF5R0VvTkxxdEJqVEMzbUlGc09ldlFJT19MT0dYM0xKNk53RFVsanpBSdIB3AFBVV95cUxNZUdIQk1acndDZXVJQXNtbnl2S2gzZmJ5eFcyY0hfVjlYYzY5cWhZLXpKd2dCaDcwMWhVWlEwU0pTdjJKOGgtWHJhUjM2cmNQUjc3VHlpbHYtemROS0g1M1ZoQkE3MVQzUmU0M3N1aFhDT20tR0w1VXZCcG9PdkFoNm1QOXNiZGlsbEJRaW9jUWNVTEF6R0ZXMVJCYk5nbTVsM2lzemFsVDBOV2ZHRjhha1M5Y1V3S0FsNVA4aXFEYjhvSnczb1dJVlE5ZGNvY0tQbkVTUmJhcF9JUFND?oc=5",
+  "fecha": "2026-12-25",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El Ayuntamiento de Zaragoza impone 228 multas a bares y restaurantes en 2026 y recauda 320.000 euros: los motivos",
@@ -778,6 +1198,15 @@
   "leida": true
  },
  {
+  "titulo": "Un brote de gripe A en una residencia de mayores de Huesca deja nueve afectados y un hospitalizado",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbmZfam0yblgyVXlRR1RDclZSMWlWeHNFUDBXRERLVnkzT25Za1dTaGNrZFpOZGhfZENvTkdWMVRaaTFQcHRObVlLZHpHMWRFZTlScnNsbG8tX2JOLVFpa2pOdmxfNkxnVHczX1JZdDRYeHFZcjZ5d09kb2NfQ0FjZl90a29pVW5vamlIaDI5WHhQcTc2Z0hMUEdBOVdjUXh6Tm82TVFwa1RfTEdDNHItam1UWVlldUFPeHZicXprMG5ZRzJIVUkxVUFsaWNnX2o5SVotSllmdXJXVXhmSUHSAeMBQVVfeXFMTlVaWE5laDFYTWFUc05MVGNPNzZmTDlDZWtLUFhrWVpUSzVRUDduU2FJWTFwQkx2WlAzWGd4SGFSWmYwQXh0U3lWSy1ocGF0YVgtTUVZN2hCWXkxOHUzSV9GZHRRbnFqaTNiNEVTYm1KaURzTDI0cHVpTUlzS0xkODdxa0dPQ2FzdG1iS1Z2dVZzU0toOTZ1cG9MVXlJRFZyeDZsMHVaNzF1a2ZkV25icU4wZnk0dWpJMUh1aDhrMlF4NHp4ekFZY09VeWJFdEZjVTlKd0diXzJ2STkzMDV3MVBlS0k?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Stellantis Zaragoza cierra 2026 con 263.000 coches producidos, 40.000 menos que en 2025",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/24/stellantis-zaragoza-cierra-2026-con-263-000-coches-producidos-40-000-menos-que-2025-2079765.html",
   "fecha": "2026-12-24",
@@ -795,6 +1224,15 @@
   "economia": true,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "Socios internacionales desde Aragón: guía de la EEN",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUDA2VzNzNWpyUjFrcUZ2TlBjblp2U3NzbEVwdGlreGI3Z1FWRmdTc3oyQ3M5VDUzYUIydEZtbFRrNHg1MGZvUm9nM0l5VWg2OXdsamJCWFdaYUFiT1pVdHpHWVNySWl2NnFOcGZEdkVkclN6Wll3Y0o0NHFBV2dvMk9YTllDckZXZTdBSDdHbVFFTFpLb1BWZVdhbWNodjAxTm5jbGxxeHRSMUhsR1QyLTA1b2QwV3lmM2k3ck10Q2l1VTF4b1VGRU5QWUlHbmRmY2t5NjVOeENxN25lTndLbExvOTkzVXZXbk1QOU8xbWJMTlIyWTc0NTl1cE5GOVBkTlgyUHZKM0ljaFk?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Go Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Resolución de 15 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica la segunda Adenda de modificación del Convenio con Andalucía Trade, para la organización de extensiones de misiones inversas de compradores del sector agroalimentario a celebrar en Andalucía.",
@@ -843,6 +1281,24 @@
   "leida": true
  },
  {
+  "titulo": "Parques tecnológicos de Aragón: dónde desarrollar proyectos innovadores en 2027",
+  "url": "https://www.goaragon.es/parques-tecnologicos-aragon-2027/",
+  "fecha": "2026-12-24",
+  "fuente": "Go Aragón",
+  "entradilla": "Walqa y TechnoPark MotorLand: espacios, servicios y criterios para instalar una empresa tecnológica en Aragón.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Navidad de guardia en Zaragoza: los trabajadores que no se sentarán a la mesa con sus familias",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzVHWnBwOXNieEVZTC1mZHRoOGEwUlBNQTlCbXJFaXNwWTNFVjBpM3N4a2RJSzdXa3p0VTZlR2dPRGlaRWR3cVZQVHlJdGJuZEc3NWpHZ1F5WnVabTZsUjMtbmlsNVQ1enkwUldXREVnTnE5dmxwMk1qNXF0dDY4aDJ6WkdsVVA4TWNva19SdEhOb2dWdkVnWlI2T2M4YTBOTHRQYWJwQUhKY1pHTnZydnpEUFNpZjFoSmNSbU5RVkZMNXpLWkdLeFZlWU0weGVVVHhtMNIB2gFBVV95cUxOdDBJRnBocV9RV19oU3h5NHdhczVZM0xuS25Eb1VvaTV5dm5HQVdjVDM0ZXczX3ptMk1ZR2xfOTE0MXNQR2lDeHI3ekQ4Z0VzczV0TG83LVJEczAxZUF4UTdLazR1Sk5rT3JVblBoRkRldUFGWTFEa2VQcmMycHJOZlB2TmVpSGJHckdtY2NfVVdsMURpQ280YmJGY0I3QWJJR2FGSXVZYmh5WGFseHNXNG5fblB5VXZraVQ0aWZWYlVmQmZKdXBZUUZOLUZzZ25rNDRjQ2RjTjN0QQ?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Mercadona cambia su horario en Aragón esta Navidad: a qué hora abre y cierra este 24 y 31 de diciembre",
   "url": "https://www.aragondigital.es/articulo/zaragoza/dulce-navideno-mallorca-que-conquista-zaragoza-nochebuena-tenemos-200-encargos/202612241048351030430.html",
   "fecha": "2026-12-24",
@@ -860,6 +1316,24 @@
   "leida": true
  },
  {
+  "titulo": "Los grupos municipales de Zaragoza tumban la subida de tarifas del Príncipe Felipe planteada por el PP",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQU5hbnB6Y3V4Vk9qYnM5SVdvMmpnMGtIUXJTdXNnQ2lfSzhabXpRSnlYVEMyaFpIcWFjNEdLN3BUMXNFWHk2WE5BZ1VKOE1LZlNDMm43QlNJR1RMWkk2WVQyUXQ5QWdaLWY5STgxeHdfZkF0QnV0cFc3ZzhfYm5kSUx2QzVQYWhsc01PTVVoX3JtNXhwMEFaZlpPR2w5LTJmNzBkRXFRM3NfbkdIRW5ZczZZM19LVXFqYVlCaFg0aHl3U092ZjBKLWV6dXRodkhuM0RNVmlRWHlpaW9maUhuM1RiY3E1VWlSQ1E?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Los 4 nuevos destinos a los que podrás volar desde Zaragoza en 2027: los billetes ya están a la venta",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRldIVjQ5OXp3X1Zad05YcVc0NHFja0UxdXdrbWNkLTRsN3hKdTVhdk1TeWNoRXpBejhDMzVhLXdtcVpyNnlpVHE1RzlmTlBIV2pkNWFCU1VmekhrTFFYZ1duYkhyNlNXY3Q5N2IxcTgzVEg3RlVqWTBJRG5RcndaaU9xMnlteFYxY1RvRy1tOUdEUXFiLWJNMWdPS0RFSExnaENYcWtGN1ptSXBuRnlvQURJYmtXMzdDZlU4eHZaUnhkVkhXdEJWNWVOdkVXRHNhWHBkckRveEIzOVnSAeABQVVfeXFMTm9BdFNseERzWmlLamVSUUJzX3FWcGhjcjkxYng5OFNkT2xLZlhpOUl2cm03MEVra0JUVzU5WUFTOHlhRlJmYVBmUGM1UTMyOUtralVueF9tMkprVnNhTmlNNnlyN3ZMU0hxZWFDamRWUkoyRC1QX0VrSC04RFFSZzZ0aG5IRnJIQXRlTENpOUowMk81TmIwbE5zcmpTVEY1cUdyemlySmRHM0FPRFRXMFdwX3F3Q0Q3TVIxbGtkaDFMNDVDSUFWaEZ2Zmdlamh6clIyYTNqbXdWVnRFaWcxSkM?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La factura de los intereses y el menor crecimiento amenazan con frenar la reducción de la deuda española",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/24/factura-los-intereses-menor-crecimiento-amenazan-con-frenar-reduccion-deuda-espanola-2079725.html",
   "fecha": "2026-12-24",
@@ -872,6 +1346,24 @@
   "meur": 0.0,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "La Sociedad Aragonesa de Enfermería en Cardiología premia una comunicación sobre el seguimiento remoto de dispositivos cardiacos",
+  "url": "https://www.aragonhoy.es/sanidad/sociedad-aragonesa-enfermeria-cardiologia-premia-comunicacion-seguimiento-remoto-dispositivos-cardiacos-107524",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Hoy",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La Guardia Civil rescata en Canfranc (Huesca) a tres senderistas alicantinos agotados en el Valle de Izas",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbUVmc0pTajRJM29RZjBtSzNIaGQ5c1BseG5RNmF1c2s2WkhZMmFzYjI1RHV1MkRFbWFodmRiZ1VQN21zaDhON3BJYWJ3Y0lSZ1lBOG1YcDRjWmR6ZURBMHZOY2hzamptZnFYVm1ZU2kyX2pjalpUT002VkNMLXpFdVU5U0FOM1lGTHFXajIxX2dPVXJGRDlzVDh3TFR0T1dZUU42cWlWdXUxMEFBRTV0dGFhRFlsOHcydW1JOTk3eXJJSWl5WU5z0gHMAUFVX3lxTE5rcEpQVTUzc2xZU09vUEJKYmhVWGIzREs1R255T0c2dXN6cUdSTGZJTXZDcm1GOHlQU3NKdXdOYjlnOXFOVC12OVBDRWIzU0lMdm9xdjZ3OHdfMUhuR0NHTE9HWUx0UWJFSDY1WkxwcEF1SVZ5N2hMVkdHM01uWjl6U3JZRVFoYzgtbTF4MFhLNlAtbGtjSVFZRHg5ajh1cERlZzI2V0drNHVJd2psLW9ySGk5VHR2dTl6Q2IwZVlyTXdvTV81VEdsLWo3bA?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Inés Lacruz, de Zaragoza a Londres para trabajar en una de las firmas de lujo más reconocidas del mundo: “Quiero ser una tía presente”",
@@ -924,6 +1416,15 @@
   "leida": true
  },
  {
+  "titulo": "Hemeroteca - 24 de diciembre de 2026 - Aragón Digital - Página 2",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pQjVsbE1TS0o3Ym5BcTk2RXlxemJqN2VKSzRuZmFxVERwWHl2STJBbVlKaFVkcFpoT3VZRHpQcXdrclJsdVdhOWM4b2NkM1E5UjRxeDFqdkFnVkdIZ0FmVWtzeXRmYnpMMVB5ZV83a1E?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Hacienda ingresa 332.032 millones hasta noviembre y supera ya todo lo recaudado en 2025",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/24/hacienda-ingresa-332-032-millones-noviembre-supera-recaudado-2025-2079800.html",
   "fecha": "2026-12-24",
@@ -956,6 +1457,15 @@
   "meur": 350.0,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "Farmacias de guardia en Zaragoza este viernes, 25 de diciembre",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNekEzVWw0MzlZUl8wX3JCX2RGdnpCb0NIUVk4Zm9kVTlSYlJfNnhRdkJJcmU2UHYycjUzZ0dISm8zRHdBR2c4TGpzZXlUUm1ucEl0SmRKVkF2WnJ1QnQ2eDdBUGxlZG9mZXlhSGtIQlFsR2hEenVzVWo3Z2tRUl9pNmJNVXplMGNjaEY2UG91MVZnT3A2Y1V4eVVSaDg0OFNNSUVKOWdIY1BSdGdMeE1zd0JLWlFMbzllaFRZajZ30gHDAUFVX3lxTE9BRkNIS21tSkcyQl85UDFKcGw0clZjVFl1ZE9vRTUzd1k2V2xCbnhDQkhwUFNtV1BPOVNJek4xZ3RveHNzU1k5VFM2SjVPVHRLWkZwc3ZnUDZVaEVxOFBVQ0U5NXZoUzl6WGNQZ1A1M2NKX0VOUHNFNlppSHFlVmJxaGh1cjFRN2FOU2ZWVEFaOEt1QngxSUlWNVNYSFlSb0owUEFzQnBYSHhFVXdja1pkTEd3STVtT2RCOXl3OUxudWhSNA?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El pueblo de Zaragoza de apenas 140 habitantes que esconde un belén de Navidad en la cueva de un antiguo monasterio",
@@ -1026,6 +1536,60 @@
   "leida": true
  },
  {
+  "titulo": "El error que muchos zaragozanos cometen al tirar la basura en Navidad y que puede saturar los contenedores",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYklUdWNLVVFLY0RpcjhwUDJXOThMOUtxRWpkVDB1M0xwTTM3cl96U21Xa3lINVZJZkJLakFQSlBwQkhuamZQSmdTX1d1YlN3Um9rRFRhSU43MXN4RW9WREpvVk40ZW0tOVFEVW9uMDhlQUMwUTlzRkwweHhnZVVDWkRqNU9EbS1WZHpsNmVCazR6NDhCTE1DN25FWk9OZTlxTld4cURrWFNvSlRMdzlHM19nSVpmRkdJa3FhMG9pX0E3Y3d5Wmc4OC0tS2l4b05IaFJzT1VsaVZiSTI4QkdTeFZQRGhrZjFPTHVWVEJJTW5FZGdUampka2VR0gH6AUFVX3lxTFBiSVR1Y0tVUUtjRGlyOHBQMlc5OEw5S3FFamRUMHUzTHBNMzdyX3pTbVdreUg1VklmQktqQVBKUHBCSG5qZlBKZ1NfV3ViU3dSb2tEVGFJTjcxc3hFb1ZESm9WTjRlbS05UURVb24wOGVBQzBROXNGTDB4eGdlVUNaRGo1T0RtLVZkemw2ZUJrNHo0OEJMTUM3bkVaT05lOXFOV3hxRGtYU29KVEx3OUczX2dJWmZGR0lrcWEwb2lfQTdjd3laZzg4LS1LaXhvTkhoUnNPVWxpVmJJMjhCR1N4VlBEaGtmMU9MdVZUQklNbkVkZ1RqamRrZVE?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El bar que lleva 54 años manteniendo su esencia y su carta: “Este es uno de los primeros de Zaragoza”",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2c0cDJBNER5YXF2dHM3UG9nZEw3ZFE5akN2NHZEZXFUYUI4cGlEOHB1cUVRSl9EaG1rTXlkR1VWa2FmZEJMaTZINkpqQVpDZldOcmpkaWxZenZGMFNDLXFyWm1hb2FCdXdiTFZ6RUN5ZGgzbllHbkk1MWh4a2lVTTFMWmxTV3I4VzRwUF9xVGpxbnYxUVg5eF8xR2h5MFEwbGZWTWNnQ1FoMnYyS25aazZFUW9WUmFBTndFVWpNMUkxTFFucVHSAcsBQVVfeXFMTWxOTU5ORkJYRHF4RkpXWmNoRjlYaW1DVEJsQ01QMFRtWEtDOGUxRVZLNHhRc0NLVWxHZ0FxUFhnaFl1Yi1fN3kzSGdQeHBnY0w0LXh4OTVHQlRyZzNPc0NwZ3cxOWhFbWM3d3E4Q0dTdzlibGlvYzdGWWtwa19lb3BBSXJnX3lCOVBFek1VbzBRak9HaHI3VUVYN0xHMG1UMU1paHFVcmdMOFY3S3dyMlkySUZ0cmxFYkN1Z0Q5RUpzYUpLUXIwSFZjaFk?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Detenido el líder de una banda que robaba ordenadores y móviles en empresas de Zaragoza y los vendía con sus datos en el mercado negro",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORkpLY1I3MUtVMElLQ2poNHRTODZtZTBTYUJOMzBrUy16ZGdlZWRmaDY0T2ZRZnMzUUZNU1pjUThEaGk1dWdrdEc4OWRJVEo0bUkxMFpZaF9CWGpHd1pfS05nSFVnemI0aWtXQlBVeHVUaEVzUzhKc1B4YnZ4cTg4cDdadHNRMmNlUVUxSWdwSjlaRWtNdGxBaTZQZTlKNGRlbHQ1aEpoMkozelVxLWhXNWdlRUpnNDROYWFITEZCeEp4TTJkUF9EdVpRUUdyZldqVS0yV21aQTYwY1ZiY1BHb2JJYUd2ckc5bzZNRjdLYzIxOUdBdi1Md1M5Z3FITW5Oblg3OXdEeGNRY3ZyT1Fzc0VR0gGXAkFVX3lxTFBOb0F6bndvZEUteGFocW5EQkl0dnIyUV95UTRwSk1uekhESVVEdC0wN2VBSEdwdl9XaWVJOWhnblZ1N3B5Q1ZfRW03b3FpcmV0SlFQWkNGVzFxSG00a3h2RU5EUktDNlhkSmxFWlhfRDBTbVlpMkRnUG1GQTlmTWUxNzFvN1p2dExGeEtiM2ZCeXh1RE03cTY0Um9LcDM2Q1l1RUY5RklreGt4QnVYQjBEYUtiQkVwbnN2aWRNSEdIN1JobTJjR1dfc01BQTRJWEZnQVJNbEhQcV83TTh6VnZCRE5CUjdEZ2psWmdmLTJmUm9pSnB6aXVsQ1RWODBHVXJOWmNhUFNMNzhPX3lURlV3TjMxSG1iaw?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "De “Dancing Queen” a “Mamma Mia”: Dancing ABBA trae a Zaragoza los grandes éxitos del mítico grupo sueco",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQUNXYVVvcFZSX1ZnSjFveUZ0ZnZZdGhVMFBUUEJONVYyeUpCRlo4QWNpMWZfRzZnZGNvYWJyaXBMbDlxM21hQ3lHWlZia1VYN0JZQTU1VkdYVXlBWlF5b3FPVklVZnpDY19HTElsaFBYdl8tSC1PZE40SGI1WWJoRFdNd2w3bE5vYUpkb3MzSEgwRWk1dVprcmdHc1M4ZlljVzZiM1lNNU9yaEhXOVFwal9OOWNSNlJaSHRaMmdxMVB4aUtnZDlDY2VfMWFxcFUzRGVjZy03Wmt1WDBUTlNwVENZTVh4alExNi1KS2Jn0gHzAUFVX3lxTE1ZdmpqUmI3eGcydU1TV2hFWTZCNFdHeGlONDVvb2VUZ09uZlZ3TzdZRTNYMjBPUnJmYzFUaWZCNExRQjdCMXM1aGdMSjJUOUhyNEk5eVJ2dzRRTTI5eTA2dF9fZTdMUnVRbzEwVGZYbFpaTkRCMUdIVzk0Vlg0dk02dXVycm0wUjJkdTloUXd3QWtUeWs0OTY4QTJSSDY2MV81RGV0ejJxbnFrQXFGMk1MN1BpeVg1NUpBb3lkUVZfaE1yZmpUVmxNenVCV1hHemIyT3hqdlpUc2t3aUVfc2lKRHMwWjNlbVRmN2lRS3JZNjVyMA?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "De nata, crema o trufa: ocho roscones artesanales de Zaragoza para endulzar la Navidad",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVEwxa21rb1VpbXZlajZyM0tHczZwZWpTWlFDYUVaVGt0UHZhT25fVEpreVZjWEtFNFl2TmZtN1JaNzdKMHRiSjRTU3pia1p5VWlwX0xRak1QMHRYSVFqLTVqUXV6LUxvc1ZmUzBJUmxxM0FGb2RVbUFaSk8zb2dscmZDU1d5SDVJY0hPNWRmT1I0NFgwYzNxRG5aZ0R4cnNRVWlLR2lPV29XREJaM0lmNXBERzVKOVBvcHJUam1IRGZOS0daVG1ieEVzQ0dPQVp4RDgteG5hSnNVZ9IB3wFBVV95cUxNTUk0bzNNZWw2NXRHVE8zbHREZXd2R21NdXo4OWt0YnR3enJONXFYYkladVlNV3J1WXByZXhJUmpiMnNCaC1WNzlEclZJQWdicXZNck9iMXpLUS0zaHEyWlBxZ2Z0MGNONkM2V3hxYS1YSE1WdHh1M3dsWDJqOG1YQzdHNjYxc3dBSGpnRW9RUU5qNGV3X1dXSFNiUWozMERkcFJpeEpxNUZ3UWctZXFrM2Z1SE1hc0NzUkZ0MlpTX0NXWE5tSlZ2cDVEa0pmSnUwaWplQlhyaXZ6NjlwaXI4?oc=5",
+  "fecha": "2026-12-24",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Cómo crear una empresa en Aragón en 2027: trámites y recursos para emprendedores",
+  "url": "https://www.goaragon.es/crear-empresa-aragon-2027/",
+  "fecha": "2026-12-24",
+  "fuente": "Go Aragón",
+  "entradilla": "Guía práctica para constituir una empresa en Aragón, conocer los trámites y acceder a financiación y asesoramiento.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "CSE acelera la contratación de personal para la gigafactoría de Zaragoza: faltan ingenieros, operarios, financieros...",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/24/cse-acelera-contratacion-personal-para-gigafactoria-zaragoza-faltan-ingenieros-operarios-financieros-2079769.html",
   "fecha": "2026-12-24",
@@ -1044,6 +1608,15 @@
   "economia": true,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "Ayudas para autónomos en Aragón en 2027: requisitos y solicitudes",
+  "url": "https://www.goaragon.es/ayudas-autonomos-aragon-2027/",
+  "fecha": "2026-12-24",
+  "fuente": "Go Aragón",
+  "entradilla": "Guía de ayudas para autónomos en Aragón en 2027: requisitos, documentación, financiación y organismos oficiales.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 9 de diciembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se otorga concesión de la prórroga de la vigencia de la declaración de impacto ambiental, formulada con fecha 9 de junio de 2022 del Instituto Aragonés de Gestión Ambiental, para el proyecto de parque eólico \"Armillas\", de 34,66 MW, Set \"Armillas\" y LAAT SET \"Armillas - SET Casting\", en los términos municipales de Vivel del Río Martin, La Hoz de la Vieja, Martín del Río, Utrillas y Montalbán (Teruel), promovido por Sistemas Energéticos Céfiro, SLU. (Número de Expediente: INAGA: 500201/01/2026/02965).",
@@ -1101,6 +1674,33 @@
   "pistas": []
  },
  {
+  "titulo": "¿Cuánto valen las entradas para ver a Martin Garrix en Zaragoza?: salen a la venta hoy",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdkU5LUNybDBvSENDUHJpbGJ3VDNfU0RnZFgzZFVaUHlueHdBdGFEQlg5Y1ZyNEdJSFgzQjRMUDhpT2RBNklTeUNjX3NhVThiczhaa0p1Yk9CWnA4eDlkdkpwZEJaQWFjX3RkNEhyVzhYWlByV3Zxbk80bThfVkNZNVg0a2JMUFdpX2hNWlhHN19pTGk2Y2FZQ1FuTF93aTNiUE1ZMGRDdndzZzgzQ0ZUd0RKZEtkVThiel9NMlhtdDhIRmEyTWJ3a0o1OVdjeldqdTVv0gHYAUFVX3lxTE5JRXY4d1NybGd6NG1XZ3B0Ql9wTFUtTzVNZk5qQzZhUmpubzRoNkxvYlYwZTdJU3R1TkxNalhrM2VQU2pzYVZDcGY2X21zTDFQY25SSzV2YU50cGpjdlRTeHZTdkxSY3haUnVTb3dCYlo5b2EwaXRPQkxDS3ZyeXItanRGNGJ1ZTYxdU16SEtsNmFSRGprQ1V0MExPekpkNFJUeDdteUtTV1ExRkpjVEk2enhvZS1wVlotMy1femNmaGNnZC1iWmRZckpjcjROVWdzc013RU5uSg?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "ZeC carga contra el contrato del bus de Zaragoza: \"Nunca habían ido tan mal las frecuencias\"",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbWx2cTFRRnJ4eG9oYkdWUUtWU1ZBcDA0V1JBN2c1Nmd2MlY1RHpfalhmZHZ1UmhZNktSbjlEb1Zuam9DUWFXcWRmZ2NEaGRHdk01V3lJcmFHd0dRTGJjdzNQYzV5bEUtZnIxWEJkTVRiOW9laU1yb005OWJqNEo5dWw0dDBKX3hoN1c3Q0UwMjVpVjU2bGZKUWM4dXFBM0QwTkJKOUxCQ0VUazZHZEFYZEtOZXU2a2NLa2trMU9DNzJSSzM2WC1XSC1JMGc0aXRwazlaMm01VHNoUdIB3wFBVV95cUxPTDFpVWxhSmtPanduYjNqYk5VWkVoUkNNM0hzZU8yMDktRjR2bkJRdXdfemxYRFdjcVUtZEhSMnR5b3RQY1Y3N0tZd09rRE1HVGpybVQ2V0ZGcVh6ZHJvSGRROTRubVVWNTF5NTlaQkdxMnZvZ0J4M0Mtdy1nSF9oSzE1eW1INlZXUmFFN0EyTGpiM2U5RnViTTl0bUNZS0NBNkdxTHl0ODZqUmpaa3B6RFRlUTgtVTluMTFMLVhoRmJJZzM3WEVrdkNFTUxmTkh0M0tDOHcxMFZDWU9fZ213?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Zaragoza renueva una tubería de casi un siglo de antigüedad durante las obras del Coso",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM3YxZnJjVnVwejkxTEotWC1pUGJpTGtCRE1VVkFmTlVaMl9CZTlwd0otQ0lyQjZzTWZOLTc4RXF6dzZpYWZaRFZtV01EYnFSZVNuTXZPd0pXY1JHUDZsMlVhR29wTTdJeVNTVGd0VXBWZV9fTF9MTERwLWJCQ2I2MWRLc3Utd29WUk9vbE1GWVZqZ2NPa3BXYnN6Mk1pR21DSGQtTTRRemlCLW5xRGUzd2JQLTdlVGpTRHVuRElad3oxYV91d214MVg0c9IB0AFBVV95cUxPSk5KaEFiYy1wZEFhNVpXb2RaTFYzMEhnLUVqQnVWMTJvZ3pKWlAwR2J4WFJmVjR0elhSc0hiSGpYNXZXc3g2M09UM1lyQW1BaHhyY1VBN0FHdmk2UWc0Yld6VXhuZExyMHo2NkRkU1k0cTZXMmhJR293WE9zaWh6cWg3NnVGenZ0MTE2c2ZQd1N2WjVJYnE3MUd5SjFySVhXelRfT3ZsQVFsZFlMM1djVGxuQkd6MDQyb1FUTEprME1IQzJGdFFNV0Rxb0xXclhp?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Zaragoza adjudica el nuevo contrato del bus por más de 1.100 millones y un período de 10 años",
   "url": "https://www.eleconomista.es/transportes-turismo/noticias/14039686/12/26/zaragoza-adjudica-el-nuevo-contrato-del-bus-por-mas-de-1100-millones-y-un-periodo-de-10-anos.html",
   "fecha": "2026-12-23",
@@ -1126,6 +1726,15 @@
   "leida": true
  },
  {
+  "titulo": "Ya se conocen los cinco Zaragozanos Ejemplares de 2026",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSl9kUmMtdlpKWXFjd0Q1c1VIRVI4cWh0TVFXYWxtdW9LNWpUUFdwNXRQT2FHWHQ4elRfaWxEaW51Y3ExbkRSNnozbXRETzF3ZVZGSDFmZGU2YXozVlRtaVd1N09ZNEMwVkV1UVdORzl2cmFtZnZuNUNDRl96a04xU2hnMmV0MHdTWDVWMmg0NXR3ZUMzaXdBcXkzeVluT253Y1ZnUVFmVG1EVVIzZjVaX3RkUWNBenpPUVNEYTZKeWM?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Ya es oficial por el BOE: Hacienda activa una nueva deducción en la Renta 2027 de hasta 1.163 euros para inquilinos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/23/oficial-boe-hacienda-activa-nueva-deduccion-renta-hasta-euros-inquilinos-2079351.html",
   "fecha": "2026-12-23",
@@ -1140,6 +1749,24 @@
   "leida": true
  },
  {
+  "titulo": "Una vecina de Ejea de los Caballeros reproduce en Instagram el Belén más aragonés: \"Es único y especial para los amantes de la indumentaria\"",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRnlIbEN0YkpMXzJiY1drNXpJUmZOM3NBZUtGZ2pwVzZiVEpFTWRvMWdudGJ4R0pHTjBjcEl6Zjd3XzNyd2ZDNENxeEE1M3M5Y2pwOE9oWHNHWjJZdGhrMWVmMmU3a3BuMnFKUENyeW5acm5XUkZWTDN2dVlDeVF5UXYzY0JPZlN2Q0ZTSTNpUEtKOFZGbk42bE5NU0FmSndsV3pFOVZJZDNMbWdFYlAzREhWaVdoOTlBNXF4WUZsNE1nVkU0Zkd6MDZNeFcxTGdNRWp1Rmx3VEFyWDV5RDdDZFF1WHdaMjFhMi1UVHFLaFBCNkx5ZUJObjNzOUN6cVBZSC1vNTRGMA?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Una mujer se precipita por un desnivel de 20 metros tras resbalar en un mirador de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnZGTmRvR1psNjMwXzI2V3JsUDZJcDFsSV8tb3g2NFJXbG1LNGctVjFPTnQwX1ZsblIyWFB4RzdkczhOQ2dBdjV4ZEQ4dktkNENZV1ZwZVVZUG1pYWxudEdFeEFKSFlUd3VIUXhMNXlTcDFxeVAtdFlObWVUcDFDZGZOVGRYdTctNXBjUTNCalpMLW1jOXZFd3I0alBvSTNNeEl2R3VRWk9IWWc0MDBVOEJpQTlNdXBiM19Hb1NhbDdhamh0SjFHNng1anpjd9IB0wFBVV95cUxOM3hTMDNsM0lzMWluQ2IzSWFWb09laFltR1RqV0s0cFhnT0IyNEpZaUhZMHV4STBXYlA2b1VfMG96RWU0Tjhkd3hBY240Wi1ZN0FtYjhlcWhGYUNFLXRDYVRfX3NmQXNQd190anBXYS1tOHJIMkRxRzBkOEk1X3hIQTRQZndyaklDWFZvbWZ3U01DWXQyb0RRdXJTZUVGNGZIZ0ZKSjNWREtQVU5qVElwYW9qVGhkaEFnQkRfM2YxU0k4by1ZcndEMGRGRmZiaGFsQjFn?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Tesla entrega su primer Cybercab sin volante ni pedales a un cliente particular en Estados Unidos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/23/tesla-entrega-primer-cybercab-sin-volante-pedales-particular-2079793.html",
   "fecha": "2026-12-23",
@@ -1152,6 +1779,33 @@
   "meur": 0.0,
   "publicada": "2026-12-23",
   "leida": true
+ },
+ {
+  "titulo": "Tamara y Raúl, pescateros de Zaragoza: \"Somos probablemente la última generación\"",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkJhSFE0Z3JsSE5jUk5NNkNReVVNX2xRa3YzVEl3aTA3eHFrNWl3SGtlY0Mzc2t2X1FiVERCX3VOZnUwWXp5N0U3QnZBUU1JWWxrNTY3MUlCeTNicko0N3dRa0h6M1VYZDRmQk9GMXNrdF9HaFNHTFdPRm5BNG1OM0s5UEFFdk42RUdsU3hTMEZ1TVdweERZQ2l2YXl2UmltOWtQbkdjdmx6VjgyV1ZaZEttUUpUSU9OSG5DVy0xZEJqemZIYnBPeXBldUc0eG1JTENjUDhVQ3NEUWPSAeABQVVfeXFMT0FoYmV0NV9XaDQ0U3V2aElacDkydHBraEtFa2lqWV83SDhhcHdKRlNtYXlOM1NDRHAtbURxNGxXclVWRjRhdVNsaEhWNl9ld0I5N3VFNjhYR3BGaXdFbmtuMkowV2hNN3p5VXlVVl9xZ2t1UXdqRkk4c0RlaUxxcjh1YUEtbkNyZUwwUGVXY1hyVTJweDZuYW1YSTlzcXdub3RTbnlIUHIxZTlwTUszRDhING5WNlh6Z0tEREJvdTk2SDd5SV9uSVpsNkJwRGJTQjVwbkhOSlJwR01rNV9FTmw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Súbete al tranvía de Zaragoza para celebrar una Navidad en familia",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTld2V2ZJcmViZ1ROUVRIQllXU3hZc05EZ2U4bE1JQ2c4N3djRGdoYmp1SWx1WlF6YXZJTVVfdENuSVFpeW5qSzJBcTM4ZEpHdlIzeE03QThJZWVCSWhoaGdjaWhzZVU4WHpSMVJucE0zN0VVNlRBbm5ncHJ0d210dVZwellYd1VYTEdwY1dsbk1zVERwZEdFWnBXS2tCQm5iMHdZUGFn?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Saviza: del compromiso con el patrimonio de Zaragoza a una nueva etapa de expansión empresarial",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTdCbXRtV2l1eGducVVzWkNodnRxOExDdFRNNUoxaFhfOV9LRE1RUnV4RUhpRkk1cm43MnNVVHpIMDZSN0tidVpLeV9vTDVMY2JidU01bzFiMXNBRWFXcUhaZmw5aEszLV9BNWRIWVF4cFJsUjg0ajc1WG01bUxkUFM5Y1JNTl8wVFFDNVdIV2FQSDVuYXJzS3hmRXJxQklNLW1mRGhYVHdna25xcWk3TEd6VERBUndBdmsxR2U2TjhnMG8?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "RESOLUCIÓN de 16 de octubre de 2026, de la Directora General de Energía y Minas, por la que se otorga la autorización administrativa previa y autorización de construcción de la instalación de generación de energía eléctrica a partir de almacenamiento de la instalación hibrida \"San Miguel C\", en el término municipal de Fuentes de Ebro (Zaragoza).",
@@ -1196,6 +1850,24 @@
   "leida": true
  },
  {
+  "titulo": "Pago con tarjeta bancaria y unificación de líneas: los cambios del nuevo contrato de bus de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLS1nRXp3WVA1WlJ4X1VZXzF5c2FaX251TTRUd0NxVktzb3dSeldEZ000OEtBQlp0a1dET0FCMzdMY3hEVG8yMTE1VWRESUc4bHBOb3lVN2wxZDgzWUw1c01GMnJEYVlRWnZOVVhYSXgxVW5VYkNPQVlQelRNWkJCYllTeTd1bE8zeHdkVXR4UGpldW9yVFNRZzBnVHJMYXctRTBWbVJPWlFKdGE4dTktUmFTamN3N25wdi1mal85R3FISFZieENCczNvdlUyUlBjUVRmSjV2VFllZU5xNWFTZlNhd2_SAeoBQVVfeXFMUHpzbHRIcWdwc1VGdVN0dHZCQVlDb0NRWUtpd1h0aHlrT2NVZGNYMlF0WHZfTkdZSGJJclIxVzQ0bTV0NWdGV2VQbFh2THdTeE8wUTBhYmVmdVVrQW9MQl9DQy1VNllrbXItd3BXR2I1NDJETFVseWc4dzE0NGgtRHlWY1lCTmZoaXhqZVFBOE1LR1p2UEZRYlVXWV9ReW5nVmxCdXJhaEp4b0s0V2JIMWdWWVZEdFFWcTRPNlJuTUZTREJBM1BQQkhJaWMyWVlraElLd1ZweVlRUkpxZ1ZSUy1laVFFaXJlMERB?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "PP y Vox responsabilizan del caso Forestalia al PSOE: la oposición exige explicaciones a Azcón por el cese de Simal",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSDlPNlgzSnE3amNCeW1Mb2h1ZDNzYkpYZVdTZUhMY3V2OWJvU2hoSWJWbTkxNnpKME1RdjBZeUM2N3Job191VmdsUXlkbXhScHd2c3BpUndPa1lGVjNQQWFRZXY5WktXLUZGdHo2aGNETENOU0dNVFNYTm1xai1vZFhHQ0w1M2JsVkxRVnA4ZjVoRW5CUUFEaXU3MzFuTTFhQ0JPU0RKZkJhX3BSaUY3eVRxNkhHYTZjLU5KVlRMcElnYldlVzdkRDlpM3owTFlFenEydkw4Q0VrNEFkZHZ2TzJ0NWxrRi1k0gHuAUFVX3lxTE1PcTJPVTdncmxranR5MUdDdHNHN3FjZTRGMXdSRE5XZFJ2Tk55cGdNMWgzbHZIaEhYS29ZWUE3RWJWV2xpQmFfQXdiU1JFenM0Rkp3eWd3M0RzSkZsNTExTDJsMURSTHFqWFlYSWpFdkxKcDY5ZWJ4dGVQQ2dFZXhkRmhadWJMajJDRjNnaXlIejdNSnhzOXJKVGlZbHZVZm1makNBdk9pVDBSMUlVRU41R0ltSGZVY25aN1IyeW9OQUZMLURuQ3FtOEFwMTVLdG1iQWlNVFI4UUdRRV9FZ3BEN0lRajE5MmU0T1FhS3c?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Nacho Moreno, de Aragón a Australia: \"Antes de irme celebramos la Navidad y las uvas con mi familia y amigos\"",
   "url": "https://www.aragondigital.es/articulo/zaragoza/nacho-moreno-aragon-australia-antes-irme-celebramos-navidad-uvas-familia-amigos/202612231118301030195.html",
   "fecha": "2026-12-23",
@@ -1211,6 +1883,33 @@
   "meur": 0.0,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "Los viticultores piden activar la cosecha en verde en Aragón para garantizar la rentabilidad",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObEZCNy1JS0V3ZzI3MDR1dk9lQVRaT21iUkJENWp5T2FhbmN4TXBURkpETWtOSnJQMmYwT0JwdXlqUG13R054ekdrTnp4UC1EVmY4VlZQdWdTX2pRa3JrcElockpNaERNQ3RmejRvcXByZmVWNXdWeEQ4eUVwV2xkR2hCbExDZVNhLVcyTjFlbGdSd292QUtlNlhMMkNMRXEtUGl0YXpCTDd3MFQxd2hsMXlOS21Ec3l5RFFHNVVlQXBwY1J2d3BlYS1HOG8zZklJN0dfYVVTWGJDZGVWMFNLbXVDdjB6NUNPRnlBa09hVkJRd3F4dVEw0gHiAUFVX3lxTE95X1ZrN2ZPbGFwTy00ZTctNnB6UEtZeS1kdkx5WFgwTk15R25rUFR5cjhiTEo2dnp4ZGZubkZWcWQzV2NCQ2NKQWRsYWJ4WV84LS1jdVFKMmQwWV96Y1VIR0RveUZMclFNVlpLVG5xMUdvVWVGZWJES1VZd3h5cVBOZmp2UGxJUlhqRVB3ZGVGMDB1bkJvOUZNUXA0REg1dkQyUl84U2RUQl9jXzFpdVlTTEhaa1N5WWZXYzJmVzBrR09zX3NfM2VvWUxJemhYNEZSTEJHZmlXQTJfdWh1ZDB2dFE?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Los roscones más solidarios de Zaragoza: un euro por cada venta para ayudar a los niños vulnerables",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU0V2UnUyOWd5U2h5cHliVjFGYWd4WDd6ZUluOW9vbnYzaFg2TXk2VVNXOWkyMnk1Um11TlU1bElxM2VrcVd5N2VuME94ZjNSQjRadElKQTYzeGJrZ1gtX0FscVpYR3YxelRaM1htM25RMm1fVjd4WV9yR01uSzBiaGRJME5SUjM0LS1iZ3AyZkxTRDV6cmtIbnZtTnc2RUZTYlg2WG5oMGI4SWxIVXlkUV94MlVhT0t0X0t5WUV4U0tUNmNsMFVVZkt2SkpxaHFQQms3Zk9KX2tuRXVYZHNlN9IB5gFBVV95cUxOWWZwMmlfbHNCWDRROHA4bzBid3YwT1MxX240bS12WFI5OEtZbXFka2lLeWxwNUY4SjhfMVFWaC1rc3lZOVV6NHh4UkhrOUJIUXdjQV84VHlPSVhLUm5PU01ON1B4T20zamZoVkN0QmlaQXFFOGhrU3hqQmV1VU45ckFBQ3EyWV9raUk4bjh3ejlsQk9LY2Z4enZDX3hveVhUSGpiRVhvTUQxTXV0VVhfMWFoeE1MRVAyWkJlcmZGeGo3QUc3QTgxdjZLY0Z2LXkyd2JqVndENEVYNy04RS1qdG0yRnZhUQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Los mercadillos navideños que no te puedes perder en Zaragoza: un plan entre luces y artesanía",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGUyYVZ5MGJTOTFOcnloU0F5Rlh4ekFqMUUzREpTMUNIb2NWUU1feFFTcjFYbzFISkFhVEdIN3MzSHcteGJXWDg5V3UxMEZyeEh3ZU5Ecy0wVW9WcWVtbzNYRDI1aVJUeHdPOEJtWmE1VUthSVNDNWdmUlVELWE1T1ZHbWxxX1FoZ3F6QjdtdE1oQnZkUDRwMmRldWN6Q1ZkcVF1cHNPOXUzWTcyV2lScXIxQmpNanNiM09QeXhJSzI0Z3M0dUNReXEza9IB0AFBVV95cUxQN0tQSEo0bkZvLXlXN2ZQV3k0VGZTd1pZY1lkckowZ0NnS0hjSEJJb0lrVnpNUjVfTHR2dEo3UE53NFNpSkJUeHBqTGVLeFF6MTVhaVVzY0dxU2hsWXlfejhyajdEbWJxSUZ0UXc3WHltQXBxcVM0QVNyaGpodENrczNIcW1UdUZoc1phTUJrRHJpTS1EeEdxUjBqdkF4WVRKQWdveFFfblYzZG4tQW81c25yamw0OG82Xy0zR3JkbmxTWVR5OXFtMUJmZXlEeml4?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Los diputados aragoneses abren en Madrid una legislatura de cambio y pendientes del nuevo Gobierno",
@@ -1243,6 +1942,42 @@
   "leida": true
  },
  {
+  "titulo": "Los Titiriteros de Binéfar no fallan a su cita navideña con Zaragoza y actuarán en el Teatro de la Estación",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX0hpdnZqUmhSUjNORjVtSUdMS3djRHZ4d21WRmJTZWRDR2NORnlWeUo1WTFmc2NacHdNaDRBQzk0bjZJdHNRWGtZVm9KNkZzMDd1OXk1U3lNMS1LWUhoMWVwb0lHSjZpbUdhWDF2WHM0U3BOZ2VDM0Y1U1ZNU1pjMU9VdzV1MkZiaUpXSXhYRHh1dmQwUlJUd3VLbTY5X0l5enRLY1hLVzVlMjRYV3NvYXVWVVg5aHY1Q21qQ3A2REp5X3ZnN3FnaU1sMGdpM055QVJ2dW9R0gHbAUFVX3lxTFBuUVFpeURsZF9SRGxiYzhZWFozM21LM1pQSks5Rkt4NnJaNURxbGxsWjJCdHJvUUw0VjI5NldqV3RkUGYxS1VfMEp4X3ZBSGRWU2JMaXJabmN2SC1JOWdkRXRsTEtnX1VYR3QzVnhLOXFRZ2czRE9TdzN2YmpQNTdmUmwyUl8wanNMRThjNHhqaHN0QkZ4aGpETkdNcnNkME9MLVByX3RuX2VuWEVCN3hIMHNDanRSNWc4dVNlaHhFbUtSWWItYkV3b3FROXZvSzZIZjc2QkNKRkxhWQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Las raíces aragonesas de Ramón Arcusa (Dúo Dinámico): \"Hay un pueblo al norte de Huesca con nuestro apellido. Muchos Arcusa hay por ahí\"",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRGc4dGhUVGNScGFCc1BGd0lYbDVWVVJTUWFsNEtONzczSlR4blAxei1XejFYeFlTWENuV1NfLWQwSE0xaERCZTh4LTEtZWJYUWpsWU5lQm1sc0ktWmJiejdpZk8xSDIzRU5ycjE1aHRKYVRsdkZLaG1VcEY3Y3d1OUUzWVFGMjNtTjcxdndqWUFGT2JhN0lBMENRNWpUOUktZkFDQ25YMXVGTEVrMk13ckJMSnJWd1pJaFFxVWJCQnJJWXVtSUxCRGY4TEwzRlV2bmFLOUhSYWt3c3M2eE9NUWxTbzlGWkh0bnFPVXdZM3RvVS1WNVYzWtIB_gFBVV95cUxPWWxaV2ZMWVBzT09rX2VNRlFoaTFXYV9zdk5rT2xfS1hMcTBsYUVKZ2VQY0c3SFo2QUUxWVRpLTVVWjNpM01sLXNva2VPVDJTS2xxX1BRRWxjdDQyUU8zSkZrQzkyQzRCQmpQamVIOUlhY2YtamlyOVVFZmdHLXFFd1FIQXNqZXVOV2pvYjkzRzhONHZFZjBzQXZsM2VtTWQ4Rl9rNUJfNEkxci1NN3NUQVNNM3d6bWdFOU1LbDIzWXpMVlJFMkxHUkFXdHl2RnMtclp1WEh0UU1obm1FSUFQMjE0Z2NuVHF0UmVOUVpJcy1MN3dGMXotZ3VMeXhGdw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La oposición exige explicaciones a Azcón por el cese de Simal y PP-Vox replican que el caso Forestalia \"es del PSOE\"",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTTM3QnlkMnN0ODlwemFpVjFXdThPWUtrSXZxbk84b2w0c0IxSlQ2VV9aellfUzh6cF9ZY1ZocVpNWUhwb0VpVV9weUQ1Zl9QWXJzWTF6eFkyeXBuc1c1aW10VEhrVnhrVk5uejZjaXE0bVNfcHdGMTRMM2twV2FBeTQ4R0EtZENPdG92Y0FtbXhRTkNzcEs2bGlya3VqQmZNQXdfZUdFYk9KYlVaY29lZXJHUU84MU5BQW1ITi02MDczNkxMU05uSFBXV25YNm5rLTNDUVA2OHB3NURKV0lFYzdScDBYck03V2V2U3pB?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La nieve y el hielo complican la circulación en las carreteras de Aragón en plena operación salida de Navidad",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWjAtcGxNeGY2Tk9oYnRYMDFMd1Rva0pSU0xiaE9pTkVSZ2JsWXdYS2x0Vl94Y3FFTzdwZ0VNSFBZWFlpXzNtYmRiVXdtLTB4SXJFWENINlI5MVNZbHB2QXA4bERPZm5Jb1BHb2lQSDlpWExDdTkxWmVRNkNkaklPZk8xTktzV05VTFhRU2dJWmM0VDVZMkpvVURBSTJxV3V6aE1XaVZNRTdwOVh5cTlha0REb0JqYVNzVUNhZHN3ZTZESmt2c25VUGFaeXlEX1NjcWJRc2JSVUtOTGxyWkptNDAxdG9fUVhzS1BMNdIB8gFBVV95cUxON1hsZlpadWlCRkx5WUxJLVdpVmdLWk5NTDQ4TG1WM3hJay1HYXgtWjVqb2xWQ3hxME11eEdGYzZjLUZrSFJ2eUdfTk9xWWlTMDFlbThfaGJKYXpyQ25ZM1BsQWhtT3RiUi1ZMWZ2VnY3UWxwWlIzNU44aUVldXNPMW4wQk44WWs1WlBIZG1QakFfa1N0cEQ3OXNSVWVKTjNXZnVjU1d4WXBhanBNc0t0VWtnZlh6dURrWFFYRi1nLW4xeTB4U1VCcWVPZHhieXlCMVY1SE5kMFUzaVZwQ0dGZE1EdjdzQmZuSGtaUjN2UDhKdw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La factura clave del caso Forestalia se giró por 3,3 millones en concepto de una \"comisión de intermediación\"",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/23/factura-clave-caso-forestalia-se-giro-por-3-3-millones-concepto-una-comision-intermediacion-2079494.html",
   "fecha": "2026-12-23",
@@ -1258,6 +1993,24 @@
   "leida": true
  },
  {
+  "titulo": "La campaña de Ramón y Cajal de la Universidad de Zaragoza supera los cuatro millones de impactos",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRqMEZnbkhNc0o3bFFHN2Z4ZENITXNLN1YtQmZFRGgzb3RpQ2tuWm40WEhzR1N1c0lDdDR5SkxRdnRvRUVocm9fV1p1SzBjb3MwWUZmRjZjaGVmelV3Y3ZXblBzNnkwSS1lbHdQeGhXME9QdnJCY3ZTWThQMFgwS2RVSFpLSmloU0xFaXAteGRIRi1ObndTcTBhbkM4alVWMk1iQUluVnNHWjY2N3EydW85aFdTTWJMNUF0MV9FWXpWMWZrdmc3ZUdNdTBIZy1RdGdrVy1Jbm5fYXRYR1hvedIB5gFBVV95cUxOZ2hQZElLN1R4Tnh0OHdvbUowbk9KRWhPNHA3ai0zcEZlRXQ2WDlUbWNYeDVlYVZhM0k0ejJDQlpXSGxkeEFUeG9qY05RMUdNZW5TU3ZTampxZERjaXk3Ml9ybzVlWVNNZjZXekpILWZ1UFN5THp5V3pWVkh5OTVqbWwxaXRCSHV4UzNRYXUyY091RzZUZ3NlX0ZxQnc0c2F3dVIyZ0tuaDdqMEJRZDFKTFozei1JeEZ2RWI0NHdRdExSVlhOd0o1M2VsOHRiRVhodk1VQXQ3eDRoV1N3ZUJWWl93VmJuQQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La asociación de mercados de Zaragoza apoya la creación de uno nuevo en Arcosur: \"El más cercano está casi 4 kilómetros\"",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX2xNTmprWEVyRV9NQzFOcjZYTjA5X256NzNYRWM0WTdLa2tUSkwzaXN3WHE1UUVZMmtzODkxeExJOEFTNnlRWnpidng4SWxYcEt0SzFLekpWRmtiLXlmYXZGbFZ6R2VITFdGeFRVWG5nSEsxYS04Qi1KRGRWQnNPal9rdGEzdjNmVU1oNDJ3Um9SMFN3enI3RDNEMHFtRG5JakdmSVAzR2RfMko2bHNNai13MVdrTmpXZUVtcEFydVJEbGUwN3h3bjhKMXVyMFZ1NTVyS0MzQnFlYUwtMC05a3BJR2MxY0xYbm9HaTIwZ2VVMUE2SWJKeXJGaXk?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La OCU detecta una subida de precio del 6,4 % del kilo de roscón de Reyes en los súper",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/23/ocu-detecta-subida-precio-roscon-reyes-super-consumo-navidad-2079544.html",
   "fecha": "2026-12-23",
@@ -1270,6 +2023,33 @@
   "meur": 30.0,
   "publicada": "2026-12-23",
   "leida": true
+ },
+ {
+  "titulo": "La Navidad en la que Zaragoza ordenó bailar a judíos y musulmanes",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2dxU0wxUWwwVVhYdTVkZVV5R1VNcUVPcVNjVm9nNzVfSE4tUnF6dFJjM1lIUGljOWhpSnptLUpOYlc5bVotY01uWTdXeGJqZFJpLTVfdGl3MDdJMk9tcFZYanJ4dUNXSTlPNTNfSFlfcFpSZGN4Q3ZEVGs0bVNVcTVBNDZrT1FhTms2dzFqd1ZjTWRYQjRnWGpLcmdOTXFEYWFnQkhrdjV5RnNjQUFfUTJrUEliTkhZdzZpUTlRMmtVOHA20gHKAUFVX3lxTE43Z083aTJOR2gzaVRKVGV3S0ZfY2xIRWNwLW5xMC1qZDB1X2cwYWpOVlp6TVB1VWVtdjROaGl3ek9GZi1TQmFYRlduNUpsOE1Sd2ZfdVNuRFRkWkdlVkYwTmU2N2JtbjNvOTh4SHBwVGc2eHV6cjNRZ0xuUlNsVmJNcHJ1WXUyQkZTNkhzWFl3dTBvMU5DLXd6LVBBSG1qYUp2U2lQSjFUS1VPMENWS3BWUU83ZlhHdnNEeWlyemhfYmF0bmh2Ylc2U0E?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La Inspección General de Servicios de la DGA propone desestimar la polémica sanción al docente y delegado de CGT de Huesca",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWEtuQ0JyYjYxaFZBZl9wdWI2OGo3c2htZDQzZC1xNDh3ZWEtLTYxVi1GOVdVM19veXgweF9PajlIaUVaTk83WkRqNGJlRTU5dmwwRXVEYmxLNmhneVNQYUg3TUt5amsxWm11aExIcFktN3RQaWtKN0xvV3p1d2pUdHNfd1p0M1NNSEJJNVRIdEw1b3RUNlc3dTVwRy1QXy1pdXlqV09PbG9Gci1EdGFJQU9zZzl2MHQ1UHlJT3NUQXUwcmwzUzIyb1hJTzhYa3FiTXN6TlhXa0tOMWVFM2ZGWGJjanpUOHZ4NjdJdU05Q1g?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La Federación de Barrios de Zaragoza presenta la candidatura para que la Cincomarzada sea Bien de Interés Cultural Inmaterial",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMlJzMm1MMktFeGRDNW9IMEUzaHl1dTdmTnpfVnVOVHFSaUd1bjJYcXlqRFA3elUteld1d2c3OWdBRWpCenpiR0R3Nkc0bzJBQjZGTXdOLWh4cUdiVFdtWVNrS3JtbkwtT0t5MC1OaGJDS0MzVExKUVFyRVVOZTJmcUEzSkw0SjNJMGZmZFgtMXV3OTFmVTdoenVKNk5LOHdVTVZGY2M3X2trTzFneGpxY3h6VlluLURWY3JfTmRuX0wxcTlhSVFoZVRPTG1KNElkSE5NVWpaem0zQ0NEOW1RcWx5NG1FelhhZEl4amZiWHRFdEczVW90dF80b2hjdHpUMDNrVU10eDZSSmc?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "La Diputación de Zaragoza aprueba un plan extraordinario con120 millones de euros para impulsar la creación de vivienda",
@@ -1305,6 +2085,15 @@
   "leida": true
  },
  {
+  "titulo": "La Cámara de Cuentas de Aragón avisa del incremento de las subvenciones nominativas y detecta incidencias",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPXzQ0aDBEcVNWU3h4V3dlZzdDSzlmdm1IMjRMbzY1VXdRQXNTSmtQZThrck1LMXUtVkdmVXlNeHFoX0p3cTdYQ1EtWXkxakxJZ3dtTjd0eGZZdzZ3VWozY2pHeGpVNjRJUUNrRWExcHM2dTlPMFpvNlpBWkt3Vndzem9iMHJaTFZBcWxaU0JUaFNIWC1fUGV3VlJDX01ZNFNhNkFsQ2UyWm9SZU9pQ2t2bzdiOTcwVTE2dHZjakI4M3FzTFBoZVBIZFZDQi0zNDVDSng4Yk42OHROVHJRODVkSUt1TnM?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La Comarca del Bajo Cinca aprueba un presupuesto de 8,1 millones de euros para 2027",
   "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/23/comarca-bajo-cinca-aprueba-un-presupuesto-8-1-millones-euros-para-2027-2079705.html",
   "fecha": "2026-12-23",
@@ -1336,6 +2125,15 @@
   "leida": true
  },
  {
+  "titulo": "Hace 10 años en Aragón: el Pastor de Andorra recibía a título póstumo la Medalla de Oro al Mérito en las Bellas Artes",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSWRzb01PeFRndGtGOWRZU3BCYXRyM1VOeGloT0lhRDlUSFhWNWJtSDYxREtOaUFENkdsYWVsZUZxWm5FTFNCeUpicmdxMF9BM3Fsa1Y0Qm5EZFZ0c1dxazdjOTJINURVMVM2THdQT2l4RlNmbFVxRmJtV1FSVTd4RFpna09icFdvS29ETjB5QWFiS2pUNmpNenNOR01TeWVWNTlZRmNXX0MxNF9ZUWpVWXZxWjVLODItem1NY3RkTVRJMTU2TjVFaWNmVnZVU1NJQ2VUdUZIU1RhMXZuUkQxWjI1dUV1WlZFWFg4QWNTa0lQemZ10gH6AUFVX3lxTE1lRHVyRlRWTktiZTkyUEhReDdScEpWcVhDWHJGVjBjRVJ3NkNkMlRZNDY4NlpWb2hZTkFRUjI0QlVReVJWQjY0VjBSRkdQbFRzTFk2RE1YRERNY095NHZZNlVQM0o3Y3BEcFN6WlM0Qm9OVWR2bEN4MV9YS1lNa1hVdWF3Xy11RTVPU2lLbmFxSXdSdjFqN09acGlZdHlaUG9OREF0dENOTGFsX3QxQ1ZwNmMtOG9iNGR6a3NsemxpdjV0UXdzTVp1eWZVOVdTSEdnNkdNQjhYaGtJOHVKdXpFb2dmOXFtbWtSNDZrRGc2M1lrbWkwTm1CSHc?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Fundación Ibercaja cierra un año histórico marcado por su 150 aniversario y ya mira a 2027",
   "url": "https://www.aragondigital.es/articulo/sociedad/fundacion-ibercaja-cierra-ano-historico-marcado-150-aniversario-mira-2027/202612231630561030293.html",
   "fecha": "2026-12-23",
@@ -1354,6 +2152,24 @@
   "leida": true
  },
  {
+  "titulo": "Farmacias de guardia en Zaragoza este jueves, 24 de diciembre",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdjI5OC16SFdjZ1lKb3JYZmxEa1E1Y0xISmpia1FPdzUwcmdhalIzTzdXUkFlaThkRWg0NVloUjJLbEEyYnRtN0dobnROLW5LUGN2c3RRampGRkNGbGpqMEdQX0RzTUp5ZU1fVjFxSnloSXQ3aUdFZXNxbXNaNE91cjNfQ25ZbWJndjdjS2lnbGhBTHp0NTB2TWU2dEVkdnBlaUdvZGVzbmI1RTVtZ2hGazVHMEhXb0g1YUJjYtIBwgFBVV95cUxQMmozRkowQjA5VmJiLWdVS0piaXhfdlpmMG1EZ2dTcHR2a2RpRFpXbUZwcmxNMDZDWE1MenlEU0dTVGRSTWZSTHd0QW1XWk9DcUNLeF9xbEJ4N3JCdmxfY0tuSTI0aVc1UExaRGpnd3J1MGxpN1BNRE5HRGg5TUdxVU1qME81RkNtOU5pZnk3RC1tbXQwVnhUUW5LbFBBRTNneUpsdGFHM201cmd2Ulo0UENIMDRuNzVrbWRNNnhTT2Q2QQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Evita las redes wifi públicas si necesitas hacer una operación bancaria",
+  "url": "https://www.goaragon.es/evita-redes-wiki-publicas-si-necesitas-operacion-bancaria/",
+  "fecha": "2026-12-23",
+  "fuente": "Go Aragón",
+  "entradilla": "Consultar el saldo de tu cuenta, hacer una transferencia o introducir los datos de tu tarjeta mientras estás conectado a una wifi pública puede poner en riesgo tu dinero y tu información personal. Hoy en día, proteger tus conexiones digitales forma parte de tu educación…",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Estados Unidos y China prorrogan seis meses, hasta el 10 de julio de 2027, la tregua comercial",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/23/tregua-comercial-estados-unidos-china-prorroga-seis-meses-2079798.html",
   "fecha": "2026-12-23",
@@ -1369,6 +2185,33 @@
   "meur": 0.0,
   "publicada": "2026-12-23",
   "leida": true
+ },
+ {
+  "titulo": "Embajadores de Zaragoza por el mundo: \"Lleváis a la ciudad en el corazón aún estando lejos\"",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTzUzOXUzZTctenNnSmgwVTJPc0pUT1RuaWU2QUNOcjFwZHBDZkxiTzIwSzdQc1ZfelRmVDhvQzAwYl9jMjlCS1BqemRoeXZoTXhOc3JETl9Gd2kzSTRoUml3WjJzakU0cGt0akJmbDVLck9KTWQ5QVhxQ2I2clotNU4wWEMweXVBbGJMbHJXa1g0aEk1el9FQ0N2aWt2VFh1WWU1WndxTk1hMHY1LXdJeE9hQ1RTY09MUV8tUjZtcl9MeDV4bzBkOG8xVlRVcnAwZGJhTlBkeWJ1UzA?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El sistema meteorológico aragonés que se anticipará a las danas y las principales emergencias: así funcionará MeteoAR",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZV9LcGFnU1F6ZENBaFV2NnoxNWtaTzlaT1lzLS1MMGJiQXBsN1JTZlMwajI2MmY3THcxckExNEJkR1RWWGlZbms2SXRUa2ttV2VyX0hIdUZEVWo0MzJJTXAyLVQ4UU8xVGN6QXoyV1J6YmFwQk9rSUNGTkpvbGpZSTM4SWdQbmdiY0ZXbHZpTU1NRHJHRkVKbVhvU3ctXzFzZWRBX21faC00ak52WGh2c3E0RHJCcFJDRmtNOEtOWEtjNGVTQnItbVVGNmpSUEhDWnJkWDNoWGViNGk2b04zVEF3Q0hGY2pUOWc1czJLcDlvU3ZRZ3BzUm95cXVCUXktT1FMbmRNOV9UZ9IBjwJBVV95cUxQSk1jbWlnaTN2TGhzeG1odHd6VFZLRlFKalZ5ZEVBVloteTFVSl9TLW5YMlpFS1lwWmxhZlViU2phMmFlTS1BRXRPM2pZWkNnSmdGTnB4SVNHMlRuV0w4bkZ1VjNuMkhyckZncEJMbEY2MFNUYWNqazA1YTVKc21JS1hhWUxnS0E0NXlnWUcyRi1HV1ZVUFU0ZzNYNmxpRFF1RVloREJOUzB4bEw2OE4tRXlvOGhOS2doN0J6WUpGbU5PS0Y1YXpNTTNma042bENvckF3NFNndW1aX0tVbVpfWEVweUhOVUJpSHVfdFpDZzFKd1JIQkRjVlNMNTVZQTd5QWNlc0NLbnFvMDE5QTdn?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El pueblo de Teruel de unos 400 habitantes que busca personas para hacerse cargo de su gastrobar: \"Mantenerlo abierto al menos 40 horas a la semana\"",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdm02b1RrU3M3WUtpQ0JqZFlqWmlpeWhlT3JFdXdENkU5dTdzUGJCRHY3XzN2MXdBZTkxWVA2aV9jVmlGd0pBUURjS0ZMMl9JazRrZndWVl9XWWVIZ1daV1NPYUJIYXkydEFyQ3dOY0h6NlNfNFpROG9vREV3ZTZvaFQ4NjhUVGJ1UE9pLXdrWVlpMlhrd0wzdy1mTjV0aFVQaDNya3EtNW9IYTZDSDVPRE5WbTZiaWhZVjhYWFQwZ2Q5Zll3bGJHRnZEVXdoSlV2R0dVaWJuRi1zMHZXYThGWjM0VGFCVm_SAewBQVVfeXFMTkg0T2ItQU14bW9tNXhUYTJYc1ZMWFdRNlpnRFhESVhSaVVUSVFVRWNCcHBpTl82R0IxNnpvS0RhcmI2aVJWZDBQNHhJSnRWeWdvQThSTVRDMHZMWWtNYnI5M2xXa1BoNjNEQWRzOTdkSVJhS25mOFQ5U0xFdkFjWmZTc3huMnlEdk1xdDZZSFBtZXA4UGk4ZkFnc19zUVNZSEowby1UV2ZNanJnWDFNckFkMUx6QVRiX05fWWVEZ2hOSzlvUjk4T2lHbl9jN21YQy1LbDhvVThhNzRnRzlaamN2V1lsb0JRUjgyRHY?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El precio de llevar el tranvía a Arcosur en Zaragoza: 12,8 millones por kilómetro, convoyes y costes operativos",
@@ -1420,6 +2263,42 @@
   "mw": 0.0,
   "meur": 3.33,
   "leida": true
+ },
+ {
+  "titulo": "El juez da la razón en Teruel a una empleada a quien no computaron las vacaciones tras estar 545 días de baja",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN2NzNFZpX0tvVi1tbGFXRGRiQ0oyZ21GdVBycUNfUTMxQjc4Q0liSS11b2ppQXpZSEExRS1paURsSnFuYXJzT3ZGalNIZ296TUdwczM2QWMzazZyWTNrT1J1RXZScWRQOEhzOE9tdXlHUmt5VkZIWXJ0ZjVJTU5tdGdFQUhsT2FrUlVRZ2MzSHc1cmVsVUtzeTJKNkcyM0pqTDNYSmZqeU9aOEFrOW1hSE0xT0pwOHRSWm9YWkVIdC01bmUwV1JaTzJUZHhpSE96ZXZZV0tQVXNKb01oTGczc21uZ0RUWWFYa0VDZVU4SlVWbTBmZ3fSAfsBQVVfeXFMT1dIVDN0RDdrRnJ4cE4yTEVoNDhjR0hObENUcVVsdGl6b2ZqaURnTWxkZGptbGhSa2VYMmNkc0J4MWZSMWxXUkNQRTVqZl9QUUtiaTlBUWxjTG9UQ2ZyWGJ2alQ5WVlwZEJlUW5UcU5HZ1dPWVBkM1k4T24xNFZ6QXJDWTdMMWt2QW9Fci1VNDE2YlJwNTJzMGxUY0sxWFZTYURCSXMzbGE2UHhvX1dQUzlfcUhHSVlmNXlMdm1QaGQ5c181cWFjX3ZkQ3FTWFROYXdVT1owRXhjV2JBaUR1UUU1UlUyZTlWdl8zQnUtNjhrRWYtNEllUXlDd1E?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El investigado Alfonso Gómez se aferra al acta de concejal en Zaragoza: \"¿Por qué me tengo que preocupar?\"",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQODlLaWFYNE9qTFV0eUJlbmtrbGx2ZHppTV9PQjlQWWJYTWNxRVdnSFg1THhoQVhoZURzdXY4M1RwRGprbjZyYXNrUnVpVW9USE41ZTI4VjFpVGNoQ2ZqZ004Nng3R0NFVHdlcDQyeDBqUlo0andjXzZtUDRMSzR4U09MWUpzTkdlSFZObkx5Q2d5QkQ2NXFhck1teGUydVZBdDdUaUZXdXEwTldjOEdTSF9MMUZjRFdCM1F0dXAyeFpLQWx0dnkyUWlxMmMzMkNMdmhmMmVwV1hNV0s5YlliVWwzdlRiY0FFdGJmeHcwaTFjOTAtVlFUdHR3VnZ5b0ltTWl6cGVOVjQzX0xqeXlqa1U3S0M?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El documental zaragozano \"Pasión por Goya\", culmina su rodaje en el atelier de Yves Saint Laurent en París",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOUNsMkwyYVhsNV9OckZjX1hCcVpzNlBUTFhnQ0ZRUllPbXY5ZkNuMVlyWkM0ZWJZak9qWlNJXzczbE5idkVVWWVFbk5oOFZ3X3owRTJudk00aWh4cXMxUE81QldwMFBHS216dzV3NVNyOXI3TG1fUXpaakt3RmdRT3pUZTN1N3NCaTh2SU5Hb0o2cnJjY3JtYVl1TnlwdE5NU1liZnFVY2FUTk9MMDZfX2Q2ek9PbVZjNWZiMVVFd2p1UGg4TWt6eFNBVHJkRDVzUDMtdk5tbUQ4VTliNF9vWHln0gHnAUFVX3lxTFBfNGxfZHdJVi1MMW5UQWF0QXRzRzhEUUVNU2NvQ2ttTUxPaldObTR4UWJkM0VfZ2padmZ2SVhlTzVLYTNJV2Yyeko4Yk5ELXRDMmZZRGRxRjZGV0tQaVBWLVg3eDRuUXJIT3htcFFZVXVjdG95aXhOUEt0UFlLS08zcjJXTjBZZmJfSURuaDZuSjVqSXN5TUgwYS1lZVpOTnJwNzlGMGdwWXNaMzMydlFPVDd3RGhQeGpteFBBNVZiMGpnNmd1QkxOczJ2RXlnMnJTLWFFSkpZTV9oNDRBU1gyZVNzT3ZfYw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El colegio Parque Venecia de Zaragoza comenzará a instalar aire acondicionado esta Navidad: \"¡Lo hemos conseguido!\"",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWGxNendyeWpTYVF2SUFKQWlBdWdTbDZidmFNdHFZRUx4dTdxb3hMTllIblhad3RyeEp5aWozYjFSa1JnTXFSZjZyelplT2ZoX2Q2Z1QtMUNwMTlSMlhHY0g3Nm9iVzl6b2VycVp4bEJkYkdVbFdrR0x0VG1JWE5tLXZ0QkI1SDBmS1BfOU8wZk4zTTJfTXVoaURnYnJEMDhBdTQ1M21JZ25HNHdjVXl2VmctdDNCVHNzdmtSblJ0WmVfV2tBem1Yc1ZWMDNNQ0p1eWNFeW1oX0s5cUhWQ0ZzMGZXM21NVmRIbFFNNnhLRnVlaS1Xd2dtNUgtUVdtQdIBgwJBVV95cUxPQ0c1My1qZDNXbVRZT0tfaHVMYVFlZXY1VnBsc0VPWmVFT0xTd3dfV2dmLTN6N0JqZDRRZEFmWDZpZmkxY2hld3N2d3pDZE4wMzhoRlFsSW9wOWg3eHF6YkRQOUR1R2VMMzRTRU5KblNzWWRBUnBwSzN3RlAwUVRReXU5bjNFckFvRjMxOU11R2FoNnlvY05GWkxZNnhUa2hsNjQ0WkF1SnNqYzVBaWJCTGdIV3d5VmhvZ0tSZWpReXBYcGpKWkU5dno5ZF9UcVdWTmQyY2hvS3RRM1ZFdkNKTlpNaGpwUFhOVnp4Mlk3TWRxSl9qcGdQV09vT2l5TGlOR2w4?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El INE sube una décima el crecimiento de la economía en tercer trimestre, hasta el 0,7 %",
@@ -1489,6 +2368,24 @@
   "leida": true
  },
  {
+  "titulo": "El Colegio de Ingenieros Industriales de Aragón y La Rioja premia la trayectoria de José Miguel Sánchez y su impulso al tejido empresarial aragonés",
+  "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxObE5BbzFHTGZ4by1uUmxTbnFHZzJrMUNZRVZNLVJXblE1VE1MeTVKdTliR0N6RXRmay12bEM5U0lDN1RlNjhZVHd0emJCMF9FaS1SZUxGWVlGLWhWT1E2a2pGVFBfT25TLTNjM1ZfUF9FalBfX3ZUSW1zUGdHUnd6cHZKTHN0dHBjbTJTOFFYT2VOOUZ6Q1pXek1IcmVwOXdENGZoeXZCc1huekREZVFFYTRzNnc3RHZrR01FdzBqRDJlNFp1LVVHUWNIZ296UVRzQUFtSExIZmUzV2pYV2UzUVBQNnkzaHNBTkRIa01DQ0FRb3c2am9rZEhIODQwbjlJR1VlN1VMak51RjFNYjhNTEpZelFmOWlNQnlXWHhhN0V4RTdQdGpKa0tLaWFRamJGVWhtWmJqNEdjZEHSAaYCQVVfeXFMTVI4dkhITHlidkh2VVFGOVRSdkt2SjdKSmEtYzRTY3JUWmxaUUpGM2ctdGJPbXo5VlRPdnFLckhnMU9HdWp1SHA1QWo2US14djctZzhBVkJ1UzJRTXFfckV3X0RNRXJGOUVOWE1fRXVzX2hXbUtvc01WUEoteS1FMnpVU3JGRlFnVzFSWmRYLV9kZ2JPVXZQQWdGU0dhOEdTYVFlY054SldaYWhEZ3BPTlU4dXRTZ1BUWGNwamZlSVJYdlRlTUJ6RDY5QTJpOXVYTUZydjFGdDRZQmF5clhwNjRaQ3ZFZHpMZ0M3WnBsTjE4d1NZQlRMN0t0alBaOUJRYjBVaE5abkxhWlhDVDM3dFVyUnFTZmp0b3pDczRuRm5HZnExZUlR?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El CD Teruel rescinde el contrato de su capitán",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc3Fianc2d1RkRDZ1NktSYmNTWFBBZGhoRm5abHZmcUdHREN3VUp1Uy13WG9WZUZaaVNhY1FTZnQ4dW51Z29SMXAxenhzVHg0QVNIcUZsZWZoUEc5U2FDRUdZdk8zT0xFRWltMEp2TTF0MFk3djNPdklmbmZyM1NHek9iY0UwS2tQOVlOVXdxRVpIdnF3bFpOdGt4NC14alFvZEFCWkNoYVRlMmRQSV9F?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Dos investigados en el caso Forestalia vieron como un \"palo\" la derrota de Lambán: \"Tenemos mucho atado\"",
   "url": "https://www.aragondigital.es/articulo/politica/dos-investigados-forestalia-vieron-palo-derrota-lamban/202612231822471030326.html",
   "fecha": "2026-12-23",
@@ -1507,12 +2404,93 @@
   "leida": true
  },
  {
+  "titulo": "Dos detenidas en Huesca por utilizar a sus hijos para vender cocaína",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNy14V3RBaVllMlJITVlmZDRPVFhRaXFoMjBYTzZIYUZHY0Q4MFRIYVdUT0hVQVhzX3g2MDBSdGdiVUEtSDIzdWN6bVZlWDg1enkxSTFXdnJMczFvUUFxeUt2WEVpTzhkRWstd1dpdGNZOERGN3VDc2NPQmY1TF9RNnlrTlJwZWhsT0FaRV9aSjRUVkJOdkgyQVhRbU5ma1hEa2xnNE9OMklVWTh1dTRvaUxCQkhDdVVkY2FGUnp6SE1PeVF3eFRCYk5IelFmWDFkc2Q0Wl9hcWJSc3NtV1JZVmJELVpWUlZ5dndMamp30gHzAUFVX3lxTE1vS2FGM0ZGdnl3ampBX25JN0g0Mld2WThHSURfUWFLRjZYcDRpdGgtT01DUnRzbVVVT1p4ZGp4RFNENVItM2l1WC15U09HSjYwRE1SbVZWOVZxZUFodWhieWQwLVdnalhtNDJNNnJNbnZEclVfalFwUTdxRmZwREpCNzkxOWY2S1l0T0s0OU1aWFB0Vlh6NjBDY1BIZVNpc2tMQlU0T0xKNDlGblQzdldKU3VXdlJhSjAzZ3RITGZDRXB6bTRhZlhqcWh3WWE4NmpVSTdCNU8xUl9QLVg2TnRESlhqT2twbnBrTTJuY1FDdnoyYw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Detenidos con más de 200 metros de cobre tras hacerse pasar por operarios en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc1hfQW8zNUhGX29GeTJWWTlKd1RnLVdVWkE1YVhDeVJGMGdFNjlIRUZyNXlBMnV5NnhKZ1Z1cGhfVDVNVk5XZmlBZUowT0tVRzhfVDdyTFU4eVF3aHM0eV93OFNEU3pJTzNmWmhiOTM0cUxCZHdTWEIzVk5EWXZiVDBwT2owY0h3cWFKcnRrb3I2cTVVVG85Tjh4a1NaU0RxeUNVTko3SVZTb2hJVWRuQkRuc1ZLQWt6aTJldGV2cmxSRllRTXdyV3BjZkR3UUhMNHoyWnl6YUpWb3FMMmRycDFFQdIB6AFBVV95cUxPTEt0aWszSmo0STNld0VKY2Z5WXZYZ3MtVjNJd3JjcExqcGdYek9fMWhKNE9va2RTVWlYc3Btd3hLdUVHRlJaZlJBaDJna1V0SUVGdWFpNXc2a2FXYUphT1JEUVpHUm83VGs0RlJJcWtKYUNZVHZYWHBMbHhlRFlvWFF3MHh1d2RqUW1kRUJFR0xnanQzWmNNOVNVNlFEYTA2VTlGX3NBWURPdVJvWFdmZ3ZFMGRtV0oySzZ5UE5Yd2JlX0twcDJBU3J3eFJWS2ZhZjFWaWVUWFkxekJrZVNfOUZ1Yks4cnlW?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Del teclado Clickeez al Monopoly: los juguetes que triunfan esta Navidad en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3RRX1BPV3haTmItTndnTk9kTnNjeXVZYkE4b2thR2Z0VTlhaGY0b2FQXzlGQ0xjQURJbVhHeVJlM1I4ek5YcFpidFBsSUFCME03Ty1WSU5VM1lNQU95ZWtMZEROWHg3dWUyUC1VMkM3RWZJMWstTHBkcldwNTJ5WmhfQ0tpelJ1MVBiQ0ZjSGNrODRQSXZSM1M0OW5YN1I0MzM1REZxdUlRMjFHS2FaU0lwNlZJYWlIczA0NTVVYkIyY21hN2w2enlCZXEzRmdMdFBXd9IB2gFBVV95cUxOaTlCblhMdXh0eHJLNktyT1ZMdTVMeDVKYkpxRW16MmhnRjNrOXhabW01ZWJMM3ZkUzhzd3h3Z3dyakZkeHJHQVN2ZE91UVgya3ZlNExOeVFGcFNkeVI3S2VGYktkTkpfa2ZfRnZUOTh6Mk9jYVZiQ29rdkpTTHMtNEt6eE1sdnBRdnFVUGVSUUxFbks2VXpBTVpQMzdKeUtRMjEyekRjcnNiVTE1clRiNE84V1BwMGpnQ2dWRjFGaUc1YWh2T0V0UDZnZ05fc1AyaDdMVmk0VHowQQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "De Nueva York a Dinamarca: Aragón busca atraer al talento científico que trabaja en el extranjero",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOTBCM2hFQXoyUlRzVWdrQkp2bmdHRE1ZVkFxR3pEemZGR0c1cVBldGpaZW5tajVQQ09MT29JVGVmQW56cjh0NkdiNW1GcVV0SldfUENuSE5MWlVzWnBnbnpNYmZPdUhoa25ldV9FZDFseEw0VjQ0UkJLR2NJdjZZNDNjRkhvX0p5M2VwRlVVN011S2N1UXJHWkJ5bnVhNElQSzhLaXd5ODQ3eEtOVmFrcDY0OXBILWVCUWRHbU4zVElHMDFEdkx6TmMyeWhvTlVGM014WGZJSG9UQm1DWGJHdWNsN2RZaDNudUNDUtIB8gFBVV95cUxNSmtDS3MtNGZNZzNmUVFNN0NJd2FrUnA4SXBZRXhHS2Z4QW5TNzFVb1pQNDc3VTVsU2JFdWRodW1KSDMzX0RhRVU3VzdmQlpQb3FRWll2V1FUeG90N05NcmdHMTloRnRZZWZqTDZRSTliMkJkcWN5Ym9MWVRuQ2Vib2M2X0FkaE1RQjVQNEdWbFptVzI5cWZnLXlJOWN6aTM2U3VISEZMRVJwMFVZSm1nVVpPRU0xc3RXN0w2WEhHc0I2SDRJM1d3MU5ld1JwVXd5bG1yb1ltU0tVdy1XSUtPMjZJQ3RnY3hrTkJDUkZIM3BhQQ?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Cuatro detenidos por estafas telefónicas de más de 24.000 euros con casos en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbVRONGVVZGNrVmE5QWFQa0toSHNVYzRhSW01dG1MMTFaZUQ5S1Rac3NqY1hKLTZUd1VQZzR4cG9YQXVhRUhoc0IzMEFULXVrSHpMaENvbUFwZG0ySU9yS0FLclNfWkpya3JWcUpFcndHbWZBZUdFQVRhcUtKWkEyc3cwT08xR2hzVmZjTm90UW83blJnZkZJTlB0ekRsUmtNQ3JyU1Q5UWMxcVNleDlONjhHejJwRXRIZU9GeHpvZ09nODdyR1R2amo4Um9ibXdJbnVZVkRmNNIB3AFBVV95cUxOMzlSQzBOd0pScW1WSUlCY1ZiQzkxSnhxS29PVEY1Y3NLUmNwUklCY1hYaG1OSTZNRGJ5cFlpVVZ5VEVld1UwZEd3NHNla2xQSk9CbG9oOF9BcHhjRmRENktNOEZjMy0zU1g3SC1QMjkzSElZY1pONVFxc251eU5Lb1RxdlJocEpyZkZWS0ZLekFtQUVEbmxqTHVHWDBrR2pwNjdVWU1STFkyVzdMQnBaOHVFT0hVNkJCaTlfa3RnalQ2U1Z1NkhmUE9WQkdBa2h1QUtoMEVGOVFKOFNf?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Condenado a prisión en Zaragoza tras una disputa con su vecino de garaje por los rasguños de su coche",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX1BRVkY0MXItVlFvMjJyeC1yOFotSVVQMUVmUHZBOERySGJmcVU3cERXZWJwQ1N3bzRpRUFmMGk4UlBBNTJtVWUtcG9KcTllcDMwWExITVIwYnY2MzFPYmgxYWp1NFNJRUxJdWprVTFIeFRBZWk3NU5BazRHN1JtclNLQ1RIbmR0Z0hpdXpqZTAyTHN5NVFCWUdJcDY4Y2JVMFVtQkpNRjUxNHBNVXVsVTROTUQ0SnFrNXE1MTZPTWlRUHdfMk1WSDF5SWpkakE1N2ZlNERFcnFnNTVCZ3ljaUVRRVhlRXFXZi1yTmJhODhEX3ox?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Comunicado el cese en su cargo al director general del Inaga",
+  "url": "https://www.aragonhoy.es/medio-ambiente-turismo/comunicado-cese-cargo-director-general-inaga-107521",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Hoy",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Cesan al director del INAGA por su aparición en el informe del caso Forestalia",
   "url": "https://www.eleconomista.es/actualidad/noticias/14039490/12/26/cesan-al-director-del-inaga-por-su-aparicion-en-el-informe-del-caso-forestalia.html",
   "fecha": "2026-12-23",
   "fuente": "elEconomista",
   "entradilla": "",
   "recogido": "2026-12-24T18:44:07+01:00"
+ },
+ {
+  "titulo": "Caso Waldorf Munay de Zaragoza: dos profesores procesados",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZEM3VW5VRVF4N2FUR2dsbmstaE5PZDltUEprME50cDJ4VWtjYzYwNTQ5V28tbmRSZ1RyeW0tUmR2dWtpS1prQ1gzS2lDeEdWVDJQc1V2Zk5HM1k5VDY1SWRaUmhSelA0SUhEQTZIcS05ZHEwbG50NUtsbHB0Z3NZTWFncUlydnhsTXhWWDRrQWRqYlRETXZQbzB3UEY4dzJ3UlJQWG9LYVAwRUtKV09HZDEzbkVGZVQwRUczMkE5WnVmeWFqaHZ4YjR4dWJKNWxBdWVELVVUVDlNcVJnQ2Y4TEZNSzMzbFpWRDZvZ9IB8gFBVV95cUxQemVrVzdyd2tfdzk1bklJZ2NrNjMzYUd2eWtoWWF4U0VkaV9HT2ZTVWhlOXlmUjBFUmhISGlveExYX2R4RzdiVnczMFVhNXc0UXNGbFFlYWdtekxReEJmNW9mY29YLVdlY2RyUURpSmFCNHBvRE1Bb1hhdDZYb09kUjJFQWhOUXctUHJhV0ZTR0JxNXRwZ0J1d292SkF2eHo4czN5UEFjQUdfekhWb0RMbkJ4RTJzRVp4dkJseG1iODFFUVZIOUg3XzEybTN6ZXplbnpldTZQcEFqNmw0N2tGU0c2S3k3Sm5HYnRUdVBTOHdEZw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Blanca Liso y Eneko Fernández darán la bienvenida a 2027 en las Campanadas de Aragón TV",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWoyUDNyVmdsRzBRMF9JM0k4ZGNYTnNkMFh6QmJONzlvUmtoajZMYmtSSWdrM1hMVTY3QmxMN19Pc0RYWnhlMHE3WXdsbWpUbXFuZnBEdVVVNndSREl2bVRBeG1sMWMwR2dkTFQ2VEYxS3k1QW5VZlI5aFJQMkJjV1hCR09uMzFRVUloYzBtVDdFZEJPNGNTUG1DcGo1VUJMY1FQNlJBUlkzYlFWdDk3YnFZVlo5UWVRMXJIcXFmcXVqdmVEOFpwVnpiSHVDVW1EdWNCOHEtSUdwU0FV0gHiAUFVX3lxTE5uRy0yWFpMVXlCeC1aT2xFaExSX3pwejRpUmlDOHJSNmp1UEJfTUtMcHJNSndvUnlxVXBZSzFwdWg5WVRYX2tvelV6Z241VUExaENiLWpIdkVQMUc4cERjZWdYT19fR0RzVkR6RnNrMV8tNEVvOEo2Z1d0R2pzNExfQlduUkVSREJkakw5YVhERFZmUnFBSDJpaEJkdkxFSWxIUlRUUkt1QmxCRVJuVkFjajMxQVdtZDZTMGFaWm44d1ZHeG8xaG1zM2dVbXVNaldBSHUyb0R5Y3FPaXNSMmdpVWc?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Barcelona aprueba definitivamente elevar hasta el 150 % el IBI a pisos turísticos en 2027",
@@ -1527,6 +2505,15 @@
   "meur": 0.0,
   "publicada": "2026-12-23",
   "leida": true
+ },
+ {
+  "titulo": "Avanzan las obras del Coso de Zaragoza: sustituyen una tubería casi centenaria y oxidada por una que \"aísla el agua del metal\"",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQWdNZVZkUlktdG9SNWpZZW1KMjdaeHc3clRFNTVXem54cGltYkRTdXBwV3FyQUxLOW5MTUtMWHYzQllUREpYVWlEZUlpdUJfTy16VVdfcWJRUk1XX1JYMEU1dS1ob2tCdVotUndURXNVMjN3Y3h3aWpOZE5IVThYNERpMjZFeFZTalRxUzBsNm5INUJIcVZrWHBCb05lcGZCbUhPQ0FXNmQwb0FtVVdoOHIzS0FGZ3M4blAxdDBXcVNuQVdHNDM1VXNoZjVxR3A4UTlWTm5QOXJFZ3k4N2VhLXVhRXNoZ3lLTXFDanRidElyYjRKN2h5eEd0Z2RlUkluNGVIcmhtVWJVRzg?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Así cambian las líneas de autobús de Zaragoza: nuevas frecuencias, recorridos y fusiones desde 2027",
@@ -1559,6 +2546,33 @@
   "leida": true
  },
  {
+  "titulo": "Aragón pone en marcha el Programa de Cribado Poblacional de Cáncer de Cérvix",
+  "url": "https://www.aragonhoy.es/sanidad/aragon-pone-marcha-programa-cribado-poblacional-cancer-cervix-107522",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El programa se implantará de manera progresiva en toda la comunidad, empezando por Teruel y Huesca",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Aragón desarrolla un sistema con IA para anticipar fenómenos meteorológicos extremos",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0dpRmJwQmdYNDBjeDVMQTNCZktiNGFzOTJMVWFxM3NJbTlrdXRyZ0FaZFkyVHR4ZV9ETXl1V1NpbXpSUTNSU1JqakJKUkY4WkIwZVlaV0VZdWNQMjFkbTBMVklkU3NLaTFYTlNiRWRLYnJIN3UwdFUzMjBlZjkwSkxJUEtTZVk1M3RsVGJYWWxCNXFsR3gwUHBLOWM4dkM1djFfRVBB?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Agencia EFE",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Aragón conecta su ecosistema de investigación biomédica con el talento científico que desarrolla su carrera en el extranjero",
+  "url": "https://www.aragonhoy.es/sanidad/aragon-conecta-ecosistema-investigacion-biomedica-talento-cientifico-desarrolla-carrera-extranjero-107515",
+  "fecha": "2026-12-23",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El IX Encuentro de Jóvenes Investigadores en el Extranjero reúne en el CIBA a medio centenar de participantes",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Aragón cesa al director del Inaga por el caso Forestalia",
   "url": "https://www.aragondigital.es/articulo/politica/gobierno-aragon-cesa-director-inaga-luis-simal-revelaciones-caso-forestalia/202612231157021030212.html",
   "fecha": "2026-12-23",
@@ -1578,6 +2592,15 @@
   "leida": true
  },
  {
+  "titulo": "Alerta en Zaragoza: más de 10.000 negocios de autónomos están en riesgo de desaparecer sin relevo generacional",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOOG9WLTNORkZnZ3VkMGRkZElHU1F0eEtvZTNJeWNZclYzZzFEZFp5SUlUSUZrYkk4VGxhZ0lMUVJuZ2VCU201UnhRcFZPRi11QXNoSHFwam4tSzkzWHNhX0NPcFNqZlhFZUJwbTdlQk9YRGxnZkFVa1BibDRFV2VhZVR6eDdJczY3Mzh0d2ZMUDVNblV0V3BwcUxtcHJmWm9wVElIUnRkUzdxRWxqbXRUZll4RUxfaWppN1dSVU5rVndWNGt6M24xbUhDX3FoZXZWNUVmWVdmODBsTzR5a2d0d3BEUTJpNWxxZTVqcmJJa04wd24tdHRaZWstTTZBLTV5ZE5kNw?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Abre una tienda de bicicletas en un centro comercial de Zaragoza: hasta 450 euros de descuento",
   "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/23/abre-tienda-bicicletas-centro-comercial-torre-outlet-zaragoza-2079326.html",
   "fecha": "2026-12-23",
@@ -1594,6 +2617,24 @@
   "meur": 0.0,
   "publicada": "2026-12-23",
   "leida": true
+ },
+ {
+  "titulo": "\"En territorios como Calatayud, conservar la actividad vitivinícola significa mantener población, empleo, paisaje e identidad cultural\"",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd1BrZVNCVXJhNEtzX2pqRXNDc01CSWx4UWRBcERVemZ3RF9yRTZReVlhZXY4OTAzZ2pXQllzd21zS01kdUpnVGR5VkhEZndYQXk0VjJ2bXd2QWdnVWc3OGVHTjVZZUwzbTkzVUJJSzVpTFVjZWFLSFhmSzlLVDVpTF9nYXNvSVduX0RXRjlTM2tkZ1NWUWt2Z2ZtSVJGQUMwNXdPNE4xMTlfaEgwbTcxTG5IM1E2R2ZXREIzekpyLXFlSEJFcTB0cGJxdllrczJDeVJUYXJ6WjRqRlFMTW5oXzJvaDNaZk0wcVB3M2tDTDY1NVUwYlllLXctanI?oc=5",
+  "fecha": "2026-12-23",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "¿Ha subido tu factura del agua en Zaragoza? Cómo detectar fugas ocultas en casa y evitar gastos innecesarios",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeWVsU0wwMmJRTlVBM0RSblJzUWQxWllHN2NGQjFTMG5TZDkxU1l5dVRLX0c3UG52bUhWNFlQLVFNdTNGdHloLWkzMHVXS2FkejlzNVViVDZRdUVVNzZJamk1alFCWmR3dU1vRzBVakVxTXpvckZVaU92Q0E0cGJVdm9Sd3c3OWJBVXo4VC01SWE1cDIwVXdwNEdBQTJnOGhwcEZGdHpMVnVGVUc1MEtoNWY2TkoxYkJKcjduTnU4cUF6TkVXQVJGYmlGLWZpWE1vMnVNakhLV0IyWU1TbG4ydTljNXZheEM4MkRlOVNwQlgxQ3ZnMEJ6ONIB_gFBVV95cUxPVnduNDcxenJBRUNhZFNXd2sybmpPUmJzVnNmSE5nNkxFR1ZIV05uY2VtMlo5eXJUVV9CRzJ0WFpvNl9CaFlqOE9FQWRxMFBCb1loUHF4ZkpYMkNlb1ZmQTNvOXpUYXBpUDRYN050TzlTMEF5eTFva09xeVlDQ2VWMWZ1NXVmclJFS3dISE5ldDYwd0g0X1ZqUnlDU1I3MnpQaHVxM0NEX2lmd2U1TWJJMUdxNnluWVRKN2pFSW5VZFZzck9yckdNQUhqX3c2dWhrcEJGTFkwdS1PRUtJNUs4Nk1TZkJLdGZEMXZTWC1LTlBra0VqYWVEdDJqNC0zQQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "bonÀrea alcanza las 70 tiendas en Zaragoza con la apertura de su primer supermercado en Pina de Ebro",
@@ -1624,6 +2665,24 @@
   "leida": true
  },
  {
+  "titulo": "Zaragoza refuerza la prevención de la violencia machista entre los jóvenes y en el medio rural",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV2RCYzJyRmJLRlg4QnhoSldrNGg2ZlU0VkhPSnFqUWh1a2JGRlRtR2hqaTE2NjFpemZXUkhXanFTZGJaQVFNZlVqaHZxVGk3R3ZIVjhnUVJTR3BFZ2Z3cGs5OGs2dlpYc3VDX0xWd3dwaWJfZnlJaU83N3FaT0NRUmZtbFBEaU5neDl6b3BBVWxyd3dvNlFuRXBMXy1IU1JmRTd5V2RRLURJQkpJb1h6d0c1RW1OZmhhOE9oS0d5SnJWSFB5V0lVWWNKOVlRTkJpZkxTQlh0TnNaSkNwS2NKSHZpdHJlU2hRUl9KbXFB0gHzAUFVX3lxTE9LbXlrV1g1SWdvMkVBb2NTVXFuaDIwZ2pWeFY0N0RFWWJBMmZCYWl6b2NiZ2NWLVcwaHRWbUx5UDhvcENUYXJ0aDhPNjcxd09rX0pWaTVJU2tjZzBSZXNZVGFJVUFORk5KQ2lUbFlqdGpJR2VXY0ZyNW9saXBnTmEzUHplQWd5OWFLMkdIY24tNzFMN0lQNTdVLTZ0TmJ2V0pUSnhIamlrRldTenVQTk9KdDNzeWJKYUhQUVRaaFdra3JuajVmbWY2bGR5Z19KRkRTQVpBcWNEQXFEZVFJcWd5c1pMSkJTdHdrZVlwZ2ZSNHdtTQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Zaragoza elaborará un Plan Director de equipamientos y servicios para Arcosur",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlFsWDlJYTEzYXZuanBCeFpMS005eDkzd0h1R0t0S2w2TkgxV0RXRmRwRkFPQWhaakZNYVh4QWM1TXdjbm5DVG9MTGlvazRmVGlDZ1loU250dG1GM2xuRGIyODNlLWFpQjgzeDA5WXN4cW5sb2x6SjJNMlNuS19EVHh1VW5Od2h1YmlyYzBYX2dPNHd5NTcwaV9FUkt4T0hCbUFTS0pGZEQxVjRTWkNxQU5SUGZrb0tNSmlOdHVPZ2FlQjVDbmx6LVFLRV9zWjk3aC15OUR0WFFMc2hFWndWNDVqMTl0U1VJV1gyNV9WbXpneFHSAd4BQVVfeXFMTnBPQloyeXlTU1drcmMtZExfUHNmNmY2RVRyeHNuTjhYRHpnOTY3b2s3NEJGZFVhN0pwSXNpcXhqaTJFNjdpR3VNTkxrQnR2OTVKdlZtbGFobS1yNTg0enMtN1ZKWWJPMVRIRjU2TUNJRVFFY3ZoamJGUEVGOE9ud3cxb1hsM3RMNGEyTGxEVGxFaWJqZk1mX1JPSU9Fd1JLdmZRTVJndEJxVzltVldmeW4xdHJjUEVxalh1dnlDU0wtUzh2Q3R5d2QxZDY2TTdTY1NyYU9JeFdqM0J5dVhn?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Un nuevo supermercado llega a Pina de Ebro: 1.900 productos y apertura todos los días",
   "url": "https://www.aragondigital.es/articulo/zaragoza-provincia/nuevo-supermercado-llega-pina-ebro-1900-productos-apertura-todos-dias/202612221157071029989.html",
   "fecha": "2026-12-22",
@@ -1642,6 +2701,69 @@
   "leida": true
  },
  {
+  "titulo": "Un nuevo asiento, escasos saludos y la distancia de Ranera: el regreso de Gómez Gámez al Pleno de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR0c2cWJXdHpDUzh5WXJxS2dxcDNUcTlhcnN5eUF6MVRHcGs5bW1LenBFTmhIdHhDOEktT3R1MnB3SXRjUHVIQVN5WFlTS2lGeWF2Wl9ybGtlMzRuZEtaSm9yVVpyY2lSZHRBUmRSbmlPWGRCUkE4NzhjcllWck9CX1pwbWN4QkRKNEhMT3pmc29HRi0tNW1XV1p2WktjdjZ2VEhLU1gycU11aDJ0R21Xb3R6Qk15UE8yYjl1ZWlYek0xNHNNUVhxamJQeG9RNi1PTV83YzgzNVc2dGl5S3VoWm5SaUFlVWpfelEw0gHwAUFVX3lxTE5fOTJwcHMxWU0wUnE2Q05qeVN1d3JwZWFiY2wtNU5QQ1pUYnNFQjNEc2IyNGRkV0htRW4zVFJoeTZmMXVaa3BtM05LR3BOamRxbnd3eTV6UGlnV0xDVmxZdlJ2Z1p1dWpyaGJaaVlxbjF0NVBCdGR6SVhpeldzQllVcVlucVl2dUZOSHhJZEFkRFJuRzlpYmp4MGdnQmNPTDB2MDFKUVN0VnFzQktubmY1d0l3OVNrcnZQdFVBVnJ0MGhTT01pUEdnRlN6VkJ4OGhqd3E2QmhDbkdoaWtLQzRjaHM1SlNReGhLSzZxdUVkaA?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "UPA teme que el nuevo decreto estatal agrave los daños de conejos y jabalíes en Aragón",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUUFfSUE3aW93WUx1NXIwdld3MmV3UTJrcmxoU1hYd3dzYU5XQUM2QklJVkwtTE5kTGtoX0Qtcm95SHl6MUpwVnYxOUVmRHBIdTdBZmlqWXp0Q0ZBSlRMNEpoY1NBYmZpdVNZYm1jWFVlNXJiNWYwMm5FLWxWTmg4UXNadzlqU1hLNWE4MlRHLUJXMERiVTRjRUdGVW5UdUJHNFgtam01U3lBZXVDbmF1enBGWG1jTDJaOUJjOUVpa1dtbElIT2Mzd3ZWV01lV09mdV9GNGJvLVJsQ3p6YVHSAeMBQVVfeXFMUGhrVGxSNEZ2bi1GRDloM1ZrdzdDTzZpY2d6aTh2RmRCR0lIbFV1RVcyeWRfdkNXdUJldGdieENSekIwUldyLVA3SHQ0a2lBVWtxREVTeGZteUU1el9DREJlWEllU19UQVhDM01mZmFaSHg4eERlVGN6V2Z6Sm52UVlwVGdjSzhadDJYelBnN1AtMm1vcXhEQlJEQ0pVWGxiOTljZ09ZNU9NbEZhT0YtUG42S25PM19rZGdPMEJKajhXMi1oQmQ0R2s1M0pzT2RlZXFObTRMZVlRN3FvcDdWaWdWdkE?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Turismo de Aragón pone en marcha el “Pasaporte Mudéjar” para descubrir el patrimonio aragonés a través de tres rutas",
+  "url": "https://www.aragonhoy.es/medio-ambiente-turismo/turismo-aragon-pone-marcha-pasaporte-mudejar-descubrir-patrimonio-aragones-traves-tres-rutas-107439",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Hoy",
+  "entradilla": "La iniciativa, que conmemora los aniversarios de la declaración del Mudéjar aragonés como Patrimonio Mundial por la UNESCO, propone recorrer 18 monumentos y conseguir premios exclusivos completando diferentes retos",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Sube la tensión en el pleno de Zaragoza por el cobro de los ocho millones al Tiro de Pichón",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGFyN1E1dV9ZbXZRUFFvQkpuYmkzQ2FlVmwxbmZpRDRTSnVWOXMyN2QxSURSVnRuV1VkclgtbzFYaFI5Tk9uY3BsNTEyRzdZUkJTZDBFV1RGb0V5MXdGZW1zZU0tOHcxZHJxcnA1aDlzTmhhY1FDaHk3aWkzLW5IMGNJenBDQXlVcFhYc0lrR2hVNm5fMTZ5UDBKTWdkczg0alY5bll2TkpaMzFhbmV6TTRXZEI4cmRFZlppaUNoY0pRaXU5Z2piZzV6S1M0OVlneldUUG5nSVNUUDZ0cW9UanY5Q1JnRUprNm1wdkUzYkNmcXpRNFRSSnZreW5WekJqN2o2RDVFbGdsQ21rWWFWMWdlNXo?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Puesta en marcha del Programa de Cribado Poblacional de Cáncer de Cérvix",
+  "url": "https://www.aragonhoy.es/sanidad/puesta-marcha-programa-cribado-poblacional-cancer-cervix-107514",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Hoy",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Pleno fallido para el PSOE en Zaragoza: rechazadas sus cuatro mociones en la sesión extraordinaria",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcXFlWkRuRF9ORTh1R3Y0X0ZUOHFQSktrbEpsYmJhOGEwQjlKOERib1pMbGh1a0J4eXRSZkJKbWJxNUtRUF9wV0xiWVgwRnpTRlJiMnRCMHA5c1daeUlxejdTS1FMTjhidGdSRTR2TFEwWTJ4SVZIUDZiSEh4WmtiNlRyUDJTRXhyZ1VZbENpQmxYN2otZkZVamRxemFNMjlUd0FvYklOdkt0ZmdPTEVBaS12Nkh5R1B4WWw1c0ozVThJNmdtU2kwZS1KaVFPVmpLanUzVk9ZVXFhaEVKS0pNRGh6UTPSAeoBQVVfeXFMTmtDbHlYYldoQnJFdkNWYzhyMlRuZ3k0N2FMOUZzZXRzSU1zQXRYaDdUdENGZ19PUkR2eWRqekQyb1YtcDU0bnF6UHZYU1lBRDRlYTdQTWl6NHNTbFhLUS1aLVMzTEJOVFRMUHEzZjB0cThFUVRJTnpQaDYtcGhDaFFYMmdOdHFLZWFoS01rUTFxaDZRdFdycjBqY1FFMzlyMHNCWnpkN3JNd3k2MlJOWlJ2NVlvYXZETEthXzVUX01jU1JfTk84UGRFS055Ymx3RGU5enV2d1RDX1Vka1RqTFMzVTRnWkZLcTdn?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "PP y Vox sacarán adelante sus Presupuestos de Aragón para 2027 en el último pleno del año",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObkFqVE0wdHQzcjRXQkdzSmlwUEJzdTZ1bEVsS2xpQm9wRXRVal9OYUlZZDNHc18wcUZ3QU1KS3pxRmx1V3RjRXd3bWpZdVpieWwxOFBhZk0xVmIxcTU5RWxGWEVhdno4bzdKUXJybUt1NTlkY3VqWnFUNFVVQnFxSlpuSmRuRXkyaS1EZWFSVGQxeU42bWZBODlSMU5rWlk2UDFVOXVYajZ3enFEVzlENUY1M3NZVWVHdC1zWFFadXJ6RG5TaDhsMWJXbXhmTVRpV090WHBB0gHbAUFVX3lxTE5oNXJNU2o1ekg0Zl8yeGZFUFR4N2R2ZlMxU3lXNDAwamxFRXJ3YUwyR2hJZlFZMThZeHRvRGt3d2VxTFNTSjhqbzlManpLU2kyLUtKOG50QVZJeTZUdlZEeFdsbkFJdHZ1SVotaU8yNDc4TVg4Smh5M1VRaHZSYWU3NEpXaGhWNVpJTUNnZWtLLWdVYlN4R056d2t6dkxRcHBDVDcwa3pJalEwNW14b0VqYVJxbXVRcng0VVlRTXVDdlZKeU1lZlYtMHNHejdlOXBkc3NlNTNfSDVmdw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "PP y Vox aprueban los Presupuestos de Aragón de 2027 entre las críticas de toda la oposición",
   "url": "https://www.aragondigital.es/articulo/politica/pp-vox-aprueban-presupuestos-aragon-2027-entre-criticas-toda-oposicion/202612221359191030062.html",
   "fecha": "2026-12-22",
@@ -1658,6 +2780,24 @@
   "meur": 9594.0,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "PP y PSOE se enzarzan con los sobrecostes de La Romareda de Zaragoza y Natalia Chueca se planta: \"Dejen de sembrar dudas\"",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOT1N3Y0hyclVpdkpzMWZIdGEyMXBZb05meVhlcHM0N0Z3Z2lxUDBYNFRIN2VGeG9GaWRUUzRnbkctZTBRbUxEcEZOc3dyb0tiS0JjRDdkSkkxeTdkakZSdk9OUFNpOFZvMGljN21rY2t5UXJacGJPTUIycHk4UENWOFpKdzVFTzJsNng0WXQ5dVUtYlFleTlKNWJRSkRBYVJnNnV3a1JXYXBZTVpGSy00WF93ejVLbEtSdTJMTmJQWEFzcF9RRXRvdnE1Vm4yQzc1SkQ3WUQ4ZEVCQ3c0UTZWNnNnaHNfY0NYYjlJYTd0bWtoOHc5S3dWZ3d4amtrUkdBY1VWTA?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Otro temporal de nieve complica el tráfico en más de 300 kilómetros de carreteras del Pirineo aragonés",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0dFOFVSQ09iSWZJbVJ5ZW52QnI1dFRBRXp5MlRYYklOVUNKcXpIbk5yRUVoOFhkdV9waXlDZnQ5M0RqcGNkbTZVUlhQYUQ0bTN5ZjZYX1VtbW5seENSb3QzNW54NHFFUDU5dFBCQVlKZG93d2lNbGVURDZQWWJ2VmViZ3d6X1djUVJhaW1UazNwN1Q1RVllc09wMmJrM1RKWUdHMTN2REJGZmRHcG56LXhfZHQ5MlVFN3pxWVhWS0lYU3NUVXpDRHVBd01JNVRCNmxwM3RGUWJaQXlqUEZJTHhFM2lOQkFV?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "ORDEN VFL/1800/2026, de 18 de diciembre, por la que se modifica la Orden FOM/1698/2025, de 1 de diciembre, por la que se aprobó inicialmente el Plan de Interés General de Aragón \"Instalación de un centro de datos en el término municipal de La Puebla de Alfindén\" promovido por la mercantil ACS DC Infra La Puebla, SL, al objeto de incluir en dicho Plan de Interés General de Aragón nueva documentación y aprobar inicialmente el Proyecto de urbanización exterior, Proyecto de edificación y urbanización interior y documentación ambiental.",
@@ -1688,6 +2828,24 @@
   "leida": true
  },
  {
+  "titulo": "Nolasco califica de \"histórico\" el día en que la prioridad nacional llega a los Presupuestos de Aragón",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbTRuYkgybEJ3MzRmS3FJWmNESjZkaG1oSDZQdDF4bDNUaXhpRjdyLWxlbWtVSGl1QU5HYU9MaDhXWFZGRWRHdzg2SFViOVkzYkxjNklyQ25fVHJGd09kLTIxT01lRG5EVGp0TnpDdmhXRVZ2bmFXUHJNXzFiYzZybEdxMGhWYm5kU2MyVEt1UG5UaGFJbWhKYTJKZjhvSVZ6TkJyUzJUOWFHMUhtbWZScnNRVUtNTV91ZDJYU1FpbjF5V194ckFQdG9sYnpoMm5ZVmNZVFU1dWFsbk92TVNZRWZMY9IB6AFBVV95cUxOczZqUXpVZE5md1RUbF9HRDF0VWJabEFtb0pVeGdpMnZscnRPd0xqVVJzcU1XUlAxVkJXTTNVczlYYVVnTXd4RVVETEVhV0s5aTJEQTc1WGNkMzBHdjVMRm9UWC12SElBeklJTFlFQlp6Rlc2dElYa0RCQmVPaktwQkNqbEJRUWRPRU5qUzZOZklsYTl6aXhPN1BISmVOaWpmZDFoaE9nR185R0UyQVFfWmlLakMweENjOWdtcndvQVY1RmFhUnYxQXRhTnhVQk9Jb0dXYTMtUFVtVHFHODFMdGxjSXItUEJN?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Natalia Chueca reclama el acta de concejal de Zaragoza al investigado Alfonso Gómez: \"En política hay que ser honesto y parecerlo\"",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONjI0eWV0OXlJd09fbFk2TEJNdVRRcktCX2RHTVh3U0dBdVJaV3BLUzd0VF9mQU5vLUlobTcyVE5ocmlWRHd1WlUzY3g0RnBwQnp1TDZlMmhMUHJWaEZqQ3E3UENXa2stcERPam9JTGJ1VVdXYXFOLVdOUk5BalBjUDBNa1BsWWYzbDVmQTVqRDQ3bTAxbG1NM3AwS0RRbFFRcEhHR2JETjlxYTFSOXN2S2N5a3UwTWdHWHVDdGVHeFpqeGdLenpNOXdwVWUzRjlKSHlFZFBzQm1SUkNDQjc5Zng5a0txdGhNc2hTM1lvSGN5OEg2d0p2Q2hqVEp6S25KVmw3WTRlVmFpNnZ2cnlR?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Martín Ortega, dependiente de una juguetería en Zaragoza: “Todo el mundo compra a última hora”",
   "url": "https://www.aragondigital.es/articulo/sociedad/martin-ortega-dependiente-jugueteria-zaragoza-compra-ultima-hora/202612221813411030117.html",
   "fecha": "2026-12-22",
@@ -1701,6 +2859,33 @@
   "meur": 0.0,
   "publicada": "2026-12-24",
   "leida": true
+ },
+ {
+  "titulo": "Los reflejos de una pareja del edificio incendiado en Zaragoza salvan a un menor: \"No dudamos en sacar el colchón de la cama para que se lanzara\"",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQMm9tT0ZtMUoxTHc4ckc2VHA2alYxSjB5aXJnQkRhcG8yZjZieDdnNFM3Q0xYTjhVZXBGTkh6Y24wZ0M2LWluOW5hQkJsbE1adFFOWHcwN1lIN0dUWEVpRmVUY29uYU9JMzZyZEFCd1hfcnYyWnY1dWFBaTBGbWxLMnEtMklnajFRWFExLVBNT1NES29mYjFVSDNESnNxcjc3cWt0LXpqQXBEcE1WZUotX1I2MmdMaEladmV1Zm9jaHktaEhrWXR4T2stclI3U3RtTU40WEZpMG9acE9GT2lMalIwRVpOSlR5ZjRpZHNPTllwMW5QYW4wcFhqMTRubmJzSkxybGJnVWsxb0t1UzNtT2Y3T05jNjVYMEE?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Los juzgados de Zaragoza prohíben las gafas inteligentes de Meta",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSEV2S2pNQXpIR1VoZzNJUm9LblFTdkVXd2pHVGFEZkp3Zm13Z3pfZXNnaUx3Y0hpbmFmLURiaks4RkdybGFUYXdWUnZqNGViSTA4RHBTdTJOOHBXTkU4ZE9tNmE1ZXZzRWE3U2NmSDBpQS1vT0lKYU5FTnRRY0JMZy1Tc0ctaXZhZHFYa0FMQUk5MTBrU0dlUE9Fb2k1ZTIxRDN6cFRMeXhycm5QR2dlWHlid3dmcnFZcXNfRVg0NzFxYWxxNG1BejlVQW1SQnFIbzFTNVlIRVA2dmduSVF0MGV30gHnAUFVX3lxTE5YZVBYYU9zY3VDMnFjYjZjc1luQTVMMWhOd19aaGlPY3g5U3F6dVZsMFFVOUF3RVcxU0dvUVdQSkJQRnBIbjA5cWRiSFJkUU9YMTZLWXNSSWdDUjZLc0hqQ0VVaHp1NTIycm1qZmhSMjRFcnJpTS1lcTFCUnp1N1o3bjZ6ekdFeEpDV1Vfb0t3bzNjQ21xTDUzN0hsMzZnX3FRdEFWdHMzTEcxbUstNkRtdjlVX1NjMERncE9LYmxLRnZiYmxUR1d0S1RyQWZMaElwVU0xd3ZoTnlsUlUyQWctMllhYmd6aw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Las intensas nevadas afectan ya a 18 carreteras aragonesas y la Aemet activa alertas también por fuertes rachas de viento",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVEFnSFhNR05MSFRpR1VnSUVHUFo1czRES05rQnhjdjV0REpIOHNTaHY1MHdWTlBoTzhjN0xCRzk5ZEVRX2daWEtrcGFULTFfUGh1V0ZSYTFvbVRXX2Z4dUFlVDhWTG5XY2pfLV90Q2RHWENwZFRxaFdTNFI3QWlXWjFJTW9jbFZHelVqUnQzWTN3bHlUVC1Na1MtTE1XRTlCM3hZcDdZLW41WlYteV80cUd3b1pRMWRjdERrdWNNcFVKREgza1B0UWhSYUpvVllkVjd0Z2F3bUkwQlVjUDFFcVV2dHBpT1pOV2NpX1cwVS1EaEnSAfgBQVVfeXFMTVloal92WkNrQzNKOXE0MlJZblRxaHVFS21aTWdvblFzX3B6M19NdVV4WF9fb1pWbDBKZkUxUFhTZUdZTjA3TzYtRTNqekQyRzBXUWtMdGdjaW5Mc1pmUlBxLVdzWU5PMHRSSXh6MG1HMm9jcTlVLWRCSHRMbFFESnZSbFVVV2xmVmVmcjBndl9YMm5OQnJ5MFBuU1NYM1lMZmMyQnFHQjlxSmJEdjlEdkdmWFY3clJ2WTNRc0pzS29IamNQaVFVekJzWllqOWQ5a1FCWVBsOHBhWHdDcVlFM0pEVkU3dkc2anhSS3NET2I2SjFkN0RORGg?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Las exportaciones aragonesas aumentan un 2,1% en los diez primeros meses del año",
@@ -1736,6 +2921,15 @@
   "leida": true
  },
  {
+  "titulo": "La tregua de las bandas latinas en las calles de Zaragoza no frena la lluvia de condenas a prisión: nuevo castigo a los Black Panther",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb3pfQ2ZKUlVhSnhSME15dTUwc3lvZUhwMnN1UlZjejFIcmh5RnJhUUY3QkttTmVrcTROQzdCb0t4X2VyLVdlbHdreS1PV2pWR0pwa0NFckp4MjZCX2s2Yms3S0tSU1VOX2I1ckdXT3RkTWJuT25yRldyZjhYOW12N0hZTFRNN2ZXU1BSQnBCeXluSTRYMkR1MzVscXBUUGlTZTZnYWQ1eFduaHFkWGt5dGJXV1VtRUFZWS01ZFhLbnFsOXkzZG1EZWRkNDhyaHg1NXJ5TDRNUENiR0d6U3ZNREhjSGhkRFhITnlzV0dlbG04c1BiSEo0X1ExM0s4S2tSXzZoS2RZa0prMmd5UDMwRHNFNXIzaFBQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La producción de Higos de Fraga crece un 29 % en 2026 y alcanza los 935.000 kilos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/22/produccion-higos-fraga-crece-un-29-2026-alcanza-los-935-000-kilos-2079211.html",
   "fecha": "2026-12-22",
@@ -1765,6 +2959,33 @@
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
+ },
+ {
+  "titulo": "La pastelería de Zaragoza que enamora a la revista de Vogue y se corona como una de las mejores de España",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjhCM2k2MVNFeWZtZUNsYWFaOWF3NzZ1TExVYTR0VUZySmppdHZjcloySGtaSl9kUnBZa1VXM2ZvbThrblJqbXlzdWVFaEZEZWljZG5Xak56T3VMVXJhM0I3dmZqMm50bzQ2NFlFRXFidndMQlgtZGRjdUltZ1RzY055dzNCOU1SbUNwdGtRTlZqZ2g2cXFsakU4a0twZWdzcFFKZThUamlFYWVIWGlyeG05TjBpaDhvejNBbi1oNXpFVjRCMGVMa3MwcVVHTGxaOGpjR1NXZFBVRlJuVG13MDFyN1FQVlVfMVY2ZdIB8gFBVV95cUxPdVR5ZWxFQ1NqOHVkZzB6X1NrMWc5MTZpTUFISjU3LUttSmtFSW5OZzMyRU8xaHR4T0NyQl9aaDY4VGhsS0paVDJqd1RTa2ZId081eHJqQXpTNjV6bzA0RHY0RTFEeXNwNlNZLUJZSV9TWXBlWld3MmhSSG5TaG9zVUF3eXhmR2xEWXhlcTRBeTFMLTFuNU1vMmV3Q055ZU84NjdkM2xWbXQtX3Ztc0xtdXhvU2xKSDhZVEV4WkxvWFAtZkU1UjE3aEsxTl80cWc4SDhpenQtbE16U09ZaXI3YlZNT2F3Y3A3SlVlb0ZVYWdJQQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La joven lotera de Zaragoza que se ha estrenado con un premio de Navidad en 2026: \"Espero dar más en el Niño\"",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUmNzRHJZMHdDcm91elJUUFhzRkdFWE1uSHgzSkZCbjNyLUIxQ0R6RVVNUmJBWDZXYmtucEJpMVlGQk4xZmpPdlhSdFdVbmlEQ1RyZGlqQmNuM2M5U1VNRFhfTmF2T1k2WFVUbDRpMDFRaDZQdGRlSVY1aU5CZU5lUjhMMFJPLU5BWHlidGw3MGhXY2ZoVmtQeTRUUEtXZ21BU2pSdHVyaXgwU0RvSWw5WHBGaXZMVVlMeG5pM2hKRjM5WEpxbGlnTlVfU3RzVDZEQ19ZNURCSmZPdkNIR0E?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La aplicación appCRUE de la Universidad de Zaragoza sigue fuera de servicio hace más de una semana tras sufrir un ciberataque",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYVhMNk5fREI4d2paQ2RGMS1DTGp4SGVfeTYtWTIyNmJoRXdLOXRscmc2ZTNpSHJ6X0hRZjQ2T09DblFaNVRlY29WaFBLNTAxWWh4TFhtaW55SU1ZS3VVWVlqck96VDQ5QnZkZmZ4X24yN0lRVHljWmdCVXBscERJR1R1LUZQZ2NqdWR1Mjg3WTRLQjE5OHhEM1E2dm9zNUs1TGpuWE00TV95T0x4R0F1NFNOcWZoRmNQVUpHQmhyUkc4TVZ2WVpacTdEa2c1aU1IQ2FmWDU0VmJnZ0hrazB3NXZqaHFrZzVheDdfcGRqNFhrdUxCZnIzeEw5a2pORDA?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "La antigua cúpula del grupo Pescanova será juzgada por ocho delitos",
@@ -1812,6 +3033,15 @@
   "leida": true
  },
  {
+  "titulo": "La Navidad en el Ayuntamiento de Zaragoza: de 200 cenas solidarias para familias vulnerables a una comida para mayores",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV05yRHRWRFNpUzRxNXI4cGk2a21iU2Fma2Z2MWN4b3dlOTQ3dWJfVm9Zbm1QMGlVclJpbkxFNXZWNUlKMUZPYXl5XzhhX09IeF9qcDk5bFkzNFZwZ3BXLVJqYjRJUURHbU9YOUFzaGMyOFAwR19HZ0dzM0lyMUNGVFhfZVhJRkU2dkxwQmo1U1ZKanVXMXhlUUZtRW5iZGZlZk5lS0Z4MGpsT2hkVVdlYjNYSlE0TGUxdTJVcDBfZll0VGZiUzZ4d3hpN29tenhzS3JwSWZJWWVaZ01jeUJUYzZ0dVRiMDhmMUlyQkpIUUdyNGhNbkxVSUxoMWpwZ0JxbVE?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La Guardia Civil sostiene que el cuñado de Alfonso Gómez Gámez formó parte del sistema de testaferros de Forestalia",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/22/guardia-civil-sostiene-cunado-alfonso-gomez-gamez-formo-parte-sistema-testaferros-forestalia-2079123.html",
   "fecha": "2026-12-22",
@@ -1832,6 +3062,24 @@
   "leida": true
  },
  {
+  "titulo": "La Filarmónica de Berlín despedirá el año en directo desde un cine de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa1ZMOTBrVDVCbnVncDh4emJBUGo2ZUJpQmRiR2dRdmM1Y1VDTnZzdGdRckNvRDlBRVZVZ0lYZVlTQ2dpVWhIZ2E4NVBEanFMZVQ2R3ItcTVqNl9ZUm5JSmI3bFlWME44UDNZaVZPT05jSjB3ZFdfSFhvalpIeERVR3NKZTNMYmhYOGZwZXBKSktqUmY2cmZSYXEwRXgzLTBSYVNKaFN3VkRTbUF0dVJpbFN3RWg3ZUE1NHN0Vk1QTlJQbmdaRnfSAcsBQVVfeXFMT2xiSTRRMUw4TmplaWhXYi1WRDhPZlhIamJWZVFCQUxYNHJqVHpZYjlBUXpmcF80eHF0Z3VOX2VuaFJ3Y18zR2RwZ3lNa25JUkNnejBlcnJ4TlhhWHNwU1NzZlh3dmQ0VGNMS1Z4eDNpekhqY3B4MHppNDhsNktfQmFoNnBlTVRIbXVvQk5SNEpYYUJpQ19BX0F1MTNZTGN3c05rNjBlTDFvTTlsVWJDYURhaWJNVEI1dWFtTV9pRjF6MFBTaGlOR1ZlN3c?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La Escuela de Hostelería de Huesca celebra 25 años formando a guías turísticos: \"La provincia vive un momento dulce y se necesita personal\"",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbVpWXzB6SmNZQ2VpMWxVWWtsYW83WEFocG5QaHZtR2pCLXhZWkhYSFVPZFVvVXg2UzdHa3dEc3ZTYmE4Qi1ZV0VnNEstZ3U2NGxlUzhzWVNUUXNRVVZRRUhsTmFhM0V1WVVGVUktUWotN2JJWEc3aFdDYmlfMXctejBnZDczd2ZaYjEtVGFNY2MwM0hvRkVzV3hCYzI5YjZLVnZMVmlrb2hncFJfSkVLUXNxQU9GV2lIWVhyVDJOR3NMWE9pU1VtZUF6cmY5cU9NdjhHWDM4Ylp3STdzUEZHbVp5OWo1Sm1NTUhncWVzcUdYUVBqX2hkcjZsVTA2WVpzNHVmdi1taVoxTEdTeGNvalc2Mk5BWTc3NHfSAZ8CQVVfeXFMTUlSOUN0NHh4cE04RFpVNTVDQVVtZFZHenZnUjJYMU40RHdmR3hLR2R4T0FKYUtiYWJOZHpiak4xNmQ1a2tILTI0REtPbW9BU3JERVlpRzhaaGxNbDlNdGpwMkI0N3FEZ3d0SmFQbDI2NmZjdm5jdVBaZDBCQ2VKRmtkQldlQk93cFlMN254d2JiRFRrX1VQZFluOVgyc055NnZ0LXBwVk5NSHFZcVpwMVJja2k1MmpMTHA2UnlHdWtwTU9ENWRyX0JFTTR1SnZqRmpLTURoUU1wdUhmeks1Nk82MTBlYy1xWXlDbUJyeHFxdzlILVpmVl91UDd3NFVyZERPWC1ndDc1eXd3R0pVc0N4UzZSMEZxRENvLUJfX28?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Incertidumbre en la Almozara en Zaragoza por las futuras piscinas del barrio: \"Las obras llevan dos meses paradas, dudo que estén en verano\"",
   "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/22/incertidumbre-almozara-zaragoza-futuras-piscinas-obras-llevan-meses-paradas-dudo-que-esten-verano-2078921.html",
   "fecha": "2026-12-22",
@@ -1845,6 +3093,15 @@
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
+ },
+ {
+  "titulo": "Hasta 1.200 euros al año por hijo: las ayudas de Aragón para las familias con partos múltiples",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZl9JdnlLQ3kxZG9xWS1nTkViSmd1RW1EMzAwZnBlYXFSY3ljQkpSVHhxWWJJd3ZEZzZXNmJLQXdpbmlIbmhDWHVyay1pUS1oT3JIQlotOWJIQzllZjVBSnlQLXpkcjdISkJlTTdBUlpFcEJ5aE9zYnJXYk1yQ3NLS3BLb2cwZ3pETzhWaHduM0NxSjRNVUFqMVR1QzNzdGs2Tjl0alRUSnppZk50emVtUHNGMGZyY21CY1NoM1pIMlBKa2dCQS1PdTdjOGlUQdIB0wFBVV95cUxQeE1MS1ZoMkFpbE9ORnQ5Sjh2QVp0aGpuNXZaTmE3S1paTjRaSkJncUtiZGlBR0dTMFdFY1VELXYtREhCSWY1bzRHak1LS1lTdFVTVi11b3RkZzhwaklfSDNqU05kLXBsYU5VQWpVcGNwamhQcHBxczNBN081LWdKcEIwaUZuX21Gd04yRXlSTndEcmprMGtFYlpxT1pkaWJuVi1oVVAxWUloNUdvZnV1Ui1uYWNfV1JoRkREV0ZVbDBtWk55ekdTWUgtUDdSZnlISVMw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Hace 20 años en Aragón: Penélope Cruz recibía la Medalla de Plata de Zaragoza e inauguraba los lagos de Valdespartera",
@@ -1863,6 +3120,15 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "Farmacias de guardia en Zaragoza este miércoles, 23 de diciembre",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUW1VMm8tei0tUTUzblJPLTN2NGoteGJsQWhxRG1ycGJISDY1eFE1bTJmOEJkVHNwZWJOZ3pqdkJHa0x1U3FMUkt2cVRmVnpWeDdrMHVCeG5EMGdtcmtHUFZTd1RoQmEtZ05FVFNUREFYc1Z4NkJYU245MEM1WkpGTE1oa1pIYy1XUjQwRGNDY052YUJRSkVxNGtxY3BBd1VVcVAtREFjUUNQbHRLak56NHcyaDRFUmZHUkw4Q0o2R0nSAcYBQVVfeXFMUERET2l4a3ZIbDZxSExCVlNuYjFIOVpROEItQjhIUnVGSGFwTjRxT08wVHR2U0NRQV9GZUdoSmY3SGVGbjJmb2RibUplRXNpcUFMSWF3R0lsVnVHYnpMSWp3ZFpJZ0tnd1ZKMC1ubFVLX2lNYkFoa2xKU0VZN1VVU1NrU3FYamFQTE5qLUlQcVcwdERLc013aWg0QW5hcmNBWUVNYndYdFhmZDJMTEJTOWpRUHczV2Vfc0xYQXpXbXg0RGlaWE53?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Enrique Bunbury, a los 59 años: \"Como no puedo abrazar a cada aragonés, les doy a todos gracias infinitas por su cariño y les prometo que aún me quedan tres cosas por decir\"",
@@ -1894,6 +3160,24 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "El pleno de Zaragoza tumba la comisión de investigación del spa de Ranillas: Vox vota con el PP en contra pero pide \"prudencia\"",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPa1Zzd0dUaXZuWDhRdmZTRWhXZ21DZlhFLVZCTUFyLTVBVGFzbld0YzJYRGJOZjVwYUhITDMwZ25la0IzNW80ZU0wWFBGNkpHNEpOODQ4THVGeVB1LS1jRGRWd0dLQmNQYkk3LWtoSE83UGM1LWgybWZQRldVdm51VFU3SFF2TUpPeXVxUmZmeTZZQjRuVWU0ZXp0dlgzTkpsd29Ca2dZdVNGTExvbGJabTZITGk3OXAxQ0liV3N5eXpseEZtek54MVFkOGpocEsxY1VFUlFoVThxaFAyOC10MWhlTEdGeTNja2NjcUwyWlJUWENhSkJyUEFEUGduVlVI?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El juez investiga si Forestalia canalizó comisiones de 3,3 millones a través de las esposas de dos exaltos cargos del PSOE",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ2JRZXRXRkpoVnljTGN6UktWTUI2aUhIaGpxWEoxT043czRiWU1XT3R5bDdWM05sZ3F6OTJ1bDJUVDZPS1U5WVRCQ183WWtIWGpyOXVkWUs5cWtfckxMcndZQTN5a283QXd6VlJyQWtWRDNSVTlUdUg0XzRYcUY3TUl4THIteFA2WldvMWMyUFdfQWQwYmlqb0Y2ekpINXdPeHJoX0FQTGg0NG44d1NOcUZTUFRRRFhiQ3RzZHFmQ0NYTDF6dzY0N3FPRndNelJvVXZ1VU9oVTlmQ2RrMXprWENBUUh0M0d3N1pGR2RIY1l6cGdrZkNJa01fQXfSAecBQVVfeXFMUEhmeENleUo0Y2VGYjFyQVhnVFMwbXR4b2tldkhhTlZZd1FDLVBaNnVUYUxDNG5jTkpBOHJ6ZldvRXpsemRZbEdSYWNPM2UtdU9jcFh0MHZQaV9JX1QwLTZvNmZYNEVWdy1WazAwNWJIX1duNWhUMTZRQmh6ek9BQXBZZC1nSHViTlhfVW14NVhUcjdnX1l0Nnh1aGRHS1ZtTWN1UWJuWmlTMGpEdngyQ3U2SzUtNVRBeTI5UnQyX2h1NXZDX3pOLWFxd0N3WVctR0t5WGQ0Z0FZN3g4eFkwOVd4LWx2cTVZ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El indulto al exfiscal general del Estado enfrenta a PP, Vox y PSOE en el Pleno de Zaragoza",
@@ -1941,6 +3225,33 @@
   "leida": true
  },
  {
+  "titulo": "El caso Forestalia enfrenta a PP y PSOE en el Pleno de Zaragoza: “La corrupción es un mal que afecta a la mayoría de partidos políticos”",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSzRwcGtnZHhVRDNKcXRYVEZKUEVPa1JSeFpwUE1OZlYzRVB3ZFZNNU5lVlZQM2NOYW9ockgtUjFsbzJrTWJySmFDOHlzQl9tVTdrUzNiTFJnYjlvUF9jMEFXQVZ5YVRfa1lvc2hoWTFPOXpSM1lQQlBKV1pXM1JIU0pYTERQZDNmRF82aVlLNDB1bTJ6NXRnVGM4TWFVcWNXdEZMdkE5LWtnOGRqOU9SSG9PZmJLRklUVDlHb0xNcDBEbGo4MWdXZVNZMEVESTVrWUVvMENrWDUwemdjY0E0a0tWRm0xRXdMYWtiMzB3ZnVYRlBWdERRZGpaQTlJN2hWeGlOWG16WFPSAY4CQVVfeXFMUDlsX3VOTzFzRVY3amt1Q2k3eklISGZiVDlzQTlSeXFhc2hwNE9hVVRJTTFaZUEzWm5oa3FyZktFUC1Hb2NTclYyLVdvalNRZWtmZVRxSnp5NU5vUFkzMEI1bW83bExwU0VPeUR3R1pnMjBTcE1ZODk5VldkZ1ZwOHdUTnpVTVo2eGFCdHJaYmVjVTVGQnlPeDVDd0w3dEgtUTRUMmpUZENydzBqbzFZOEhQWmZhNmU0M0E4MUM5WHFNTkJLSDR6NmdXVTRPbXVXV0NFYVJtbjdyc2pxZWluZkk2ZkVMcmFBangzZHRTTlk3OS1XYm9KUTY0OGNYTG5RTU1QMEJqUnFENTZVbTV3?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El caso Forestalia caldea el pleno de Zaragoza: el PP 'acorrala' a Ranera y el investigado Gómez les echa en cara la Kitchen y los discos duros rotos",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUEJMUnE4ZjhRZXdKVkE0YzNCWnJKTEZ6c0lmODhZUFlJeld5N050VENXNTdwemdFNHo3RG9yRVAxbENHSjZweTlVMUlHVm1rSDFTVzF5Tlo5M1VOR2RVdHloUU5TUUtjMUpfRWlSbTJOZGFTclJ6Vmh6Y3pmNU1WUDdxZXN6RXZGTzJtOFpSd0dPRVZkelg1THlKRTA1cVpYWFV4VjMzMUZ5dDZaQTlJSFRzRDZRdGFZcFNYQ0EzeUZJSTlGajVYMExSUkxFbm1tMm1MSnlIeUpDdjduZm1CX3VRVExKY2QtX1ZMelBpNHVpTHBqN3lyR3dBTE1NTEJfQVJUYmNrMldEdF9uTEJGSGtZSVZZTl9pdHdJ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El calendario de los Bomberos de Zaragoza que enciende las redes llega hasta \"La Pija y la Quinqui\": \"Mi última lectura del año\"",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTm8zUnJQcy1kQXdOOE9zaU1tNzVMY0IyLUhHNHRjTjFNQ1Y2ekFnQzlxU2NseVZnWVVObjR1U3FMbFBSOHdVTU1uRzFzZ1pYdEc4NWhsbDJ5bEdLLW51SU15SmRVdXdsS3RPeE5aX3FKbVdFZUFTSUZGTTVzUnVDQ3IxUWNFLTJqUjFnZlBKVUliRkJPd1Jvd09ubkplTlRjOGNGT1Z0SUN5ZDlrcWN3Q1lneUdYd0t1OXN5MllrOTJiTDNqMUNmYXFGZ2F4MEJfeTIxSVEtVzZYS25ORy1JaWpkQ0s4eG91SEdDZ2s2Nk3SAfYBQVVfeXFMTUpUakRBbXZ2NnZsZHpwc2hpa2Z2NTIxWExzRDBiM2phcFFCRVZ4WVEzaktEZ2ZVRDFzdm9UZE10WU40cE1ET2hvcVlfOFVnTUZONWU5UlRWTy1FTk9uWlFVc0lYZGE0eXZ1YlBtNVBQVGdDc2txNTJfTVRMTkI3YjZTN0FDUTdja1pqRW5xeXlVTFloQUhTZEpOMFo0RTZNb0VjTHdWR19heGlHS2RWMy01MXJDa0M5bzJUNUZ3Ukg2Q2FqbnVmSlQ2WDBIc2I4LWJxQUt0ZEZDSFpHZmRrUF9qaHNSdDNuOXIzWHdaX25MUnVQLXNn?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El Tesoro eleva a 60.000 millones la emisión neta de deuda prevista para 2027",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/22/tesoro-eleva-millones-emision-neta-deuda-prevista-2027-2079149.html",
   "fecha": "2026-12-22",
@@ -1969,6 +3280,33 @@
   "meur": 0.35,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "El Gordo esquiva Aragón, pero Zaragoza se lleva un pellizco del segundo y de un quinto",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkh2VU1nNEcyTWxyeVp0MjF2RlZHeHAxR0NRQkRiamJxMG5GS0RRUmR3RmFVR0dmZnVkS3dQYXRMckx2Z1VzeXd5R3RKbGdwXzZpbmVXYXdjcGp4RmwyWXUyZFhOcE9ZeG0tM0RQeUc5V1dmNGdTd25XYThISDhNZjB1R25Xa0JCUDdHWURYeVRyLTlnbDdjWEp2NzZSSThDN2pZa3F5SHVjeVpNbzhxY1RPYlhRVGYzNV9PLVpnbDFMTUUxWEhtdVBYZlJKd9IB0wFBVV95cUxQdmk5Y2dzREF6aV8wWlhUS0NNbloyZVlJQ1hEYlVneG4zN052U3FnNjlCTTQ5c0R0QXVTYTZsdVE5NThkS2xNVDRJRDhyV1d3NlJGbjh4T0dLZVZ0bjQ2SFNRTUZKTEVTZUg4YlpYSVAwRGd2djkzZE5DLVI5RmhvYnRXb0hMREVoUlc3R0lPOWk5RWJzNmstY05odEk2NE5oM3BoOUlRUkZKakpQUldoa2FTam9xN1FIU2dSaEt1Q1pFaVd2cXBxRy0xekY5Ym5xWFM0?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El Gordo (11.076) pasa de largo de Aragón",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRTV4TVoyRjNVd2RubnFWWFNtbkU5dE9TcGNOckVMSl92ZzlCZDl1c0ltS2pUaFREbkpyYzBmcjRHeHFVS3p4dU5LOHRDU1NaT2VnaTNlQVRwd1lyeUUzWGZNSGhwYmFfcE5scmdfSHhBN01HVjVVREFEb3ptd09JbmNuNUFxaTM2ckc3aHRpMjhEVWwyUVNWVktyVWUyUQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El Gobierno de Aragón crea las 20 plazas de APN comprometidas para 2027 pese al inédito bloqueo sindical de la Mesa Sectorial celebrada este martes",
+  "url": "https://www.aragonhoy.es/medio-ambiente-turismo/gobierno-aragon-crea-20-plazas-apn-comprometidas-2027-pese-inedito-bloqueo-sindical-mesa-sectorial-celebrada-martes-107513",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El Departamento de Medio Ambiente y Turismo recuerda que las medidas planteadas son fruto de hasta cuatro reuniones técnicas entre agosto y noviembre",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El Gobierno de Aragón aprueba este martes los presupuestos de 2027 con solo cinco de las más de 2.100 enmiendas que presentó la oposición",
@@ -2009,6 +3347,24 @@
   "leida": true
  },
  {
+  "titulo": "El Casino de Teruel explora en un libro el fin de los imperios español y portugués",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUUzeTFpT3VScmY2MEpYMExXcG1OWW5BNVZOSC1XUGYzdkxyUWlEWFpNc2djbnRpMDV3eDd0ZTZhdW1HN0Z0WWo3SEFYZndJSnFBRzhFTUdianFPanhuRVZOTllmTTRxZTM0LU1GOUtMR3R6ZjhpeWRkWnpRSjJhc0VyZjRSaFFpVnZRV2g2U3RkOFF1a2lLdC1YRlpybjdjY2M5UkFodzF1bGMzODdHaUFYZ2MtQVpvX0Z4T0pKSTBXbC0xX3B6ZXlzQS02ZWV60gHWAUFVX3lxTFBVcDVYSU5JVHItOHRzZ2M5V3lXbXZnOWwzY2VPUkZ0V2FiMVBlRzdVRnVORmFJMjYwR04xS3F6Xy1rVHVEVWU2emx3ZjhYNndYdEJIVXB2eHlTbklhR09IY1RiQWprblpSTEVER3FfcHZsalpXOTFPWGpFYmZhOUdmb0czcW1xNHRENE1wOXVSVHVHa1ktMlR2RUdrdm5ZX2tRY0FwYTVPVlJYS0kyV01hVE9UVXZKTVcxTmNNTU1WSWoydnN4d2daSWF3WVRIWEp2bHh6aHc?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El Biker de las rosas revoluciona las redes desde Zaragoza regalando flores por las calles de la ciudad",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPR2MyM3hBOVUzTmRoNmNqck5IaThCZHJXeDdiTGNXbl94Vl9ncmJiY0E3d1dmLUdLLUFXaTVNUDE0b1YwZkpaTDJhdHVfcUFIMEN3QVJ6TG4zTTBJVy1TbUQ1WlJRSFR0bUVEUE5Vb0ROMVNCWnJzNmFzaENwX3BhM096eTUwcUdkanp2dFBtbmtIOUhUQWxSQ3A4V3hOa0t6TEZRZE4xLWdHYmtsN1lfS3JOYmg3QUFJNVdLdWZ5aS1qdlJMWGR4SE1OY0RXc3k1TWxkeWM1b3dRVnloeEhIUFpXQnQ5VXB6X3NYTV9ZOFRlNjQtM3c?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El BOE confirma el cambio de cotizaciones para enero de 2027: así afectará a lo que cobras a fin de mes",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/22/boe-confirma-cambio-cotizaciones-enero-asi-afectara-cobras-fin-mes-2078885.html",
   "fecha": "2026-12-22",
@@ -2021,6 +3377,24 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "Dos cabezas de hierro fundido, de una tonelada cada una, rinden homenaje a la confluencia de los pueblos que habitan un barrio de Huesca",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOS3Q0Nlpkay01UFQyTW5xWVE1Q195RTNtUUtNVmF0U1RsN2trWTZ2VllDN1pyLWw3VUs3UHZVVTZaUmFTbjdkeUFKVklUMENKYnBLWWVKU1BRV19hT2lBVk9McDdlSGlGNmlod3FsZHJqR2l1VGE1QjVwN1VFZllFUlJ5R1BQY3liMDF3WHYwT05SckxHVXdKckt5Tnh5U3I1bHJaSExtSUFrcjhOZ0VsQkZMakFScFdGb3IzUnZMTHZEQTVWaHJHdEthT2k1MkJ4QkloSXZ1dG9YZVBOaFBpV0l1TGJoU1pjNmJJQjRaRWE4SDg4OXFmWHhNdVNHME0yQ2RqNmYwOFg5dkhQZFhRVGd1WGJpdw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Descubre el potencial gastronómico de los ríos de Aragón con la trucha arcoíris y el esturión",
+  "url": "https://www.heraldo.es/branded/descubre-potencial-gastronomico-los-rios-aragon-con-trucha-arcoiris-esturion-2076308-5.html",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La acuicultura española pone el foco en la riqueza de la acuicultura continental aragonesa, con la trucha arcoíris y el esturión como conectores de la tradición, la calidad, el territorio y la gastronomía",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "De la llegada del tranvía a los nuevos comercios: Zaragoza pone sobre la mesa el futuro de Arcosur",
@@ -2053,6 +3427,24 @@
   "leida": true
  },
  {
+  "titulo": "Cuándo terminan las vacaciones de Navidad en Zaragoza y qué día vuelven los niños al colegio",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX0w0bXRidllUUmpEazkzMzR0alg3Z3ZpTzY1aXlHdHRNQkFqYmVyZzJYVnRRVTJZcEpFczVnZlhTMG9PNFJaSWhUdVBsd0NRTnhLSktKdVZqdlZRUE94eV9DMTBiOTNuTTMzRXZ1Ykoxd3RocDVQYTR1dzFUN2E3d21ILWRxbEhsWEViejhXWmpHUmwtZloyTnVJTEMtRllaTFR3QlFOeFctdXU2a096cFoycnhTdS1jc1pLdFdVQ2d4SUh1QWl0VHBRazB2eGxaZG1ieGNGZ0NvS0VHQ1JzcUhn0gHnAUFVX3lxTFB4YTFNV2JhbmNpa0FOOVBZQkZSSzctcEhsUnVFa1RCNEtfUkg3QzJoNk9XX2dTMmM3bEEwQ1dzb1prOVZNdlBXRGlJUXhqU1dEMTJFWkU4akhEaGdDNjZfUnUzcExfSEFqZzNERVQ0V3JDWVJtbWQ1WWVnMWY4eUFGc1R4aE9FTDBGbWp6ZkZMYXFUeUVzdE5YcTctVjhrS3JsdlRGck5NdUhSdTkwWnEwaS1zaGZCYzhOM1hKMkxVb3RmeU9IdjlJS1R1Z3pZRzdHS29PcWROY05CdW13enpqS1BrSjRwYw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Cortada la carretera de Graus a Bonansa por un desprendimiento en Huesca",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZTd2S1I2a183MzRJWkQycGlaQzloY1lRbUhiRmdTSk9SRmpKUi1WTHhibUpDbG0tWXd6dGhuN291a1A5TTY4bEpBbmtqX0ZjN2RTRDU1TmpGUUhscGhuS1dfeUtrcFRsamNqQmNESVAtNERNWGdXdmV0UEc0Y1FwMUMyV04wUUtqYUNuOXY5Zm1fTlB4cnlOSnV2ZmMzd0pUcUtOei1oSHVteDN5S0Y4X2tNMkdrVjFTMGtsTDVyVGVsZXp5Wl9zMXpBQlpxb0tCVG5KdjlwZHJRM2tVMlHSAeMBQVVfeXFMT2NpdkIwbHV2d04tZ0dDYkNXclRxbFM4eWlrTTBfTmoxUnNxcHdZVHk4UXlnUXRSc1BJSzdreTNMMTEta2tkX1JtRldIdl9UZWowSWw3VHZDUnJuaG8yQjJTbzNjYU5VUjhaa2JORzZGUm8tOTZOUlN5M2tLcVJRdUlQelVqR0U0TEF5TEF5WEZPaXBSUGllWURpUXhPVi00cllSdjZqUVhGRUtGd3dmODN5N3dxVWhHY1k2N1g4X1l3MXYtYlNZYjBITXhZWDhkbUxIOEZhTnVkaFhBT0MwYkZuYUU?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Caso Forestalia: una factura de 3,3 millones bajo sospecha",
   "url": "https://www.aragondigital.es/articulo/politica/rastro-dinero-caso-forestalia-factura-33-millones-red-empresas-sospecha/202612221247371030048.html",
   "fecha": "2026-12-22",
@@ -2073,6 +3465,15 @@
   "leida": true
  },
  {
+  "titulo": "Casi diez días en Urgencias esperando una cama: denuncian la “saturación” del Miguel Servet de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWUVRYzRFUXBxdXV1SzY3TTlaQ05XMVI0ZEY4VEJweDUxY2d0cElwSmZackxBNGF3Q1Nzc1V0NV9YSWpzVG1TSHBYRWRjWVBPTVV4X2FDWnZBaWljbzNoR2t5RTJESkJ5ZE83M1pSR1hFTEM5TFRqZm9jNVFoTmF6UVhxczFMNHphMnZ5anQ4ZFlzcVM0TnpxcXNUaVg4c0ROckVYMFdXMVpQN094YV9tb0dZYXVZNW9acHF6VnJkX2RkVWc4bnEzTF83S0phNmNfWWVaTGlBeVc0aFFrT0ZOVnprS2R6ZGQ3V3dEV9IB8gFBVV95cUxNdjZDeGhneVpQbWVpclE4S0hkVFVXZkpMME16SF9sY0hoNk9vZ3JOYTl5YmEwRTZCYTVmdnBudlAxXzM2QjhJYkdFbFlVQUl3TmI5bDZZQmhkV0V2aktHOUFBY3ZzaXhWZ0xpWnpzaFhSUmF3N3ROWXltSVkzSmt1Y042SHFXcEI0YmdBQWs3RHd5STlSOWdoNlFQMDBmNXpNblFiektKQWx4MU1mREV0T3NzakpHckhCZndqRXVZdXZ5Ykc2ekJaMUZMSEJvbEh0UURKZU9oZXdmeDhDZmQyNHFzcGhWOXB6N280c0lPQjVoQQ?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Azcón saca adelante un presupuesto récord en Aragón entre críticas de la oposición por aplicar el \"rodillo\" y \"someterse\" a Vox",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/22/azcon-saca-adelante-un-presupuesto-record-aragon-entre-criticas-oposicion-por-aplicar-rodillo-someterse-vox-2079285.html",
   "fecha": "2026-12-22",
@@ -2088,6 +3489,15 @@
   "leida": true
  },
  {
+  "titulo": "Así operaba la presunta trama corrupta de empresas y testaferros en Aragón para la adjudicación de proyectos renovables a Forestalia",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWS1qN0FnZFRBRnZVcFdjNDRkcXRwMDBETzY5LXNvU2JFNUk0WXdtVzBzYkY1NHM3azVyUGlIcERhdVVReDkwVFlBakFQcmtIOEVEbzlvTmlNYjlSNkxxc1MtdklkR3BlNjJCVFVoOHpUYXNHZTBERWs1S0tkUEpNcjlOQTlIaWcyeVJCdGh1azZEZWNWdlUtVDJaUDN6bnNYbVl2QTBFdWcxS3BhblJhTU5iNm9VU0thTXppQW1sekpPS0FiMzdrdVZwbVdGODlqck1uQmViQ3puZUZGeWcyM0JxNV9kRkhtR1phUlZ0U0dXSlc0NXFNa2FTcFdoeElR?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Así funciona la nueva sala 4DX de los cines de Zaragoza: las butacas se mueven, llueve o nieva en el interior y puede oler a chocolate o flores",
   "url": "https://www.aragondigital.es/articulo/cultura/asi-funciona-nueva-sala-4dx-cines-zaragoza-butacas-mueven-llueve-nieva-interior/202612221933561030157.html",
   "fecha": "2026-12-22",
@@ -2101,6 +3511,24 @@
   "meur": 0.0,
   "publicada": "2026-12-22",
   "leida": true
+ },
+ {
+  "titulo": "Aragón saca adelante sus presupuestos de 2027 con el pacto de PP y VOX pese al rechazo frontal de la oposición",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcGNGN243M1k2ZnNRWUFwcFFsUHFMWGk1d3RBdEpVX0s0UVdCZ0Q5eWZRN05ucWg5WjdtRUVWdE1QTm0zam1rak5ocGtuM080UDBiTURKYmlSVmVXdmd0U2diVC0yWm9ZMndxLV9VYWE5NUF6bm41M0pRTDJWbzQyT0daOVJKNnowRnU4c05sX2hZdjBMOWFGbUxmWnA5YU0xeFgxeTBTVlQ0Wl82dEllRVpOdFRPWm1LbE1FRGd6aUtjbk95UXhtd19jRDVLdGNZZkpUQlJ4SG1aeVZrc1ByYnBqMURsWDhVejA2REpwYWhVS1hObGcxMFI0LWZiRVlOaWJsemxvbw?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Aragón presenta el nuevo sistema de inteligencia artificial para anticipar fenómenos meteorológicos extremos",
+  "url": "https://www.aragonhoy.es/hacienda-interior-administracion-publica/aragon-presenta-nuevo-sistema-inteligencia-artificial-anticipar-fenomenos-meteorologicos-extremos-107506",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Hoy",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Aragón clausura el proyecto ‘Miradas en red’ con la proyección de los cortometrajes creados por jóvenes para prevenir la violencia contra la mujer",
@@ -2123,6 +3551,15 @@
   "leida": true
  },
  {
+  "titulo": "Aragón Radio y Fundación Caja Rural de Aragón cierran con éxito \"La noche más mágica\"",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVFmaEM3T2ZvNXhMUGJ2cEVyN2FteHJ4NWE5UjlQUUlfWXVnVmhvV3ZwTlpuVkN6ajdfZmxHU2hQSEtxeV9zMnYtcms4bnJYbDNiMDBSMXByOE11NktwMzlEX2lTQjM5WTJzMDBqODJPdkJ4bE5iSmJnTEZpTUl4c1pwQmo5dGU1UmszeW5wem5lc3JJYTUtTUlyTUEwaDl1bFJaR01ZMGRZWXpfUGlmX0xwWEs4WFFfTk1mNnpOUWpma1UyckZNZGEtMFRpWVg5TWlaVVBFY3FqRkgwemfSAeMBQVVfeXFMTThiYVUwcXVyRjdUMS1ONmM0RUhDVEdudC1NSGwtOHpaYktMV0c2ekdsRGlNcXd5TEUzdm1ocmw4UHdJeFU3eTcxVTJRTm9CcjRmQkpVUzZsMEUxaXJHVk9QTWpIVlRjcGRFTjRoWUptNkZZUEZJVllTZl9kQ3NNU1VPM0hDLVotcG9XekZjNjZfbW9RMDZtR1NpSFZ1WkNCUU15blNQTHVfQjVCUTFDbWJucUFBRllCVzRaTk81ZmlXRVZzOUpnVDd2bkNCbzFubVQzSmhBa0RDXzM2YnhRV3c2RmM?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Anuncio del Servicio Provincial de Zaragoza del Departamento de Economía, Competitividad y Empleo del Gobierno de Aragón relativo a la admisión definitiva de la solicitud del permiso de investigación \"Valdelaviña\", nº 3.596, para recursos de la Sección C), dacitas uso industrial, sobre 8 cuadrículas mineras ubicadas en el término municipal de Codos (Zaragoza).",
   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42044",
   "fecha": "2026-12-22",
@@ -2132,6 +3569,15 @@
   "detalle": "COMUNIDAD AUTÓNOMA DE ARAGÓN",
   "recogido": "2026-12-24T14:41:50+01:00",
   "pistas": []
+ },
+ {
+  "titulo": "Agricultura cesa la vacunación contra la dermatosis nodular en Aragón y Cataluña desde el 31 de diciembre",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd19qN2dodFU0dE15VDlBTXFVQUZrWWRnS2lqSzl0RnM0QzA5d281UTZabUJzeFVUZlJISVI0ZU9ZU0FWVFRyalZQbS1HbHVTcFl1YVlBRW1JYVpoaGNhWjhnei1xUjFzTl9oOFYyQ1E1bk10ckszLUtuM19pSXV5TWJQSDNHN19lMU8yU2huNkpfTnVSVkJaaU50eHlTN3p6WTZxbzZFbGVaMTdBZHQ4UktFLXdWQTNhM0ZTLTRDQXpVQm9MQ1HSAcsBQVVfeXFMTldxZU1qS3dzeFFoRE0wNk9YSHVMY3RyZjN4TEdVWUFScGpGSGNoU2tHY3JFa2wtQVhoOGQ3R0dfN0hYb3l6UXJncHZReHpqQVBLaDdLMl9kS1g3ZnFoYzFqMlF5ZlAxRjFEOXFsWUtzTUk5dmxFLU1iU0VuLU85YjRkS2hPUUZUZE1XZlFrUmRZMGdfbXdscE5sWEJOMXhDRTlhYTJEdXFMbGUtNWE3Wm5naTFlSmk3Q0VVSTlvVEhERThoVXRQNVAyOEk?oc=5",
+  "fecha": "2026-12-22",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "ANUNCIO de la Dirección General de Planificación Logística y Ordenación del Territorio, por el que se somete a información y participación pública nueva documentación del Plan de Interés General de Aragón \"Instalación de un centro de datos en el término municipal de La Puebla de Alfindén\" promovido por la mercantil ACS DC Infra La Puebla, SL.",
@@ -2153,6 +3599,15 @@
   "recogido": "2026-12-24T14:41:50+01:00",
   "ficha": true,
   "pistas": []
+ },
+ {
+  "titulo": "“Para tu amigo invisible el mejor regalo: dona sangre”. El Banco de Sangre prepara una gran campaña navideña de promoción de la donación",
+  "url": "https://www.aragonhoy.es/sanidad/amigo-invisible-mejor-regalo-dona-sangre-banco-sangre-prepara-gran-campana-promocion-donacion-navidad-107481",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El Banco de Sangre y Tejidos de Aragón entregará regalos y realizará sorteos especiales, hará colectas en hospitales y centros comerciales, así como una jornada extraordinaria de donación de sangre con la Cooperativa de Taxis de Zaragoza",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "¿Quién es Miguel Carreras, Premio de Honor Empresario de Aragón 2026?",
@@ -2188,6 +3643,33 @@
   "leida": true
  },
  {
+  "titulo": "Zaragoza tendrá dos domingos de museos gratis al mes en 2027: los espacios programan nuevos espectáculos",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPb0VlZHY4RlhGSXF2R2pTTGpKTVFWckdEcV9UMnl2dk1JMkZncUJpOXU1OElnZ3ZlbEpqV0E0NlBHc2dPdjJsck9YZmJCWXY1d2hXVW9UWWFjLWxGTUg4djJTVzU4Q2c3Z3NZWkNtUDZ4aTF6MU52RTFFdkpQb3JBaVliNjRJZXZaVkN1d250R1FESThtdF96YVdzUlNQVjRQRzNLX0tscUQwbUsycnRwUjB4Zm9lM3NsUXlJUlZraWNfbVF4cXVOSWszaUd4WDVwT0l1MnpleEFNR2lsX0FBLW8wZzVJSFlLSVltbXNxalM4OUk0ejM5LV9Oc2ZaVk1JZzY40gGIAkFVX3lxTE5mOURfOUM3UVJOcXZmWldoVjVac3dzTFpib2xvMVFxV2FhNno1dDhOS0dWM0lNSzBtZS1GX1NsT2sxX2lkNXp2ZkMwdU1RY3VMQU84M2FHeWk1VDkzWjhlUlp0aTJZSmpKWWFyTzRpVm9GaGJkRTdJUUE2aGlOUHBrXzd2TkdTbk9GR0NVX25idDFPX3dETWhLU2FaZHJYQlBySlpuMHdKcGg3bl9Va1I2cVU1NjFLdGVXaGx3NHRvaDZpMjQ1ZWtpWVUzQVlhWXlhZGRxaTRrWW5PYnVyOExLRXJFNGV2TnZSZXZCNEZGNVRFSkhLMDVKeUY1cUEzZHIteGUtNlU2cw?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Zaragoza reitera que la DPZ debe tres millones del convenio de barrios rurales: \"Las obras están acabadas. Está ejecutado al 100%\"",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnZCVFc2VHZ0UEtmaG02c1dsOVNSUUZJMDh6SnJOdEVSS0tsVGF4c0lYVmNqOE1OcUtMX05Cb0oyQlhENnNMTm9vWWtuelUwakEzVXZGS01aUUxMcFhzcl9kdWFPSXB2SFVDdjhVTE9OTGFoc1FRd2pBR2JlZ0lqaXJXWVZ1N09MN1lZMzg5UmpPVldPaXAtd3FKOERncWktS2NFOFlPbVNVRWJoQkwtRFpwZHpWc0kydXNfZzhPNlFUYV9oZTlqVDNIUXhQWWE0YUU2dl9TN3RTZFdOSjJKSXpGVXpwMjRWbnNsZ1loQWhxSXBZRW1JSUpfNTZ6TDlsaVp2cDc5VWg0QXpIcmNWWWRn?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Zaragoza estudia implantar el modelo Barnahus para proteger a menores víctimas de violencia sexual",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWEo0RVp1RFQ1LTIwaURsWnZWWENhRVJwMlVKMTFieGpOb285M0dIRncxMktOcTZDMHd6YlZha0NwUjdVUmk1OGYwRWx1Y29Vd2pQdEhSTkdQZDlJZ2tLWXAxWnllenlSNDBVd0hpVFVFbWRCT3g1dk5zMm5XU1BiNE1MVHBibWt6YnlwTG91U05JQXZIQlg5dC1sM3JyRzdfZElyemVDekEwUXhhX0M1NUdoalhzMmFRU1RobG5nUzdZbEZxM0FHdXBGZ3J6YnFRMmlqUF8zOUdNaWtMV2VsOVc1XzNQUWhrY3Y2ZFZzdEhCTWFoYjYyQ1M3WkRDYUFhOG1obHM2OTFPdUtodGg4VHNBSmjSAZoCQVVfeXFMTjlwcjRSVWVHYXVaemhiYjBzZnZLWGlERHY0dmxaN2xXTUdvYWkyakk4WXZ1RF96SW10SDNOTVVRSnZTUVdIX2t2eHJ0MHA0V0x3VkJVb21tb0I2RmlxZDdFeGNpaWRfUlU5dXZRNjRVSW9tNUd1YkdhcnVXZDVKUm1WM0ZTeWs5TzJFN1V0bC03WmJrVHN5T3NPZHhtdklTa0lQUW8yYkdlNUJrazhObExsQ0JOYkJ0QkUyR1R3a1dpd1lqMjlRUHR5aDVncE5iOFE5SEVzWUdKV1U4cjdjRjl3eFp1WkhZNW9QaDlYNzNTZmRKSE9vTFlFVThnSEV0Z2llVTdjTFoxcmwtMEQ1ZFZzQjkwdlo2cFlB?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Zaragoza destina 2,6 millones de euros a ayudas a autónomos y pymes y garantiza una nueva edición de Volveremos",
   "url": "https://www.heraldo.es/branded/zaragoza-destina-2-6-millones-euros-ayudas-autonomos-pymes-garantiza-una-nueva-edicion-volveremos-2078002-5.html",
   "fecha": "2026-12-21",
@@ -2216,6 +3698,24 @@
   "leida": true
  },
  {
+  "titulo": "Volta, cocina africana que une culturas en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjR4UXg5RzJlb0JBVGNSRVZId3UyWFc5RWdJM2xrMnU2ck9zTlgwZm1vV0ZBV2JXRWwxbUhMcWxHdVJ0cjNzZEJ3T3U5UmFpaWstU3AxTFY4aTZZNmJTUXZYWDRQVkF2eXhBeklHRGozYzlJd0R2YnpVaHU0dnNkUk4tbzYxbDZUbDFKVHBWTmpCVHoyS3U0SkYyYXVSelQxVlNhallBNFZ3bERWaVRB?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Vivir en Zaragoza, Huesca o Teruel en 2027: cómo comparar gastos y servicios",
+  "url": "https://www.goaragon.es/vivir-zaragoza-huesca-teruel-2027/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Compara alquiler, transporte y suministros en Zaragoza, Huesca o Teruel con un presupuesto de ejemplo. Consulta cómo gestionar colegio y tarjeta sanitaria.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Una Lotería de Navidad de récord repartirá 2.870 millones en premios",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/21/loteria-navidad-record-repartira-millones-premios-2078786.html",
   "fecha": "2026-12-21",
@@ -2228,6 +3728,15 @@
   "meur": 4100.0,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "Un taxista de Zaragoza acaba en el quirófano tras recibir una paliza por aparcar en una zona de carga y descarga",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenNHNG43UGdPOVJmQlhNWFpqRHRXbW5wS0dfakwzUVQ4WUFfeVpHQk9vVGM1ZVZHaWprVlI3WmFUZUdMeWhJZVlMNmFlOC1vSk02T1dpMW9CT2NEdmxpdHU0MldLdGZ0SGpQZG9aRlJfdHFqeVBVWjk3X1BGUkpzclhsdzg4Z0NnQVZSSUlabDU2Qk1HQy1Nd2RVVVFwZFBaanRZZl9xczVVT0pJemd6aU5iWG9rWTloVnZ2TDA5b2FHckQyYjFZNjd3eWltVGtNNzg2VDM4aU1yT2tqV1RvOHpaUk9RUQ?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Un ciberataque colapsa Avanza: la caída de la app deja a los viajeros sin poder recargar sus abonos",
@@ -2311,6 +3820,15 @@
   "leida": true
  },
  {
+  "titulo": "Trabajar en Aragón en 2027: cómo buscar empleo y comparar salarios",
+  "url": "https://www.goaragon.es/trabajar-en-aragon-2027/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Cómo buscar ofertas del INAEM, comparar el salario bruto de dos puestos y organizar los festivos de 2027 si trabajas en Zaragoza, Huesca o Teruel.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Sindicatos y empresarios apuestan por el diálogo social en Aragón para impulsar la formación, el talento y la vivienda",
   "url": "https://www.eleconomista.es/economia/noticias/14038611/12/26/sindicatos-y-empresarios-apuestan-por-el-dialogo-social-en-aragon-para-impulsar-la-formacion-el-talento-y-la-vivienda.html",
   "fecha": "2026-12-21",
@@ -2319,6 +3837,24 @@
   "recogido": "2026-12-24T14:41:50+01:00",
   "ficha": true,
   "pistas": []
+ },
+ {
+  "titulo": "PANEL DE LETRAS: refrán o dicho aragonés (11)",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdmcjVOZFFLSkZjbTdGY1J6aGtibGR5SzV6UEpJTi14bDM3V2I4RGJfR3FhLWFWdU9MZ0ZuRjdhckQ2cFd1dFpkLWdWb3N4Y0xfdjB2ZTlvNWoteDdLUEJBcUFRUDFZYy14SmszWGMxWF82aEVoUXR4a043VmpFakUzeDBjekpGX3FvYlJzeGlpT0J6ZzJRSUw0T2FvTjNuRGJjR1NsSnVneXZQMmN1bGlvTFo?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Natalia Chueca cifra entre 5 o 8 millones el coste extra para Zaragoza de organizar el Mundial 2030 a sumar al precio de la nueva Romareda",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORzJSb1NkV3hyNDRwM2RvWTdxcHVrd1R3SkJvZGVaQTdGNVdjcklhTW9TWHVGYktGNEdvNDcxQVVoMzhoRnpELTZ5elludjNIZVJjMkJkdGJXZEp6T1ZOVFBKbjhhU2w1dzFoS21YeU53TkVORFo2bWVDUTBtRHg4dm52a0F4QmpRVzZ3WlRURWJNSFFGWV9xaGJQX0Q4LVZ2QV9RSEo3QUtJeTk0NENzTDNIOWg4SjNTcFkzeVk2MXJsTHZLOHJ5aE9ZNnJaT1BPTWFZc3Vmb1V3ajNBZURCRDZqNzgyamphMG9oeFRHdTNfZWhySjNrV3JfWDdGNWJId1pFMnczQ0N1YThpNWdKQTBpQTdSZw?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Multan a un bar en Zaragoza con 3.601 euros por sobrepasar los límites de ruido y por medidas de prevención",
@@ -2335,6 +3871,33 @@
   "meur": 0.01,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "Los vecinos del edificio desalojado en el Arrabal de Zaragoza pasarán la Navidad fuera de casa",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUkJMdk1taDQzbjYtcUtVYndNNllhZ0ZOREh3N2stQURTeDZlVFBzR0JUcGs3VDl2blk5aEtmWGZsaXlTUzNyT1NNUzJPczQ2Tl9pcFN0TFFKUWZfb284UGkzUUhhLVFrUW10U2FiR0I4UGRXX2VPdFdtbUZrLTAyeTd0SDFBVlpRX2dQa1FSYkVCY0hWLXU5TEJuanFiQmVtWVIybFp6REZ0RkM0dEFVU21MSFJNNFViRFZwa1YzcFpKYW1oMEtxMTRMZGt5elRqc3U1aEs1OFYxVmVR0gHiAUFVX3lxTE5FNmxvemZsNTA2eVRsc0JOb3lISWhfTTFzTkprYUZUWEpTUW85VUhjenlhdzNEYnVqNklRNURuSjhPdmoyOGZ3MDNFeGpZcW9selZwMnIxRDdxUnNaRHRvU2dtX0xmaHE1OHNVQy10LU5LeUdydEdhRFFzNGdKUDZYSVdyQzY5bmNtWjMyNHpTNExibTdELVNweEJSUFU0cFhkaVhWMkE0eVhadEI2bl9odnN1T0FnWjJ3NDNzNEViSUZoYTlENUtjdV9fYk1uOHI5MmpoMnUyQzBnamo5QzZoNnc?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Los WhatsApp de Fernando Samper a Gómez Gámez en la trama de las renovables en Aragón",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWh3RDlJajhMb3EwcGpMMW9iNHZEZGhla3NzVC1Lb1VZMHNORXNONGdEVi1ocFZHVVQ0VjJuSHV5REhnNU0wWmR3cVpwV0NxYWthSWo5X2k3Vm91TnVocjE3ZV9wdFEtRzE1bnhXWjcybU5zVlNQWXJBel9oV1d6bl9fY2NYa21rQWRzVUZnb0l4dWJzbERtUlJ4WDdRel9MWWdRMTF6RHd2azRyVzRPN3hyaW16NkZlNDRURm1mUlBDcDd2MDlCd3FQRzVhTm0yYjQtRHB2Z2tRR1FJVEkyUHZ1b9IB6AFBVV95cUxPRmcwTkN3T2RPMktjSkQzUkVMa3N1QjRWN29WWmdBeDBQQ012cXYzbHNub0dzMDFYWTI0dlhyQ0RuTl9WT3lucU01NHV0RGZrYkFIbndZVWRJU2VEancyUmx4SlB3R2pvLWh3d2xyM2lsUzJDcTBjd21zT0MxUzhmSnNCU1BSNnJNcTJaTWVrQmFCSVdRYnhFSEhzVkI3NnJTZ0dLVXRDYk9PdjVUTTlwdmxxTkxUUUlpcUlsTDlvRDNpRGRkSDJidlBrend3clFvNEt6LUtpR1dmbzdtMTBRbUNMQmo5bUxS?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Localizan a Francisca, la mujer desaparecida de una residencia de mayores de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX2I1RG1JWWNHWWtlbDhNMUR0b3dYb2JXOFpKbWVrX2xUY1J6dzZndjBmRkRnU0ZyZDRldXZUeDJ6X09CMEViOVdCOGNDTFdCQ29qOS05eHlQdk5RcjdyVWQzT1lKSkNYTFpIM0tWN1lXSVQ3bld2UW15UHRCVF9IdVJNWU8tUVZJMy1UbWZpMi1GWklXNktUVzl3T25UbFRsT2pPRDh6U0FKWkFJZTdQVU04Q3lMZXVXWHE0aWlZLUwyX09LMldkTW5oUTN0Zl84Ukota0hVT2nSAd4BQVVfeXFMT0tXbGxXb0lLRndmaFpMZlNTQUJ0Ny1CYURJWThtX0Q2bmowbzZGOVUxT2VwcFF6c1ljck1ySTR3LWdCQzU2NEJia1p2cy1USlcxMEJraU5zdjdtWG9RSWpfQVoxLXdQbU5hbG4zeGZ5UUpmTEFDanFERFdqREc1Q29WZE9WdlFnV0VtWFZIenV0eEFWdUtHenlqbVdwSldmbmw4cnRtWXpYVVNLNEFFelFBQzlSNE1JTjlRYUozVEh2a2QtNmlSRXJGZ3F5RzRVZFJoM3dEVmJpN29jRmFB?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Las presuntas maniobras de Jesús Lobera en el Inaga para favorecer a Forestalia",
@@ -2357,6 +3920,24 @@
   "leida": true
  },
  {
+  "titulo": "Las mejores miradas del Salón de Fotografía de Zaragoza, el más antiguo del mundo, en una exposición en el Patio de la Infanta",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNENySDBrWEdSbzVpTEJEdTh3WXJpX09FelpfMkR6enBnazNxSDh4TnZ4d3pENFFxc0lQVFRZNmx3Q0Jua1BtRDctOEI0T21JRGZYdThEOHhQbGtDdHhNNVFKNTdLOHplQm42MVV1a0Z1NWtCdXJIWmR4VThBaXc1RGlZRmgzbEtBYlU5WkpJcENNVHFQbHlyd3hnRDhyREhrVHBib2VuZTU5SUF5Z1dnUHg5ZjNLYXE4MWp2M3BuWU5pc2lfazhZU0t6d2VITTlmLVl5UHdRNDk5SknSAeABQVVfeXFMT2YzM1YtSFB3YnZnaTNwc1NHRUdtNHJuenpTRFZKalBYSXlEX2ZERjlxOWxybkdNQWl4LTN4UjY4eHNqYzFXZDV4NVZiYm5LODNYb1VSVHRLaTZKOHplT0s3N2FMbkdXVmE0YVFVTllBbmRTNlBOZFNiN1pKSEFQTVdkN3Bhd19tRjFmZTZUYl9UOVFSckExaHQtenVHZkNycDY4ZGhQSzUybmltcjhER0RkY3FpbkttTEVBTEtKWWpDTkRBbEM4b2xnNnNLRWprRW5ZcTBuWEs3RlpxeVBOeF8?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "La Universidad de Zaragoza tendrá su propio servicio de prácticas optométricas en 2027: \"Hay alumnos diseñando lentes para satélites\"",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNOFNBT1J4SjFQLVc0Z1hERmt6UXJQTFYtUklpdW9YbFBtQ0QwQTVyTFA1YzJsYWh3MzJxTFhJd2RvSHV1STBwWjYtTm1oOXZpMjB6N25YOWpCVkM5OWxZMlA3ZzFfSUNBS2dLS2VmMzRlRVVTMVFIMzNhVzZmaW9nR2hvSS1FX0xLVlZpVHRnS2xHNVZ0SXdrXzY0RmRxZkZjQkpiNWR5bkdYbnEzc080SGx1U0dOZTd3akpFRVd5STFyRC1XT3lJS3hkU0l1VnlvRTdSbDFsdUQxZnpoQ0haYjlPaDRSZDM3b2VaUDVQVzRWQUc4SjRaWWprdzZFZ1lhcjBuTFJhRjlsTEh6X2VvYnNBZGU0Z3BxSkdXXw?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "La Guardia Civil halla mensajes del dueño de Forestalia agradeciendo al concejal Alfonso Gómez su participación \"directa\" para lograr permisos de renovables",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/21/guardia-civil-halla-mensajes-dueno-forestalia-agradeciendo-concejal-alfonso-gomez-su-participacion-directa-para-lograr-permisos-renovables-2078965.html",
   "fecha": "2026-12-21",
@@ -2373,6 +3954,24 @@
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
+ },
+ {
+  "titulo": "La FABZ reivindica la Cincomarzada y busca su reconocimiento como BIC en Aragón: \"Es patrimonio de Zaragoza\"",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXNHSEpBWVZCWVR2emwtb1VqX3k2N3RoQmR3SjVIaWQ1dkQzQnkwcTBuaFhIVFMzYWtvWmhlQzVhVjkzUjk1RTJ5Q2FyOWRyVjh2SFQwcWRLVnJOM3VaWWJvVDJ5U2tER1h1X21OVGc0cGpwZEZlS0pzTUE5UmNoNnNZWks4TFRrWk9lWjVfMl8zWEg4aHBBVU94Mi1JSmhyemN1VWFiVktHeDhCX0p5TkJoV0MzWm5pQ3ZaWGtLUG9rTEhHdTk3LXRzREdyZGQtNTU1T1pVV0x0ZmNWTkZvdzY5NkZ1SWxJWXBVRWZoUXhNREho0gH6AUFVX3lxTE1oMG0zRFVwODEwaF9SbmVqWXNfTFFJaHV0RlA2ZXNMaHFKa0wtZksybzVXbi16STROMFhrWFdwQV94Y3d0VDJ1b2JzZHNTaFQwY0YzZkh2ajhfZjYtTXpPd1lTUWlQeGcxY0o1aG1kVzJDc1BoNGJrMG9PU2NQSjRSMlowMUZUd25pTERFRnZpM0gwSjJHQ1ZZYlVXZVZfUmtIUG1mNG1MRm5Oakc1YzdEaXdzbl82TzVfeWRTT0JEeHdNNFY1Tks0Sk82ejgxcE4ybHZCWl9XWEVSQm4tRGJTSlluS3JmdzBTUndhQWpWQ0dSb21nLWx6WUE?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Hace 15 años en Aragón: detenían en Zaragoza a un fan de Madonna por filtrar su nuevo trabajo musical",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjQ2bWZMc282VjNmSTZhd2hnUVh4OHZzaFU2b19HdEZqUk1YMnFwYmpWTDRNdEpyYU5KV2Y0c0lweXFvV1c1Ry1XdjcxYTBFOXczdjd3c0UzQmM5VHdiUEVtTzNnQ3FDb0VkQmpiX1N6Z1FqNzJ4OVd3N2NKQVZDemRVOW1YdXI0SUZNa1J5MVh1MUc2Mm0taGl3NGxIeDdEcFpCY1dPV3RVYzhVMUl4endSWWNKOFlrQ19HN2hHUUdrTGE0MXVVWURTWnpvYlF5WGNCNnJBV1RmcERiR1lOV2lSYjNVM0nSAewBQVVfeXFMTXZKYXpIQllycmpEWDVJZTBsemdQdFZKdTY1ZXZPem9KMWV1S1k1T2dxR012WDZQZjBOd1EySGp5MVlCUFV2aXNPdDl1TTBxbzFwMGRaU1E1OEtKT3JvNU51dF9hV0prNlROMlRZUmJFN2s0RlQyT2tpLUFLS3hycmxUb2lvR0ZodU9HOXdsV3BZajhEYXhsbnUzSWVNcmlYcjZiOEc5enVmNWtyUGp1bUw5cFk5UnBTSnM3WFJud2JqQjE4UW5IbVcyWS1ialpQYUV2MFlvWkZXeHI2ZWJ6TkJ5dVNpcU9jSWVvVGE?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Gobierno de Aragón y agentes sociales firman un acuerdo de legislatura para fomentar “el bienestar, la competitividad y fortalecimiento de los servicios públicos en la comunidad”",
@@ -2428,6 +4027,33 @@
   "leida": true
  },
  {
+  "titulo": "Ferias y congresos en Zaragoza en 2027: fechas y espacios para empresas",
+  "url": "https://www.goaragon.es/ferias-congresos-zaragoza-2027/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Fechas de ENOMAQ, SMAGUA, SPAPER y FIGAN en Zaragoza y guía para organizar un congreso en 2027. Consulta las salas, los aforos y el alojamiento de grupos.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "FP en Aragón 2027-2028: cómo elegir ciclo, centro y vía de acceso",
+  "url": "https://www.goaragon.es/fp-aragon-2027-2028/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Guía para elegir FP en Aragón en 2027-2028. Dónde consultar la oferta, cómo seguir la admisión y qué preguntar al centro sobre los turnos y las prácticas.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Exportar desde Aragón en 2027: cómo preparar la primera oferta internacional",
+  "url": "https://www.goaragon.es/exportar-desde-aragon-2027/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Cómo comparar mercados, preparar una tarifa y presentar un producto aragonés a un importador. Ejemplo de costes de transporte para una almazara en 2027.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Enomaq calienta motores para la edición de su 50 aniversario en la Feria de Zaragoza marcada por la crisis del vino",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/21/enomaq-calienta-motores-para-edicion-su-50-aniversario-feria-zaragoza-marcada-por-crisis-vino-2078739.html",
   "fecha": "2026-12-21",
@@ -2444,6 +4070,15 @@
   "leida": true
  },
  {
+  "titulo": "Energías renovables en Aragón en 2027: proyectos eólicos, solares y autoconsumo",
+  "url": "https://www.goaragon.es/energias-renovables-aragon-2027/",
+  "fecha": "2026-12-21",
+  "fuente": "Go Aragón",
+  "entradilla": "Consulta proyectos eólicos y solares en Aragón y compara dos ofertas de autoconsumo industrial con cálculos de producción, consumo directo y excedentes.",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El truco para evitar que Hacienda se quede con el 20 % del premio del sorteo de Lotería de Navidad 2026",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/21/truco-evitar-hacienda-quede-premio-sorteo-loteria-navidad-1696790.html",
   "fecha": "2026-12-21",
@@ -2456,6 +4091,15 @@
   "meur": 0.4,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "El solsticio de invierno vuelve a maravillar a Zaragoza: \"Se ha hecho esperar, pero ha sido precioso\"",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS05scWNpejNKMl9xZjBaaGp0SnhGNEotSmRPMEFUVDNmdFJtQVc0WUw3VkRZNTRtMWZzSEp0TDBSOTVJYTAtNW9ZSVNYU3hBaUR5Szd3MHdiZjhtaFJrdmxxU2VYUHJEV2J3NEJyNGNPd3pUZTE0OXdIMlpXbC0zSF9hdG1jblZwY0l0ZVpnSlctV2hwWS1yUi1VNDU2NUwxc3phbzYxdEpxQ2MwbG10TDlPOHlWQTl0S0Z0eW81U1A2MWZZbGdFeGZ3dkZXd3YtMHY2bzNHY0FtVUVlWUJjWEp3UlNXOGtn0gHuAUFVX3lxTE1yZERrczRoM21YcHBjOEtnVEhrVE51MktWQk5YbDR2VzdHMVFqdEw5M0ZVTThPWHVuYW1HSE12bVlsUlJPMWVuZDB2TWJCb3kwSmVZQi1STnNLdGg1STVJR2FWVFdMNU5qZVN6NW40YXZSWVlReTExVzd3Wl9KWUtBNmx6ZG9KU0pJSkphUUFHeHMtdEQtUkxkSFNRYnB6SVNaS1ZoWjJ0eE9zRmJFajRfeGktTFNvbWR2Q2xhSDR2LUpndUVYZVFfOWtOdXpGSHNtc09PU3JhQ2JDMUM3bmV1MmdsR0VIVHpUUjNEOXc?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El puerto de Tarragona desarrolla una estrategia que beneficiará al sector logístico de Aragón gracias al impulso del corredor del Ebro",
@@ -2543,6 +4187,42 @@
   "leida": true
  },
  {
+  "titulo": "El grupo Percusiones del CSMA debuta en la Gala de Navidad del Teatro Real",
+  "url": "https://www.aragonhoy.es/educacion-ciencia-y-universidades/grupo-percusiones-csma-debuta-gala-navidad-teatro-real-107486",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Hoy",
+  "entradilla": "Formado por alumnos y egresados del Conservatorio Superior de Música de Aragón, el conjunto ha interpretado 'Carmina Burana' de Carl Orff junto al Coro Titular del Teatro Real, en Madrid",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El enfermero de Huesca que ha escrito 75 cuentos para que los niños pierdan el miedo al hospital",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWVFDM2FRVkV5VnFRaFN1dF9HdFhMb0YtQTVZbEs3dkNlZEl4MXFjdk9CZGFPWVNoQW9Cb2pPTGNrMWJlUDZ6TmRTOFU2eEQ2aHZhR2ZqWjk1TVUyZHI4dldYRXFITjZYSkJVbkE1VHFpYVZYVFhtb2xSNGN4NVlRdjkzekpXR2poQ3RHemRYWG9GRWNrdGFmbDJwbjc1SURGcDJKZURTV3laZkpkT1Fzd2s0Z0VGMTZQN2tXR3U0NGF4Z21HQ281OF90ZThmd0ZkS1cwcXVzVlN3OFR5MXlEWk9QZGtkU2FtNVHSAe8BQVVfeXFMUHB4N1oybldQdkFpT3VqZTh3aEZPTDBPYUYtT3lxZldhODhQc1RIUldkT0JOS21aXzNaNmZUbzIwTUxRalJ1NWlQOUJVX0tNc3p5WkZ2emhsOHFHMDd5S2JzRGxwMk5hRW1wYWpfSkpiUm5GdXBVb0JaeXoxaXY2eWpYdUl6eGZtR29PRldnVG9OaGU0MFZnZTN6N0NxbjJoQ0Fkbi00eUdKdW5sNGlXMGNjaFlUNGN1QVNRRWlrUHYxRlpqMnJ5Uzh2OWZWbGNjRDhnNGhtSV83QXQ3Tl9odGY2NU9mMGc1QkxrZWlrdjg?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El deporte de Calatayud cierra un año de éxitos con su ya tradicional gala de premios",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSW1pQXV6V2xJbFZmS2UwaFV1eVRjVmc1eGg3MnR5dFd2N25tLVQ4WVE3YXdKTXlabnNxdjdiM0tET0NuZFNxZGI3QVQ2Q0hRdUpjXzhBU2xTeUljZUJaZFBrb0V4NnFGSVNjcUhGM2lSTTBiOVBaMG9JS280cDIzREE3LWk0aU9EM3RhV2xoSF9zRXlDWFdEeG1Jb1JPN3hZaFRzNzF6azAxOFdTOVlIaWhBd01md09QOUw4XzNQbk9aRlc0MmpWUFd0am1XMTlJdERqdA?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El centro de visitantes del Galacho de Juslibol de Zaragoza se renueva: de una sala inmersiva a un photocall interactivo",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hYSWpKejA1X1VoYnk5eFBPYzR1RENVang3RkdhMWE4NTJNcTNhZWt2RmZ0YUQ1RzcyVnkwdjNwQWtJUlVmM2NZazBkelNNczREcTNtejFBNXZKMmlMN2ZLN2FJUzNzN2d5UjJsQmxkOFpORHFzamU3RmQwdHpvRHBGQzMza05JcTRGdkNVMHZ2TmdSTVN6eEQtaFQzWFJ5ZllvNGd0N3NmS2xNVWh2bXFBOHNHam5zR1VqampTWVBtU1VtMTlvTG1Kckh3RU9UdUk5OXpFQU1fNW9ZR2VNMndoUS1nUDA2b3NEMjlfOGNVVnZKN2RaYWdUZE9xYmM?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El aeropuerto de Teruel cede otras 19 hectáreas a Tarmac para aparcar aviones y ya contempla su cuarta ampliación",
   "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/21/aeropuerto-teruel-cede-19-hectareas-tarmac-para-aparcar-aviones-ya-contempla-su-cuarta-ampliacion-2079024.html",
   "fecha": "2026-12-21",
@@ -2560,6 +4240,24 @@
   "meur": 0.42,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "El Royo Villanova se prepara para felicitar a sus pacientes en Navidad",
+  "url": "https://www.aragonhoy.es/sanidad/postales-navidenas-107505",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Hoy",
+  "entradilla": "La directora de Humanización del Gobierno aragonés recibe las postales del proyecto \"Lo que nunca te dije\" para acompañar a los pacientes en Navidad",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "El PSOE pide mantener las urgencias en Huesca y Teruel y la DGA niega que prevea cambios",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa3BZS0pJZ0FacUlvakJNdDF5WnBmdS1lYVMwWVEyLWxWd2M2LWdMMXVfOTJYWU1LR2dSN0htZmxkYzU0QkhIRDI2Z3dldGZjZTUyRFJRVjgtWVI2aUxlV1lkMm1VOG96azBsbEVmbW5aSzVWck42cEJGTE5ySlNOMXRPUHlTSTlVT2tGVDltLUxWVjBDWUJrN2tPclBKeEYzYVZMaHBYMWlXZW1ZVzBLaUI4b1lfZm16QURDUUJHVXk2T2tGbWxKN0YxQkk0eVlHald4c3BVZ2JTb2VSdmwzbnhn?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El Gobierno prorroga en enero los descuentos a carburantes y al bono social ante la subida de precios",
@@ -2606,6 +4304,15 @@
   "leida": true
  },
  {
+  "titulo": "El Ferrari de Vettel, las zapatillas de Bolt y la camiseta de Iniesta: un viaje por la historia del deporte en Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObXlwZEthOXJpbzVOLTJvT3FqTVZ0UUNBMDIwNXpYZDZ4dWZYS2JMV05FbWxtRURTb0hobURaVEhrQVNybGZCamMzWGxVRDFEWFZoUHJHWTE3V1IxNUF3Y1ZNWUJVNWprMTFHeGQzR1E1SGxGalA0aDl3X0NOTGFuR3VoMDRJY2ExbXRubEVmaG95ck5Fdm1XbUxJeXZzNkdKSG5WRzN4N1V2VkhVdER4WU1VN0ZyUTJCUmVmRlplcmxYaC1SaDVvRURjMUpVdG1WWW5jd1gzY1NybkNyVWpPRms3YjNZRWJI0gHuAUFVX3lxTFAyU0RRbE82QTloR2kydHhoRHYyNDdTU0JYOXpCM09DVm5kb0hISmNGNGljT2VFSVdrSmhtekE4NmdlVVB4cHJvOFNMazZiNGJmVzBHRkhKVEFtcGh3YlJtNUV5TDVKNlJyU0ZmaXFweVp3NEJFanQ3OGNKQ0h1NEZScncteHp4TTNwdXpicDdmVmJIdE9ILUw2dVk3OE50RFNjMW9MZDNMNkRpV3c1WU5Md25oc0NxSTk5UDJqeWZfUmRXUU45YWU1NVBudVp5SFhsYngybkF2d3RMRldYU3lzbnpsNzgwc2VGQmJDWFE?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "El Consejo Rector aprueba autorizar a Tarmac el uso de 19 hectáreas en la nueva Campa Fase V del Aeropuerto de Teruel",
   "url": "https://www.aragonhoy.es/vivienda-fomento-logistica-y-cohesion-territorial/consejo-rector-aprueba-autorizar-tarmac-19-hectareas-nueva-campa-fase-v-aeropuerto-teruel-107502",
   "fecha": "2026-12-21",
@@ -2624,6 +4331,15 @@
   "meur": 42.0,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "El Clínico formará por primera vez en Aragón a especialistas en Inmunología, clave en el diagnóstico de numerosas enfermedades",
+  "url": "https://www.aragonhoy.es/sanidad/clinico-formara-primera-vez-aragon-especialistas-inmunologia-clave-diagnostico-numerosas-enfermedades-107499",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El Servicio de Inmunología de este hospital es el único de la Comunidad Autónoma y realiza cerca de 600.000 pruebas al año para unos 67.000 pacientes",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "El BCE advierte de ciberataques cada vez más frecuentes y recomienda tener \"efectivo en casa para emergencias\"",
@@ -2665,6 +4381,15 @@
   "leida": true
  },
  {
+  "titulo": "Dos gemelos aragoneses, una foodtruck y un mismo apetito por emprender: \"Queremos ser los campeones de España\"",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjJXc19IanJfVkN6REtZQWVBakFmdHZMT25VUWJJWGtEYnlYWk16NnlhZ3hFSUZVTWt4aVJLdmdYWVFpTTlEMnNtUVRPQWhGcFI3MUhNZ2tyT2l5d0RrMlJpU3VGMlFjMGlyaXR2a2E0aTNReU8yRmdyUW1RbnN4a1QtcHN4UG9DaUluMXZneU1sUlUzc21FN0VzVF9EcUo4SmN1U3BuN093R2MtTHZhNkJremh2cmZGRzdhQjMzRG9neWlGTmhlT1gwNWgzRnRpUGJqb0xEaGd4VnJkLWc?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Cuánto se lleva Hacienda de la Lotería de Navidad 2026: lo que quita por impuestos",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/21/cuanto-lleva-hacienda-loteria-navidad-quita-impuestos-2026-1693231.html",
   "fecha": "2026-12-21",
@@ -2677,6 +4402,24 @@
   "meur": 0.4,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "Crecen las consultas de autónomos en busca de una segunda oportunidad en Aragón",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVXdGcjlVMEFndThCclZvYUFORGJMSlBXTW9wVnVhNS1EQks2VVptMHRXc2Z3bmd2Ny1HR1pXY29lbDMtQnprRjI2aVhRZDZ6aXlPa20xNXZsc2hoeEF6cVlnaG53NHp2SGZIRDB1NmMtb0V0MG1BMm5ZZGxmWWtndnJUMnFjX09TdHplRFpTNTMyQUIzenNJRGU2WHFyYnNJYnkwcGhwM2hiVlpnRlUwaGY5MlNrVGZEaW5yc21XQWNFLTVHaHgwQXE3UzlDQVZEZWtvXzlpSGlpc0dXV2c?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Cinco detenidos en Zaragoza por estafar 15.000 euros en total a través de llamadas fingiendo ser empleados del banco y familiares",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMV85UHlXWmdhamdhRDFWMjFpSkl2TUZUSWFjZjRhdUtpaWd4Z2luSEhrdWRvVkVCT2d4WTBiYlpDV1pNdW9uajhidFV4a2NHZ01ScjZCdWVvU0kyWGRoQWZBbUxoQkpxblVVamt4RjljUFpfZDJJNTJvdWxMdHQxWlVEUFJHckV3VGgxNks5aWlwWGRCYXdBZFl2RVJMZFI1WDdDOW5ENEhlVUpWYTNHS3ljSFVFNTdteXA5Zy0yLVEwZU1zOXBNWktTUnYxRzJuM2U1TF9WM0HSAd4BQVVfeXFMUERoemZpVlRXb0gxaHJyLWEyRkY4cTF1VkFKOHdkNldMakplY3FoRVZ1aWVyVU5iTUxtbzRGN3g1bE5NdlZMV0VfTW1FRGxPX0FzdlFoa3U4aFdydTVPSzBDS3RQblBWUjAwM1JyaTVrbzZXVnk3cC1uUXRuR0FrNDZrbFZuazJWQWNydXUtc2pFbTNtVWRMc3pVdkN3VEJObDRtdDJ3Z0hOVWZBUzk0Xzk5c09ieDFsVUZpbmZnd0JNOC1SSmhYZFBNb3V0aU1DUEp6Q004azE4bnNkbzFn?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Chueca promete ampliar el tranvía a Arcosur y una línea Este-Oeste de alta capacidad con prioridad semafórica e igual velocidad comercial",
@@ -2696,6 +4439,15 @@
   "meur": 0.0,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "CR:ON:OS: El gran evento, primer programa original de Aragón Play de la mano de Leiva",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeWRMWHljVUJvTzJZVUdJV2ZTOHNMZXEyTjFjTFMxLUFGY0lmMXU0cG5zT3pfVmFxQm5rc2taX1IzTV9NVEswRl8tOFk5UF9CaWx1RVpncE5OYnZKcXZ4My0tS1FGWW8wQXdzZ2FFNEVuajdGU2ZaRkxvVnJVZU85d2dqWlpWUXRkNUlJZUtlS1EzZ3RyeVAzRzVYZFlyVU9VbGJBbnNfN1cydXpVcFpCNEFLN3YyRHhWZ1RpMWdBcm5UczE1eERGWmpYOWlxTm1Ea0130gHYAUFVX3lxTE5yeDcxZk5HWHNaOFNiUUdMX3BNZ2lUMUxaTFZ4aUMyNmw0Z1pWRnhxUkdDZHhZcGhzM0RyOTE0YVNmVms3YTZjYk1HRDlodWpoZzVUaFowUzB1MmRnZE43ajVIRFJpaWhHc0JXZG1RLW13TldoTE9IbVRXWGcyelRsbDRURnZsZUZLN0JmbEJxV3pjU2lDOWR1QVB6ODAwbVdib0N1YVJwS3Z3UmlNRUxsUmtOdmpIM1NYMFY3Wk9uVkNLb1M5UmpIMVIxWmk4YlFlMlY1aVl1bA?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "CORRECCIÓN de errores del anuncio el Servicio Provincial de Teruel, por el que se somete a información pública la solicitud de autorización administrativa previa y de construcción, así como la declaración de utilidad pública del proyecto LAAT de doble circuito 132 kV desde SET \"Platea\" hasta nueva SET \"Amantes\", titular Edistribución Redes Digitales, SLU. (CIF B-82846817). Expediente TE-SP-ENE-AT-2024-036.",
@@ -2730,6 +4482,33 @@
   "leida": true
  },
  {
+  "titulo": "Aviso naranja por nevadas este martes en el Pirineo oscense",
+  "url": "https://www.aragonhoy.es/avisos/aviso-naranja-nevadas-martes-pirineo-oscense-107501",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Hoy",
+  "entradilla": "AEMET ha emitido también avisos amarillos por nieve en Albarracín y Jiloca y Gúdar y Maestrazgo y por vientos en varias zonas de las tres provincias aragonesas",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Así será el servicio de prácticas optométricas de la Universidad de Zaragoza",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVm9BNEZOWi1KQml1LVpqOWVBVUdKZjdieGszYmd0eW9uWmNqQnlYTkdSSFhacEhJeENmNFk0b25qa0lBQzZFZVJ6MWE5ZmlibnBEQjIxNHJGeWdSNTZBZXpoRGw4N0MyUERGX19jY2xLNGtMTnhyUDh1aDRPT2M5aWdnc0tzLWgtUHByV0dzOG1WdFVqUHpQU2RiUTJwZjJEWGlGcFF1TTdwQQ?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Así se ha vivido el solsticio de invierno en la calle Mayor de Zaragoza: \"Ha salido el sol y hemos cogido la guitarra para cantar juntos La Albada",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZURIQi1hNjVKVWxUWWtieUVrdG5vSW8zei1kUG92R2RNNTFzZVZGZ2VLRFVzSXVKak5YaExfcFVrMGdES2RUUzNyT3lrMWFFYlBMNUNyVDJzM0lxdWYtUGh3UnQ2aWZMNHFEaWIzMy1uRUlMbko1UU5uVTk3U1lxNjMxNkVyamNnVmVNZ2tEYTF2VTJ1cE1mSkM0TjgxNm9kOWZ1WHhEcTRIWXpUOW55U3o4WUUzaURXRFBqbUhBYWpxWXFPTkdKU2M5WVY?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Así cambian las pensiones no contributivas de jubilación e incapacidad en 2027: cuánto se cobra cada mes y quiénes",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/21/asi-cambian-pensiones-no-contributivas-jubilacion-incapacidad-cuanto-cobra-cada-mes-quien-2078862.html",
   "fecha": "2026-12-21",
@@ -2760,6 +4539,24 @@
   "leida": true
  },
  {
+  "titulo": "Aprobado el nuevo Plan General de Teruel con capacidad para 8.600 nuevas viviendas con el único apoyo del PP",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNi00YTNEQkpRM3F4WmJRWWNNOWhsRDAzaUx6LVVyQ0Rua1Z2TDdlaXZEVmhDSkpqazBWOXNYS3JlSFBKbGxEaVc5ZHJ0UUJmR0l6YzZOVlN1bzdkbFg0aHNsV1hjeUtYUXl2QWtHb0dMdHJlZmVpQ0s0c3BTYllyWDZCMThMRFMzX3JjR3pzWklKcjRlZWYxU2JwQ0JPcGhUVGxMVjNSYV9NOUdBR3Qtb0tPQmlEaWtTeC1qZHB6VXNGTndJRi03SFpOMFIwS1hDQ201YTFqMldLX3hWMndOdTJYR01Xc1Z4YmVSVDMyY0R6eHpLY1NCNA?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
+  "titulo": "Alfonso Ballestín, presidente de la Audiencia de Zaragoza, celebra el indulto a García Ortiz",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZmM5OHAzZWNKRDVpSTVtcUdjQTlQaEN4QjhvcmZnTUozZW1UaGJMcVE0bXFlR1NZaUdFRXV4UVV2NDdfRVBjWVFZd2xldHhKOW5JbWtVU2Nmc1BMNXJPVk43c1l1cmw4U3JFb3RMRTZubEsyQXlnby1GRHZqempXR001eXBzaVBRQmtQYTF2cW1BYjdxNzZIelhvdlBweEpGa1dCcndPYWRTelpPT3doUmJycmI4dTFwSklLc2NFZGtNU1FTT25PMlpTTFlDTnl5N2FlWTJSeGREemZROU9hQ0dON2hhdG16dVA3R2RtUEk4VFBHdHlMazM0V2hwSE0xNTVV0gGIAkFVX3lxTE44TlZTaGlmZjRRSFluWnNQdF93ZmU3VjJpZ1ZGZ0hCcXZGSnE4elVORXRtUng0QVNaSl9rZHNJT2dSUS1mUG1vXy1fWHIta01vcTNPcG1KUVJXRmdoNkF0U2xMT1VLcXd6YUdrVmNoUV90OVNTS3liNUJueUlRVjZwU1ctcGNYaHdrUG9YQ1FsLU9QSWdUd3ViQ0RpMFJ4UEhUdjQwdFRXcldGQW1XZEgwaGcwMVhrYV9VSm5GNnV6NkQ2U2swWlJ0dVFSUWJRdG9MS2tYMktRVzJYc3Z5Zng4YWxzdG84M3dES1ZIaEtkRF9qMzV4dFJ1YjZ4eVpCV1NYRE1XS3ZzMQ?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
+ },
+ {
   "titulo": "Aceras más amplias, árboles y zonas de descanso: así se transforman tres calles comerciales de Zaragoza",
   "url": "https://www.aragondigital.es/articulo/zaragoza/aceras-mas-amplias-arboles-zonas-descanso-asi-transforman-tres-calles-comerciales-zaragoza/202612211000001028795.html",
   "fecha": "2026-12-21",
@@ -2774,6 +4571,15 @@
   "meur": 0.0,
   "publicada": "2026-12-21",
   "leida": true
+ },
+ {
+  "titulo": "A prisión un taxista de Zaragoza por tráfico de drogas con un alijo de tres kilos",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZGxRckl0UnlsU3pVbUF2Qmdad2Q1NUFEVGZNNjFBNldmZVB0TDNMOHZlM2ZJcWE1NUJxTlluWXhBN3d2a1gxNE4xR200WW1pWjB4aTdDMGhIV2Y2VW5UUUlsbGRKTDRDV0ZTNnY3Z0x5cTlGbi1Lb0o4MUNGYUNfYVg0M0NmVGdjV0tFSlNvckZaT1UtSFZUaUplRkIwNXJVOGlSUEZlNkdHT3dxVWZmUVlPbFN1aTV0aFBZSU4tYi1XQUVNX0FSMzFFaUdIY0NFa2ZUZ0RoZ2FKX1JfYWRFVmp4Vk4xUjlDYzkwadIB8gFBVV95cUxOTldvTHBRc1cydDRoMWdBS3VHbENRVmVBQWwzdktNWmVUYVlRMHFnZkRjSWJ5OU94UGk3UEFkWUMxeHlvMWx4NGFUQ2N3MnNFQ2h5c1lWQnlhd0NMUjVTQjhsbVBLd1lNbjh1Wm1iNjRmZXZ4dWF2MTl5WVN6ckRDdlRlUjczbzJrTDduWGc4bWZ3RG5xVmFGb0t4RzdtYXhWRVQxM0lrbUZxdVBxZU1ZQVFNaGVyTDQyblUwcnNMS0htTHctZ0tFZUlBVTBQX3l4SGlqbloyTnVtRFoyODVwdjVGNm1BajZYUHVudE9QMV9RUQ?oc=5",
+  "fecha": "2026-12-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "",
+  "por_ver": true,
+  "recogido": "2026-12-28T14:14:14+01:00"
  },
  {
   "titulo": "Óscar Moret (UAGA): \"Vamos a pelear duro por una buena PAC para Aragón, pero ha llegado la hora de mirar también hacia los mercados\"",

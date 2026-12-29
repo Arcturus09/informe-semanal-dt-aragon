@@ -1,70 +1,68 @@
 {
- "ejecucion": "2026-12-28T18:52:45+01:00",
+ "ejecucion": "2026-12-29T13:32:58+01:00",
  "fuentes": {
   "BOE": {
-   "peticiones": 8,
+   "peticiones": 2,
    "errores": [],
-   "coincidencias": 5,
+   "coincidencias": 1,
    "estado": "bien"
   },
   "BOA": {
-   "peticiones": 8,
+   "peticiones": 2,
    "errores": [],
-   "coincidencias": 15,
-   "registros_leidos": 163,
-   "dias_sin_boletin": 3,
+   "coincidencias": 5,
+   "registros_leidos": 68,
    "estado": "bien"
   },
   "Heraldo de Aragón": {
-   "peticiones": 63,
+   "peticiones": 51,
    "errores": [],
-   "coincidencias": 97,
-   "de_otros_medios": 609,
-   "titulares_leidos": 676,
+   "coincidencias": 36,
+   "de_otros_medios": 610,
+   "titulares_leidos": 209,
    "estado": "bien"
   },
   "Aragón Hoy": {
-   "peticiones": 10,
+   "peticiones": 2,
    "errores": [],
-   "coincidencias": 11,
-   "titulares_leidos": 40,
+   "coincidencias": 3,
+   "titulares_leidos": 6,
    "estado": "bien"
   },
   "Go Aragón": {
-   "peticiones": 9,
+   "peticiones": 1,
    "errores": [],
-   "coincidencias": 3,
-   "titulares_leidos": 31,
+   "coincidencias": 0,
    "estado": "bien"
   },
   "Aragón Digital": {
-   "peticiones": 9,
+   "peticiones": 1,
    "errores": [],
-   "coincidencias": 29,
-   "titulares_leidos": 349,
+   "coincidencias": 4,
+   "titulares_leidos": 45,
    "estado": "bien"
   },
   "elEconomista": {
-   "peticiones": 27,
+   "peticiones": 21,
    "errores": [],
-   "coincidencias": 14,
-   "de_otros_medios": 661,
-   "titulares_leidos": 624,
+   "coincidencias": 3,
+   "de_otros_medios": 663,
+   "titulares_leidos": 146,
    "estado": "bien"
   },
   "Agencia EFE": {
-   "peticiones": 27,
+   "peticiones": 21,
    "errores": [],
-   "coincidencias": 3,
-   "de_otros_medios": 581,
-   "titulares_leidos": 628,
+   "coincidencias": 0,
+   "de_otros_medios": 580,
+   "titulares_leidos": 127,
    "estado": "bien"
   }
  },
  "fichas": {
-  "pendientes": 60,
-  "completadas": 60,
+  "pendientes": 125,
+  "completadas": 125,
   "google_ha_frenado": false
  },
- "nuevas_guardadas": 55
+ "nuevas_guardadas": 127
 }

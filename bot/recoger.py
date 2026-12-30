@@ -72,6 +72,11 @@ def recortar(t: str, maximo: int = 280) -> str:
 
 # -------------------------------------------------------------- boletines
 def clasificar_boletin(titulo: str, fuente: str, cfg: dict, emisor: str = "") -> tuple[str, str] | None:
+    if fuente == "BOE":
+        for ap in cfg["apartados"]:
+            termino = contiene_alguna(titulo, ap.get("boletines_siempre") or [])
+            if termino:
+                return ap["nombre"], termino
     if contiene_alguna(titulo, cfg.get("boletines_descartar") or []):
         return None
     if fuente == "BOE" and ("economia, comercio y empresa" in normalizar(emisor) or titulo.startswith("Orden ECM/")):
@@ -300,7 +305,7 @@ def recoger_prensa(desde: date, hasta: date, cfg: dict, an: Analizador, vistas: 
             anotar(medio, coincidencias=1)
             utiles.append(n)
         # El titular no dice nada, pero puede decirlo el texto: se abre una vez y se decide
-        elif f"{medio}|{clave}" not in vistas and not an.excluida(n) and (directa or an.busca(n["titulo"], an.i["referencias_aragon"])):
+        elif f"{medio}|{clave}" not in vistas and not an.descartada(n) and (directa or an.busca(n["titulo"], an.i["referencias_aragon"])):
             n["por_ver"] = True
             utiles.append(n)
     return utiles

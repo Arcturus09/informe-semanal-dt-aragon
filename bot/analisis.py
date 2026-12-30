@@ -9,7 +9,7 @@ from functools import lru_cache
 
 import yaml
 
-from bot.comun import RAIZ, normalizar
+from bot.comun import RAIZ, normalizar, sin_repetir
 
 CONFIG_INTEL = RAIZ / "config" / "posibles_intel.yml"
 INTEL = "Posibles Intel"
@@ -55,13 +55,28 @@ class Analizador:
         for t in terminos or []:
             t = str(t)
             if t in self.nombres:  # nombre propio que también es una palabra corriente
-                if re.search(r"(?<![.!?:¿¡\"“«] )(?<!^)(?<!\w)" + re.escape(t) + r"(?!\w)", texto):
+                if self.es_nombre(t, texto):
                     salida.append(t)
                 continue
             may = t.upper() in self.mayus
             if _patron(t, may).search(texto if may else plano):
                 salida.append(t)
         return salida
+
+    def es_nombre(self, t: str, texto: str) -> bool:
+        """¿Aparece como nombre de empresa y no como palabra corriente ni como apellido?"""
+        for m in re.finditer(r"(?<!\w)" + re.escape(t) + r"(?!\w)", texto):
+            antes, despues = texto[:m.start()], texto[m.end():]
+            if re.search(r"(?:^|[.!?:¿¡|\"“«]\s?)$", antes):  # abre la frase
+                sig = re.match(r"\s+(\w+)", despues)
+                if (not despues.strip(" |") or sig and sig.group(1) in (self.i.get("verbos_de_empresa") or [])
+                        or re.match(r"\s*\|", despues)):
+                    return True
+                continue
+            previa = re.search(r"([A-ZÁÉÍÓÚÑ]\w{3,})\s$", antes)
+            if not previa or previa.group(1) == "Grupo":
+                return True
+        return False
 
     # ------------------------------------------------------- relación
     def de_aragon(self, n: dict) -> bool:
@@ -75,6 +90,34 @@ class Analizador:
     def excluida(self, n: dict) -> bool:
         return bool(re.search(r"/(?:deportes|ocio|gastronomia|motor)/", n["url"])
                     or self.busca(n["titulo"], self.i["deportes_sucesos_ocio"]))
+
+    def patrocinada(self, n: dict) -> bool:
+        return any(d in n["url"] for d in self.i.get("direcciones_patrocinadas") or [])
+
+    def grandes(self) -> list[str]:
+        """Empresas seguidas (salvo las de servicios), temas estratégicos y logística."""
+        g = [x for x in self.i["empresas_aragonesas"] if x[0].isupper()] + self.i["otras_empresas"]
+        for clave in ("temas_estrategicos", "logistica_y_automocion"):
+            g += [x for lista in self.i[clave].values() for x in lista]
+        g += self.i["empresa_y_exterior"]["Empresa extranjera"]
+        return [x for x in g if x not in (self.i.get("empresas_de_servicios") or [])]
+
+    def incidencia(self, n: dict) -> bool:
+        """Averías y ciberataques que no tocan nada importante."""
+        return bool(self.busca(n["titulo"], self.i.get("incidencias"))
+                    and not self.busca(texto(n), (self.i.get("infraestructura_critica") or []) + self.grandes()))
+
+    def descartada(self, n: dict) -> bool:
+        return n["fuente"] not in ("BOA", "BOE") and (
+            self.excluida(n) or self.incidencia(n)
+            or self.patrocinada(n) and bool(self.busca(texto(n), self.i.get("empresas_de_servicios"))))
+
+    def extranjeras(self, t: str) -> list[str]:
+        """Empresas extranjeras citadas; las de servicios solo cuentan por contratos, inversiones o compraventas."""
+        h = self.busca(t, self.i["empresa_y_exterior"]["Empresa extranjera"])
+        if self.busca(t, self.i.get("motivos_de_servicios")):
+            return h
+        return [x for x in h if x not in (self.i.get("empresas_de_servicios") or [])]
 
     def es_guia(self, n: dict) -> bool:
         """Artículos permanentes o PDF que no son noticias."""
@@ -124,10 +167,13 @@ class Analizador:
     def puntuar(self, n: dict) -> tuple[int, list[str]]:
         # El nombre del departamento no es una pista de que se hable de minas
         t, p = re.sub(r"(?i)energ(?:[ií]a|[eé]tica) y minas", "", texto(n)), self.i["puntos"]
-        t_todo = t + " | " + " | ".join(n.get("pistas") or [])
+        # Del texto completo no cuentan las empresas: AWS patrocina muchos actos que no son de centros de datos
+        marcas = set(self.i["empresa_y_exterior"]["Empresa extranjera"])
+        t = re.sub(r"(?i)gigafactor[ií]as? de (?:la )?(?:IA|inteligencia artificial)\b", "", t)
+        t_todo = t + " | " + " | ".join(x for x in n.get("pistas") or [] if x not in marcas)
         hecho = self.busca(t, self.i["hechos_concretos"])
         cifra = bool(re.search(
-            r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores)",
+            r"\d[\d.,]*\s*(?:millones|millon|euros|€|m€|empleos|puestos de trabajo|trabajadores|empleados)",
             normalizar(t)))
         # Un proyecto que solo sale a información pública todavía no está autorizado
         if n["fuente"] in ("BOA", "BOE") and re.search(r"a informacion (?:y participacion )?publica|tramitacion del procedimiento", normalizar(t)):
@@ -140,6 +186,8 @@ class Analizador:
                 # El texto completo solo cuenta para los temas estratégicos: una marca citada
                 # de pasada no convierte la noticia en "de empresa extranjera"
                 ok = [x for x in self.busca(t_todo if clave == "temas_estrategicos" else t, lista) if normalizar(x) not in self.ambiguas or apoyo]
+                if nombre == "Empresa extranjera" and not self.extranjeras(t):
+                    ok = []
                 if ok:
                     hallados.append(nombre)
             return hallados
@@ -151,13 +199,20 @@ class Analizador:
         contrato = self.contrato(n)
         if contrato == "extranjera" and "Empresa extranjera" not in empresa:
             empresa.append("Empresa extranjera")
-        elif contrato == "exterior" and not empresa:
-            empresa.append("Contrato en el exterior")
         if "Energía" in temas and not self.energia_suficiente(n):
             temas.remove("Energía")
         operacion = (self.busca(n["titulo"], self.i["operaciones_corporativas"])
                      and self.busca(t, self.i["empresas_aragonesas"]))
+        # Un fondo que puja por una empresa no convierte la venta en noticia de centros de datos
+        if operacion and "Centros de datos" in temas and self.busca(t_todo, self.i["temas_estrategicos"]["Centros de datos"]) == ["Blackstone"]:
+            temas.remove("Centros de datos")
         total, motivos = 0, []
+        if self.busca(t, self.i.get("inversion_extranjera")) and self.busca(t, self.i["referencias_aragon"]):
+            total += p["inversion_extranjera_en_aragon"]
+            motivos.append("inversión extranjera en Aragón")
+        if n["fuente"] not in ("BOA", "BOE") and self.exito_exterior(n):
+            total += p["exito_en_el_exterior"]
+            motivos.append("empresa aragonesa en el exterior")
         if operacion:
             total += p["operacion_corporativa"]
             motivos.append("operación corporativa")
@@ -187,6 +242,8 @@ class Analizador:
             total += p["policial_o_judicial"]
         if self.busca(n["titulo"], self.i["actos_y_formacion"]):
             total += p["actos_y_formacion"]
+        if self.descartada(n) and not self.excluida(n):
+            total = min(total, 0)  # publicidad, averías y ciberataques
         if n["fuente"] == "BOE" and not self.busca(t, self.i["referencias_aragon"]):
             total = 0  # disposiciones nacionales: van a su apartado, no a Posibles Intel
         if n["fuente"] == "BOA" and "modificacion no sustancial" in normalizar(t):
@@ -202,9 +259,15 @@ class Analizador:
             return ""
         if self.busca(completo(n), self.i["empresa_y_exterior"]["Empresa extranjera"]):
             return "extranjera"
-        if self.busca(texto(n), self.i["empresas_aragonesas"]) and self.busca(texto(n), self.i.get("fuera_de_espana")):
-            return "exterior"
-        return "no"
+        return "exterior" if self.exito_exterior(n) else "no"
+
+    def exito_exterior(self, n: dict) -> bool:
+        """Una empresa aragonesa gana un contrato o abre una instalación fuera de España."""
+        t, titulo = texto(n), n["titulo"]
+        return bool(self.busca(t, self.i["empresas_aragonesas"] + (self.i.get("gentilicios_de_empresa") or []))
+                    and self.busca(t, self.i.get("fuera_de_espana"))
+                    and (self.busca(titulo, self.i.get("gana_contrato"))
+                         or self.busca(titulo, self.i.get("abre_fuera")) and self.busca(titulo, self.i.get("abre_que"))))
 
     def es_ruido(self, n: dict) -> bool:
         """Judicial, huelgas, obras ordinarias y acciones solidarias, salvo que afecten a algo grande."""
@@ -213,16 +276,13 @@ class Analizador:
             return True
         if not self.busca(n["titulo"], (r.get("salvo_gran_empresa") or []) + self.i["policial_o_judicial"]):
             return False
-        grandes = [x for x in self.i["empresas_aragonesas"] if x[0].isupper()] + self.i["otras_empresas"]
-        for clave in ("temas_estrategicos", "logistica_y_automocion"):
-            grandes += [x for lista in self.i[clave].values() for x in lista]
-        return not self.busca(texto(n), grandes + self.i["empresa_y_exterior"]["Empresa extranjera"])
+        return not self.busca(texto(n), self.grandes()) and not self.extranjeras(texto(n))
 
     # ------------------------------------------------------ apartados
     def apartado(self, n: dict) -> str | None:
         if n["fuente"] in ("BOA", "BOE"):
             return n.get("apartado")
-        if self.excluida(n):
+        if self.descartada(n):
             return None
         titulo, aragon = n["titulo"], self.de_aragon(n)
         for ap in sorted(self.cfg["apartados"], key=lambda a: a.get("prioridad", 50)):
@@ -242,8 +302,7 @@ class Analizador:
                 continue
             if self.busca(completo(n), ap.get("tambien_en_texto")):
                 return ap["nombre"]
-            seguida = ap.get("exige_empresa") and self.busca(titulo, self.seguidas() + self.i["empresa_y_exterior"]["Empresa extranjera"])
-            if seguida:
+            if ap.get("exige_empresa") and (self.busca(titulo, self.seguidas()) or self.extranjeras(titulo) or self.exito_exterior(n)):
                 return ap["nombre"]
             if not self.busca(titulo, filtro):
                 continue
@@ -416,15 +475,14 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
     an = Analizador(intel, cfg)
     resto = cfg.get("apartado_resto_economia") or ""
     utiles = []
-    for n in noticias:
-        n = dict(n)
+    for n in sin_repetir([dict(n) for n in noticias]):
         aragon = an.de_aragon(n)
         if (not aragon and not es_economia(n)) or an.es_guia(n):
             continue
         n["puntos"], n["motivos"] = an.puntuar(n) if aragon else (0, [])
         n["apartado"] = an.apartado(n)
         n["_aragon"] = aragon
-        if n["apartado"] or n["puntos"] >= 2 or (resto and es_economia(n) and not an.excluida(n)):
+        if n["apartado"] or n["puntos"] >= 2 or (resto and es_economia(n) and not an.descartada(n)):
             utiles.append(n)
     utiles.sort(key=lambda n: (n["fecha"], n["titulo"]))
     por_apartado: dict[str, list[dict]] = {INTEL: []}
@@ -467,6 +525,9 @@ def montar(noticias: list[dict], cfg: dict, intel: dict) -> list[tuple[str, list
         if c["apartado"] in por_apartado:
             por_apartado[c["apartado"]].append(c)
         elif c["puntos"] >= cfg.get("puntos_apartado_por_defecto", 99) and cfg.get("apartado_por_defecto") in por_apartado:
+            defecto = next(a for a in cfg["apartados"] if a["nombre"] == cfg["apartado_por_defecto"])
+            if an.busca(c["titulo"], defecto.get("titular_no_debe_contener")):
+                continue
             por_apartado[cfg["apartado_por_defecto"]].append(c)
         elif resto and c["_eco"] and (c["_aragon"] or not cfg.get("resto_economia_solo_aragon")):
             c["breve"] = True

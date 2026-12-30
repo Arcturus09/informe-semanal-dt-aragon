@@ -101,6 +101,21 @@ def clave_titulo(titulo: str) -> str:
     return re.sub(r"[^a-z0-9]", "", normalizar(html.unescape(titulo)))[:160]
 
 
+def sin_repetir(noticias: list[dict]) -> list[dict]:
+    """La misma dirección con dos titulares (el medio lo cambió o Google lo da distinto) es una sola noticia."""
+    salida: dict = {}
+    for n in noticias:
+        clave = n["url"] if n["fuente"] in ("BOE", "BOA") else n["url"].split("?")[0].rstrip("/")
+        previa = salida.get(clave)
+        if previa is None or n["fuente"] in ("BOE", "BOA"):
+            salida[clave if previa is None else (clave, n["titulo"])] = n
+            continue
+        for k in ("entradilla", "pistas", "economia", "leida", "publicada"):
+            if n.get(k) and not previa.get(k):
+                previa[k] = n[k]
+    return list(salida.values())
+
+
 def fusionar(existentes: list[dict], nuevas: list[dict]) -> tuple[list[dict], int]:
     """Añade las nuevas sin repetir. La misma noticia en otro medio sí se guarda (se agrupa luego)."""
     indice = {(n["fuente"], clave_titulo(n["titulo"])): n for n in existentes}

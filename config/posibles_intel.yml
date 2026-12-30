@@ -20,6 +20,8 @@ puntos:
   tema_estrategico: 3
   operacion_corporativa: 3    # compra, venta o fusión de una empresa aragonesa
   empresa_o_exterior: 2
+  inversion_extranjera_en_aragon: 3   # "inversión extranjera" junto a Aragón
+  exito_en_el_exterior: 3     # una aragonesa gana un contrato o abre sede fuera de España
   hecho_concreto: 2
   logistica_o_automocion: 1
   cifra: 1                    # euros o empleos (se detecta solo)
@@ -36,11 +38,13 @@ energia_minimo_millones_de_euros: 5
 energia_proyectos_grandes: ['Clúster del Maestrazgo', 'Clúster Maestrazgo', 'macroparque eólico del Maestrazgo']
 
 # Estas palabras solo cuentan escritas EN MAYÚSCULAS (PLAZA sí, "plaza" no)
-solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA', 'CAF', 'GLS', 'BSH', 'SAMCA', 'FIEM', 'CESCE', 'CIP', 'UCO', 'CSE', 'ACS']
+solo_en_mayusculas: ['ERE', 'ERTE', 'AWS', 'PLAZA', 'ALIA', 'CAAR', 'AERA', 'AREX', 'DIGA', 'QTS', 'IDIA', 'CAF', 'GLS', 'BSH', 'SAMCA', 'FIEM', 'CESCE', 'CIP', 'UCO', 'CSE', 'ACS', 'IAC']
 
 # Nombres que también son palabras corrientes: solo cuentan con mayúscula inicial
 # y sin ser la primera palabra de la frase (Avanza la empresa; "avanza la obra" no)
-distinguir_mayusculas: ['Avanza']
+distinguir_mayusculas: ['Avanza', 'Carreras']
+# ...salvo que lo siguiente sea uno de estos verbos ("Carreras invierte 20 millones")
+verbos_de_empresa: ['invierte', 'invertirá', 'compra', 'comprará', 'adquiere', 'vende', 'gana', 'factura', 'amplía', 'ampliará', 'abre', 'abrirá', 'construirá', 'se']
 
 # Estas solo cuentan si el titular o la entradilla llevan además otro
 # término económico o una referencia a Aragón
@@ -157,6 +161,10 @@ empresa_y_exterior:
     - 'Derichebourg'
     - 'Leapmotor'
     - 'Stellantis'
+    - 'TA Associates'
+    - 'Adeo'
+    - 'IAC'
+    - 'Sceye'
     - 'Sphere España'
     - 'Grupo Sphere'
     - 'Microsoft'
@@ -208,6 +216,14 @@ empresa_y_exterior:
 # el informe. Las aragonesas suman 3 si se compran, se venden o se fusionan.
 empresas_aragonesas:
   - 'Megasa'
+  - 'Teltronic'
+  - 'Zanini'
+  - 'Aratea'
+  - 'Grupo Mazana'
+  - 'Grupo Costa'
+  - 'Carreras'
+  - 'Grupo Carreras'
+  - 'Miguel Carreras'
   - 'con planta en Zaragoza'
   - 'con planta en Huesca'
   - 'con planta en Teruel'
@@ -238,6 +254,10 @@ empresas_aragonesas:
   - 'compañía aragonesa'
   - 'grupo aragonés'
 otras_empresas:
+  - 'Amper'
+  - 'Cie Automotive'
+  - 'Finsa'
+  - 'PLD Space'
   - 'Logista'
   - 'CAF'
   - 'Inditex'
@@ -315,7 +335,28 @@ hechos_concretos:
 # Solo interesan si los gana una empresa extranjera (el nombre se busca también
 # en el texto) o si una empresa aragonesa gana un contrato fuera de España.
 contratos_publicos: ['adjudica*', 'licita*', 'licitación', 'concesión', 'contrata pública']
-fuera_de_espana: ['extranjero', 'Alemania', 'Francia', 'Portugal', 'Italia', 'Reino Unido', 'Polonia', 'Países Bajos', 'Bélgica', 'Suecia', 'Noruega', 'Rumanía', 'Turquía', 'Marruecos', 'Argelia', 'Egipto', 'Sudáfrica', 'Arabia Saudí', 'Emiratos', 'Catar', 'India', 'China', 'Japón', 'Corea', 'Australia', 'Estados Unidos', 'Canadá', 'México', 'Colombia', 'Perú', 'Chile', 'Argentina', 'Brasil']
+fuera_de_espana: ['extranjero', 'Omán', 'Qatar', 'Kuwait', 'Baréin', 'Israel', 'Irak', 'Jordania', 'Líbano', 'Libia', 'Túnez', 'Senegal', 'Costa de Marfil', 'Ghana', 'Nigeria', 'Angola', 'Mozambique', 'Kenia', 'Etiopía', 'Kazajistán', 'Uzbekistán', 'Azerbaiyán', 'Ucrania', 'Grecia', 'Bulgaria', 'Serbia', 'Croacia', 'Eslovenia', 'Eslovaquia', 'Hungría', 'República Checa', 'Austria', 'Suiza', 'Irlanda', 'Escocia', 'Dinamarca', 'Finlandia', 'Lituania', 'Letonia', 'Estonia', 'Islandia', 'Vietnam', 'Tailandia', 'Indonesia', 'Malasia', 'Singapur', 'Filipinas', 'Taiwán', 'Pakistán', 'Bangladés', 'Nueva Zelanda', 'Uruguay', 'Paraguay', 'Bolivia', 'Ecuador', 'Venezuela', 'Panamá', 'Costa Rica', 'Guatemala', 'Honduras', 'República Dominicana', 'EE. UU.', 'EE UU', 'Dubái', 'Abu Dabi', 'Londres', 'París', 'Lisboa', 'Shanghái', 'Oriente Medio', 'Latinoamérica', 'Alemania', 'Francia', 'Portugal', 'Italia', 'Reino Unido', 'Polonia', 'Países Bajos', 'Bélgica', 'Suecia', 'Noruega', 'Rumanía', 'Turquía', 'Marruecos', 'Argelia', 'Egipto', 'Sudáfrica', 'Arabia Saudí', 'Emiratos', 'Catar', 'India', 'China', 'Japón', 'Corea', 'Australia', 'Estados Unidos', 'Canadá', 'México', 'Colombia', 'Perú', 'Chile', 'Argentina', 'Brasil']
+
+# ------------------------------------------- INVERSIÓN EXTRANJERA Y EXTERIOR
+inversion_extranjera: ['inversión extranjera', 'inversión exterior', 'capital extranjero', 'empresa extranjera']
+# Una empresa aragonesa (de la lista, o "la aragonesa X") que, en un titular con
+# un país extranjero, gana un contrato o abre una instalación
+gentilicios_de_empresa: ['la aragonesa', 'la zaragozana', 'la oscense', 'la turolense']
+gana_contrato: ['adjudica*', 'contrato', 'pedido', 'suministrará']
+abre_fuera: ['abre', 'abrirá', 'inaugur*', 'estrena', 'implanta', 'instala', 'desembarca', 'construirá']
+abre_que: ['sede', 'oficina', 'filial', 'delegación', 'planta', 'fábrica', 'factoría', 'nave', 'centro', 'tienda']
+
+# ---------------------------------------- SERVICIOS, AVERÍAS Y PUBLICIDAD
+# Estas empresas solo puntúan (y solo salen) por contratos, inversiones o compraventas
+empresas_de_servicios: ['Avanza', 'Avanza Zaragoza']
+motivos_de_servicios: ['contrato', 'adjudica*', 'licita*', 'concesión', 'inversión', 'invert*', 'inviert*', 'compra', 'comprará', 'venta', 'vende', 'adquier*', 'adquisición']
+# Averías y ciberataques (en el TITULAR): no salen, salvo que afecten a una
+# infraestructura crítica o a una de las empresas seguidas que no son de servicios
+incidencias: ['ciberataque', 'ataque informático', 'avería', 'averiado', 'hackeo', 'caída de la app', 'fallos en la aplicación']
+infraestructura_critica: ['infraestructura crítica', 'red eléctrica', 'subestación', 'apagón', 'aeropuerto', 'hospital', 'gasoducto', 'oleoducto', 'central nuclear', 'central eléctrica', 'embalse', 'presa', 'agua potable', 'red ferroviaria', 'alta velocidad', 'telecomunicaciones', 'comunicaciones críticas']
+# Contenido patrocinado: el de las empresas de servicios no sale; el resto sale marcado
+# como tal. Se reconoce por la dirección de la noticia.
+direcciones_patrocinadas: ['heraldo.es/branded/']
 
 # --------------------------------------------------------------- RESTAN
 politica:
@@ -377,6 +418,9 @@ actos_y_formacion:
   - 'olimpiada'
   - 'campeonato'
   - 'campus'
+  - 'robótica'
+  - 'para los más pequeños'
+  - 'Inventoneta'
   - 'taller'
 
 # Si el TITULAR contiene algo de esto, resta puntos aquí y además la
@@ -416,6 +460,11 @@ deportes_sucesos_ocio:
   - 'horóscopo'
   - 'receta'
   - 'escapada'
+  # Animales de compañía
+  - 'perro'
+  - 'gato'
+  - 'mascota'
+  - 'hurón'
   # Sucesos
   - 'accidente'
   - 'incendio'
@@ -506,6 +555,9 @@ asuntos:
   "Gala de CEOE Aragón":
     palabras: ['CEOE', 'Garamendi', 'Miguel Carreras']
     y_ademas: ['gala', 'Cumbre por la Competitividad', 'Premio de Honor', 'premia', 'concede una mención']
+  "Últimos días de los bonos Volveremos":
+    palabras: ['Volveremos']
+    y_ademas: ['saldo', 'últimas horas', 'transferencias']
   "Venta de Espúblico":
     palabras: ['Espúblico', 'Blackstone y Advent', 'Advent y Blackstone']
     y_ademas: ['compra', 'venta', 'vende*', 'adquier*', 'Blackstone', 'Advent']

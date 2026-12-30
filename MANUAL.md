@@ -36,6 +36,10 @@ Hay dos archivos, y los dos se editan igual:
 - **Judicial, huelgas, obras y actos solidarios:** se quitan de Empresas y Federaciones con la lista `ruido` de `palabras_clave.yml`. Lo judicial, las huelgas y las obras se mantienen si afectan a un tema estratégico, a la logística o a una empresa de las listas. Si falta una empresa grande, añádela.
 - **Aranceles y treguas sin relación con Aragón:** máximo 3 por semana (`maximo_nacionales_limitados`).
 - **Fecha:** manda la de publicación original. Lo publicado antes de la semana no entra, aunque el medio lo vuelva a mover.
+- **Empresas de servicios** (Avanza): solo salen por contratos, inversiones o compraventas. Se añaden en `empresas_de_servicios`.
+- **Averías y ciberataques:** no salen, salvo que afecten a una infraestructura crítica o a otra empresa seguida (`incidencias`, `infraestructura_critica`).
+- **Inversión extranjera en Aragón** y **aragonesas que ganan un contrato o abren sede fuera:** suman 3 puntos. Los países están en `fuera_de_espana`.
+- **BOE que entra siempre** (SOIVRE, Secretaría de Estado de Comercio, ferias comerciales): `boletines_siempre`, en `palabras_clave.yml`.
 - Las palabras nuevas de temas y empresas **se buscan solas** en Heraldo, elEconomista y EFE.
 
 > Si algo sale mal (por ejemplo, se borró un espacio), la pestaña **Actions** mostrará la ejecución en rojo. Basta con deshacer el cambio desde el historial del archivo (**History**).

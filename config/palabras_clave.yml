@@ -107,6 +107,8 @@ apartados:
       - 'estudiante'
       - 'premio'
       - 'gala'
+      - 'sanidad'
+      - 'formación para el empleo'
     exige_empresa: true         # además, tiene que hablar de alguna empresa (lista más abajo)
     prensa:
       - '"inversión extranjera" Aragón'
@@ -195,6 +197,7 @@ apartados:
       - 'hipermercado'
       - 'supermercado'
       - 'Volveremos'
+    quitar_ruido: true
     titular_no_debe_contener:   # si aparece alguna, no va en este apartado
       - 'desaloj*'
       - 'gas'
@@ -219,6 +222,8 @@ apartados:
       - 'roscón'
       - 'socavón'
       - 'regalo'
+      - 'escaparate'
+      - 'Harry Potter'
       - 'comercio exterior'
     # Aperturas y tiendas: solo interesan si son de una gran cadena
     solo_grandes_cadenas: ['abre', 'abrirá', 'apertura', 'inaugura', 'tienda', 'local', 'traspaso', 'barrio', 'cierra']
@@ -367,6 +372,14 @@ apartados:
   - nombre: "ICEX y Ministerio de Economía, Comercio y Empresa (BOE)"
     prioridad: 7
     prensa: []
+    # Entran siempre, aunque no citen a Aragón (también oposiciones y personal)
+    boletines_siempre:
+      - 'SOIVRE'
+      - 'Secretaría de Estado de Comercio'
+      - 'Dirección General de Comercio Internacional e Inversiones'
+      - 'feria comercial'
+      - 'ferias comerciales'
+      - 'ferias internacionales'
     boletines:
       - 'ICEX'
       - 'Exportación e Inversiones'

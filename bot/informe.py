@@ -92,6 +92,8 @@ def nombres_medios(cfg: dict) -> str:
 
 
 def marca(n: dict, cfg: dict) -> str:
+    if "heraldo.es/branded/" in n["url"]:
+        return " (contenido patrocinado)"
     return " (suscriptores)" if any(m["nombre"] == n["fuente"] and m.get("suscriptores") for m in cfg["medios"]) else ""
 
 

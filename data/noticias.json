@@ -1,5 +1,453 @@
 [
  {
+  "titulo": "‘Aulas que respiran’ culmina 2026 con una inversión de 7,5 millones para mejorar el confort térmico de 367 infraestructuras educativas",
+  "url": "https://www.aragonhoy.es/educacion-ciencia-y-universidades/aulas-respiran-culmina-2026-inversion-7-5-millones-mejorar-confort-termico-367-infraestructuras-educativas-107541",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El programa ha completado tres fases, con 439 libramientos distribuidos por las tres provincias: se ha actuado en 205 infraestructuras en en Zaragoza, 88 en Huesca y 74 en Teruel",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "Zaragoza",
+   "Huesca",
+   "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 7.5,
+  "leida": true
+ },
+ {
+  "titulo": "Volveremos encara sus últimas horas en Aragón: \"Gástalo o pásalo antes del 31 de diciembre\"",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/historico-comercio-coso-que-resiste-obras-gente-viene-propio-tienda/202612301030001030958.html",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Digital",
+  "entradilla": "La directora general de PYMES, Autónomos, Comercio Interior y Consumo del Gobierno de Aragón recuerda el plazo del programa Volveremos",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Un testaferro de Forestalia administraba las firmas que recibían el pago de comisiones para altos cargos del PSOE",
+  "url": "https://www.eleconomista.es/actualidad/noticias/14040713/12/26/un-testaferro-de-forestalia-administraba-las-firmas-que-recibian-el-pago-de-comisiones-para-altos-cargos-del-psoe.html",
+  "fecha": "2026-12-30",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "leida": true
+ },
+ {
+  "titulo": "Saturación en Urgencias por la gripe: el Hospital Royo Villanova de Zaragoza abre más camas y refuerza la plantilla",
+  "url": "https://www.heraldo.es/noticias/aragon/2026/12/30/saturacion-urgencias-por-gripe-hospital-royo-villanova-zaragoza-abre-mas-camas-refuerza-plantilla-2080774.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Tanto el centro de la Margen Izquierda como el Miguel Servet seguían teniendo este martes pacientes en los pasillos a la espera de una habitación.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "San Mateo de Gállego se rodea de un equipo de expertos ante la llegada del centro de datos de Amazon",
+  "url": "https://www.aragondigital.es/articulo/zaragoza-provincia/san-mateo-gallego-rodea-equipo-expertos-llegada-centro-datos-amazon/202612301136291031118.html",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Ayuntamiento de la localidad quiere defender los intereses del municipio y de los vecinos",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "centro de datos",
+   "Amazon Web Services",
+   "AWS",
+   "Amazon",
+   "zaragozana"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Romper el 'coco' del rol de las mujeres ganaderas",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/romper-coco-rol-las-mujeres-ganaderas-2079563.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "CoCo es el nombre de un proyecto europeo en el que participa el CITA y que analiza el papel de la mujer en la ganadería europea e incide en la falta de reconocimiento de su labor.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Plantas y microorganismos: la investigación abre nuevas vías frente al lindano en Aragón",
+  "url": "https://www.aragondigital.es/articulo/medio-ambiente/plantas-microorganismos-investigacion-abre-nuevas-vias-frente-lindano-aragon/202612301000001030203.html",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Gobierno de Aragón investiga el potencial de los procesos naturales para complementar los tratamientos existentes y avanzar hacia una descontaminación más sostenible del territorio",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "Sabiñánigo"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Más de 28.000 usuarios de Volveremos han utilizado las transferencias de saldo por valor de 350.000 euros",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/25-000-usuarios-volveremos-han-utilizado-transferencias-saldo-310-000-euros-107558",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El programa impulsado por el Gobierno de Aragón junto a 71 ayuntamientos de toda la Comunidad supera el millón de transacciones y encara sus últimos días de actividad.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 89.3,
+  "leida": true
+ },
+ {
+  "titulo": "Los salarios crecerán un 3,4 % en 2027 y ganarán poder adquisitivo, según Adecco",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/los-salarios-creceran-un-3-4-2027-ganaran-poder-adquisitivo-segun-adecco-2080854.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "De acuerdo con el informe publicado este miércoles, en 2026 el margen de mejora real de los salarios se ha quedado en el 0,6 %, una cifra que se ampliará al 1,2 % en 2027.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Los Presupuestos de 2023 se prorrogarán por cuarta vez, a la espera de unas nuevas cuentas a comienzos de año",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/presupuestos-prorrogaran-cuarta-vez-espera-nuevas-cuentas-comienzos-ano-2080875.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El líder del Partido Popular, Alberto Núñez Feijóo, ya ha avanzado su voluntad de presentar y aprobar el próximo año tanto unos Presupuestos actualizados para 2027.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Los 367 colegios e institutos públicos de Aragón que han climatizado sus aulas gracias a una inversión de 7,5 millones de la DGA",
+  "url": "https://www.heraldo.es/noticias/aragon/2026/12/30/367-colegios-institutos-climatizado-aulas-gracias-inversion-7-5-millones-gobierno-aragon-2080862.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Educación ha llevado a cabo con fondos propios de la DGA el programa 'Aulas que respiran' en tres fases con actuaciones en 205 centros de Zaragoza, 88 de Huesca y 74 de Teruel",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza",
+   "Huesca",
+   "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 7.49,
+  "leida": true
+ },
+ {
+  "titulo": "La parte fija de la factura de la luz bajará en 2027 por el recorte de cargos y peajes",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/parte-fija-factura-luz-bajara-2027-recorte-cargos-peajes-2080762.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El BOE publica los costes regulados definitivos, aunque su impacto en el recibo será limitado al representar solo entre el 10 % y el 15 % del recibo.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "La UE rebaja las restricciones para el bovino aragonés tras meses sin detectarse focos de dermatosis nodular",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/ue-rebaja-las-restricciones-para-bovino-aragones-tras-meses-sin-detectarse-focos-dermatosis-nodular-2080884.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La campaña sanitaria se ha desarrollado sobre un censo de 324.621 cabezas de ganado vacuno de 2.159 explotaciones, con una cobertura de vacunación superior al 95 % según el último plan oficial.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "La DGT retoma la matriculación de vehículos tras el ciberataque",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/dgt-retoma-matriculacion-vehiculos-tras-ciberataque-2080865.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Tráfico recuerda que gestiona más de 5 millones de operaciones diarias y admite el impacto de las restricciones en los canales digitales y los trámites.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 5.0,
+  "leida": true
+ },
+ {
+  "titulo": "España propone Móra la Nova en Tarragona para acoger la gigafactoría de IA de la Unión Europea",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/espana-presenta-tarragona-candidatura-gigafactoria-europea-inteligencia-artificial-ia-2080869.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La candidatura plantea una infraestructura de computación de alcance europeo y está en conversaciones para ampliar el proyecto en la Comunidad de Madrid.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "gigafactoría"
+  ],
+  "mw": 0.0,
+  "meur": 30000.0,
+  "leida": true
+ },
+ {
+  "titulo": "Enrique Bunbury, a los 59 años: \"Como no puedo abrazar a cada aragonés, desde aquí les doy a todos gracias por su cariño y les prometo que aún me quedan un par de cosas por decir\"",
+  "url": "https://www.heraldo.es/noticias/aragon/2026/12/30/enrique-bunbury-59anos-como-no-puedo-abrazar-cada-aragones-gracias-prometo-quedan-par-cosas-decir-premio-aragon-2026-2077171.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El artista zaragozano recibió el 14 de diciembre el Premio Aragón y preparó un discurso generoso, de miras amplias en el que recordó sus inicios en la música, las dificultades sorteadas, las alegrías y no escatimó en detalles a la hora de hablar de sus inquietudes.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "Zaragoza",
+   "zaragozano"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El campo aragonés cambia de tendencia y gana 457 nuevos autónomos en 2026",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/campo-aragones-cambia-tendencia-gana-457-nuevos-autonomos-2026-2080773.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Tras años de un continuo goteo de pérdida de profesionales, el número de afiliados a la Seguridad Social Agraria se incrementa hasta los 17.465.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Ingreso Mínimo Vital sube en el año 2027: las nuevas cuantías al mes del IMV",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/ingreso-minimo-vital-sube-ano-nuevas-cuantias-mes-imv-2027-2080400.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Según recoge el Real Decreto-ley 46/2026, publicado en el Boletín Oficial del Estado (BOE), la cuantía mensual de la renta garantizada del Ingreso Mínimo Vital (IMV) para un beneficiario individual ascenderá.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Según los datos avanzados este miércoles por el Instituto Nacional de Estadística (INE).",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Gobierno de Aragón reclama al Estado que elimine la obligación de registrar los hurones de caza",
+  "url": "https://www.aragonhoy.es/medio-ambiente-turismo/gobierno-aragon-reclama-elimine-obligacion-registrar-hurones-caza-107559",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El Ejecutivo autonómico autoriza un requerimiento al Gobierno de España para exigir que suprima la obligación de implantar microchips y registrar estos animales utilizados en la actividad cinegética",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "microchip",
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Dos pueblos de Huesca ganan una batalla judicial al Ministerio de Agricultura tras cuatro años de protestas",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/dos-pueblos-huesca-ganan-una-batalla-judicial-ministerio-agricultura-tras-cuatro-anos-protestas-2080839.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El Supremo anula el acuerdo del Consejo de Ministros que excluyó de la evaluación ambiental un proyecto de modernización que causa afecciones en Huerto y Salillas por la construcción de balsas y el paso de tuberías",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Huesca"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Detenidas cinco mujeres que intercambiaban las etiquetas de los precios en un centro comercial de Zaragoza",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/30/policia-detiene-cinco-mujeres-estafaban-intercambiando-etiquetas-precios-productos-centro-comercial-zaragoza-2080855.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El valor de los productos que las detenidas manipularon de manera fraudulenta alcanzó los 800 euros",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Dario Sampietro, el rostro de Lord del Formatge en el mercadillo de Navidad: \"Tenemos la suerte de compartir nuestros quesos con la hermosa gente de Zaragoza\"",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/30/dario-sampietro-rostro-lord-formatge-mercadillo-navidad-tenemos-suerte-compartir-nuestros-quesos-con-hermosa-gente-zaragoza-2078244.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La firma lleva más de dos décadas recorriendo ferias y mercados y estos días vuelve a ofrecer sus selectos productos en la plaza del Pilar.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Cristina Armunia: \"Antes los lugares pequeños eran una losa, ahora hay cosas que están cambiando\"",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/30/cristina-armunia-antes-los-lugares-pequenos-eran-una-losa-ahora-hay-cosas-que-estan-cambiando-2080716.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "La escritora turolense cierra un año de éxito con su novela 'La puta Margarita y otras flores de mi pueblo'. Ya trabaja en nuevos proyectos literarios de cara a 2027",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Aragón reclama al Gobierno central que elimine la obligación de registrar a los hurones de caza",
+  "url": "https://www.aragondigital.es/articulo/medio-ambiente/aragon-reclama-gobierno-central-que-elimine-obligacion-registrar-hurones-caza/202612301045201031106.html",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Ejecutivo autonómico remitirá un requerimiento al Consejo de Ministros para derogar parcialmente el real decreto",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "microchip",
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Aragón invierte casi 7,5 millones en climatizar las aulas: estas son las mejoras realizadas",
+  "url": "https://www.aragondigital.es/articulo/educacion/bachillerato-concertado-desplome-pisa-asi-ha-sido-ano-educativo-aragon/202612301023251031100.html",
+  "fecha": "2026-12-30",
+  "fuente": "Aragón Digital",
+  "entradilla": "El programa \"Aulas que respiran\" ha permitido financiar mejoras en 367 infraestructuras educativas públicas",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "aragonesa",
+   "Zaragoza",
+   "Huesca",
+   "Teruel"
+  ],
+  "mw": 0.0,
+  "meur": 1511.0,
+  "leida": true
+ },
+ {
+  "titulo": "Alfonso Muñoz, funcionario de la Seguridad Social: \"En España existen 12 modalidades de jubilación. Lo importante es conocer las posibilidades y requisitos de cada una\"",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/30/alfonso-munoz-funcionario-seguridad-social-espana-modalidades-jubilacion-conocer-posibilidades-requisitos-2080431.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Hay distintas opciones para jubilarse, desde retirarse antes de la edad ordinaria hasta seguir trabajando mientras se cobra una parte de la pensión.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "\"Despegue sin precedentes\" de la transformación de locales comerciales en pisos en Zaragoza: cinco barrios acaparan el 76%",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/30/despegue-sin-precedentes-transformacion-locales-comerciales-pisos-zaragoza-cinco-barrios-acaparan-76-2080885.html",
+  "fecha": "2026-12-30",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Siete de cada diez nuevas viviendas son promovidas por sociedades y empresas especializadas en rehabilitación. En un año se han duplicado las autorizaciones.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Zaragoza sube el precio de los viajes en autobús y el tranvía, mantiene la bonificación del 40% y amplía la rebaja para los jubilados",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/zaragoza-sube-precio-los-viajes-autobus-tranvia-amplia-rebaja-para-los-jubilados-2080769.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Se mantiene la gratuidad infantil, la bonificación específica para personas con discapacidad y el 50% para jóvenes.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 1.1,
+  "leida": true
+ },
+ {
   "titulo": "Zaragoza premia los escaparates navideños de nueve comercios: estos son los ganadores",
   "url": "https://www.aragondigital.es/articulo/zaragoza/zaragoza-premia-escaparates-navidenos-nueve-comercios-son-ganadores/202612291332051031007.html",
   "fecha": "2026-12-29",
@@ -143,6 +591,34 @@
   "leida": true
  },
  {
+  "titulo": "Los hogares españoles 'tiran' 1.528 millones en comida esta Navidad, 124 euros por familia",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/29/hogares-espanoles-tiran-1-528-millones-comida-navidad-124-euros-familia-eae-business-school-2080726.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Los dulces y la repostería navideña -turrones, polvorones, mantecados y roscones- son los productos más afectados y se desperdician en el 44,5 % de los hogares españoles.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 1528.0,
+  "leida": true
+ },
+ {
+  "titulo": "Las aerolíneas suspenden vuelos y ajustan rutas a Cuba tras el ataque militar de Estados Unidos",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/29/aerolineas-suspenden-vuelos-ajustan-rutas-cuba-ataque-militar-estados-unidos-2080659.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "En cuanto a las compañías estadounidenses, American Airlines anunció la cancelación de su actividad con Cuba hasta el 1 de enero de 2027.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "La venta de la aragonesa Espúblico, aparcada por las dudas de la IA",
   "url": "https://www.heraldo.es/noticias/economia/2026/12/29/venta-aragonesa-espublico-aparcada-por-las-dudas-ia-2080607.html",
   "fecha": "2026-12-29",
@@ -213,6 +689,21 @@
   "leida": true
  },
  {
+  "titulo": "La Diputación de Zaragoza aprueba un presupuesto de \"récord\" entre críticas del PP: \"Nos pidieron propuestas a través de Whatsapp\"",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/diputacion-zaragoza-aprueba-un-presupuesto-record-entre-criticas-oposicion-nos-pidieron-propuestas-traves-whatsapp-2080625.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Las cuentas incluyen otro plan de vivienda con 25 millones de euros y se destinarán 4,6 millones a crear 81 plazas de bomberos.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 279.8,
+  "leida": true
+ },
+ {
   "titulo": "La DPZ aprueba un presupuesto de \"récord\" entre críticas del PP: \"Nos pidieron propuestas a través de Whatsapp\"",
   "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/diputacion-zaragoza-aprueba-un-presupuesto-record-entre-criticas-oposicion-nos-pidieron-propuestas-traves-whatsapp-2080625.html",
   "fecha": "2026-12-29",
@@ -239,6 +730,20 @@
    "Huesca",
    "Barbastro"
   ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/29/agencia-tributaria-detecta-nuevos-accesos-no-autorizados-datos-personales-su-sede-electronica-2080747.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Tras detectar estos accesos, la Agencia bloqueó el acceso a los formularios afectados y reforzó la vigilancia.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [],
   "mw": 0.0,
   "meur": 0.0,
   "leida": true
@@ -274,6 +779,38 @@
   "leida": true
  },
  {
+  "titulo": "El agro aragonés despide un 2026 de buenas producciones pero baja rentabilidad, marcado por el desplome de los precios del porcino",
+  "url": "https://www.heraldo.es/noticias/economia/2026/12/29/agro-aragones-despide-un-2026-buenas-producciones-pero-baja-rentabilidad-marcado-por-desplome-los-precios-porcino-2080697.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "Según el balance realizado por UAGA, el sector ha facturado este año algo más de 6.000 millones de euros, una cifra similar a la del ejercicio anterior que contrasta con una caída de la renta cercana al 10 %.",
+  "economia": true,
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [
+   "Aragón"
+  ],
+  "mw": 0.0,
+  "meur": 6010.0,
+  "leida": true
+ },
+ {
+  "titulo": "El INAEM y el Ayuntamiento de Zaragoza firman un convenio para impulsar la formación para el empleo",
+  "url": "https://www.aragonhoy.es/economia-competitividad-y-empleo/inaem-ayuntamiento-zaragoza-firman-convenio-impulsar-formacion-107553",
+  "fecha": "2026-12-29",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El acto tendrá lugar mañana miércoles a partir de las 10:30 h. en la sede central del INAEM, en Zaragoza.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 1.12,
+  "leida": true
+ },
+ {
   "titulo": "El Gran Wyoming, dueño de 19 viviendas: \"Si suben los impuestos de patrimonio, eso perjudica a propietarios como yo. Otra cosa es que esté de acuerdo o no con ello\"",
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/29/gran-wyoming-dueno-19-viviendas-si-suben-impuestos-perjudica-propietarios-como-yo-2078334.html",
   "fecha": "2026-12-29",
@@ -286,6 +823,22 @@
   ],
   "mw": 0.0,
   "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Gobierno de Aragón destina 1,12 millones de euros a reforzar la formación para el empleo en Zaragoza",
+  "url": "https://www.aragonhoy.es/consejos-de-gobierno/gobierno-aragon-destina-1-12-millones-euros-reforzar-formacion-zaragoza-107546",
+  "fecha": "2026-12-29",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El Consejo de Gobierno ha aprobado un convenio entre el INAEM y el Instituto Municipal de Empleo y Fomento Empresarial para ampliar la oferta formativa, mejorar la empleabilidad y facilitar el acceso al mercado laboral",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "pistas": [
+   "Aragón",
+   "aragonés",
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 1.13,
   "leida": true
  },
  {
@@ -304,6 +857,50 @@
   "leida": true
  },
  {
+  "titulo": "El Gobierno de Aragón aprueba los dos acuerdos históricos que mejoran las condiciones laborales de los trabajadores del SALUD",
+  "url": "https://www.aragonhoy.es/consejos-de-gobierno/gobierno-aragon-aprueba-dos-acuerdos-historicos-mejoran-condiciones-laborales-trabajadores-salud-107551",
+  "fecha": "2026-12-29",
+  "fuente": "Aragón Hoy",
+  "entradilla": "Las medidas, que suponen una inversión de 90 millones de euros entre 2027 y 2029, elevan la retribución de las guardias y hacen efectivo el nivel IV de carrera profesional, entre otras medidas",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "pistas": [
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 90.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Gobierno de Aragón aprueba el Plan General de Contratación para la XII Legislatura",
+  "url": "https://www.aragonhoy.es/consejos-de-gobierno/gobierno-aragon-aprueba-plan-general-contratacion-xii-legislatura-107549",
+  "fecha": "2026-12-29",
+  "fuente": "Aragón Hoy",
+  "entradilla": "El documento establece las prioridades y líneas estratégicas de la contratación pública autonómica y permitirá anticipar al mercado los principales contratos previstos durante la legislatura",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "pistas": [
+   "Aragón"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "El Ejecutivo aragonés aprueba el Plan Anual Normativo para 2027",
+  "url": "https://www.aragonhoy.es/consejos-de-gobierno/ejecutivo-aragones-aprueba-plan-anual-normativo-2027-107550",
+  "fecha": "2026-12-29",
+  "fuente": "Aragón Hoy",
+  "entradilla": "Cuenta con 14 iniciativas legales, 59 decretos y 35 órdenes, además de 33 órdenes por las que se aprueban bases reguladoras",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "pistas": [
+   "Aragón",
+   "aragonés"
+  ],
+  "mw": 0.0,
+  "meur": 0.0,
+  "leida": true
+ },
+ {
   "titulo": "El Consejo Escolar de Aragón alerta de la pérdida de alumnado en 12 de las 33 comarcas en el último lustro",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/29/consejo-escolar-aragon-alerta-perdida-alumnado-12-las-33-comarcas-ultimo-lustro-2080573.html",
   "fecha": "2026-12-29",
@@ -316,6 +913,21 @@
   ],
   "mw": 0.0,
   "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Ejea de los Caballeros aprueba un presupuesto al alza: las partidas más significativas",
+  "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/ejea-los-caballeros-aprueba-un-presupuesto-alza-las-partidas-mas-significativas-2080739.html",
+  "fecha": "2026-12-29",
+  "fuente": "Heraldo de Aragón",
+  "entradilla": "El capítulo de inversiones, dotado con 6 millones de euros, representa el 21,62 % de las cuentas municipales.",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-29",
+  "pistas": [
+   "Ejea"
+  ],
+  "mw": 0.0,
+  "meur": 27.88,
   "leida": true
  },
  {
@@ -362,6 +974,15 @@
   "leida": true
  },
  {
+  "titulo": "Aragón destina 90 millones para mejorar las condiciones salariales de los trabajadores de la sanidad pública",
+  "url": "https://www.eleconomista.es/economia/noticias/14040883/12/26/aragon-destina-90-millones-para-mejorar-las-condiciones-salariales-de-los-trabajadores-de-la-sanidad-publica.html",
+  "fecha": "2026-12-29",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "leida": true
+ },
+ {
   "titulo": "Aragón cierra 2026 con la vivienda un 13,8 % más cara pese a los primeros síntomas de \"desaceleración\"",
   "url": "https://www.heraldo.es/noticias/aragon/2026/12/29/aragon-cierra-2026-con-vivienda-un-13-8-mas-cara-pese-los-primeros-sintomas-desaceleracion-2080582.html",
   "fecha": "2026-12-29",
@@ -374,6 +995,15 @@
   ],
   "mw": 0.0,
   "meur": 0.0,
+  "leida": true
+ },
+ {
+  "titulo": "Aragón buscará un perfil técnico para el INAGA tras cesar a Luis Simal por el caso Forestalia",
+  "url": "https://www.eleconomista.es/actualidad/noticias/14040903/12/26/aragon-buscara-un-perfil-tecnico-para-el-inaga-tras-cesar-a-luis-simal-por-el-caso-forestalia.html",
+  "fecha": "2026-12-29",
+  "fuente": "elEconomista",
+  "entradilla": "",
+  "recogido": "2026-12-30T12:57:26+01:00",
   "leida": true
  },
  {
@@ -9026,6 +9656,21 @@
   "mw": 0.0,
   "meur": 0.0,
   "publicada": "2026-12-27",
+  "leida": true
+ },
+ {
+  "titulo": "El Parque del Agua tendrá una nueva zona de juegos infantiles y renovará la plaza Fluvi",
+  "url": "https://www.aragondigital.es/articulo/zaragoza/parque-agua-nueva-zona-juegos-infantiles-renovara-plaza-fluvi/202611211043401023392.html",
+  "fecha": "2026-11-21",
+  "fuente": "Aragón Digital",
+  "entradilla": "El Ayuntamiento de Zaragoza ya trabaja en un proyecto, que podría adjudicarse a lo largo de 2027, para renovar esa zona",
+  "recogido": "2026-12-30T12:57:26+01:00",
+  "publicada": "2026-12-30",
+  "pistas": [
+   "Zaragoza"
+  ],
+  "mw": 0.0,
+  "meur": 0.22,
   "leida": true
  }
 ]

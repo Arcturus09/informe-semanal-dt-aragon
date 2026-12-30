@@ -330,12 +330,16 @@ hechos_concretos:
   - 'nueva planta'
 
   - 'adjudica*'
+  - 'gana un contrato'
+  - 'gana el contrato'
+  - 'logra un contrato'
+  - 'logra el contrato'
 
 # ---------------------------------------------------- CONTRATOS PÚBLICOS
 # Solo interesan si los gana una empresa extranjera (el nombre se busca también
 # en el texto) o si una empresa aragonesa gana un contrato fuera de España.
 contratos_publicos: ['adjudica*', 'licita*', 'licitación', 'concesión', 'contrata pública']
-fuera_de_espana: ['extranjero', 'Omán', 'Qatar', 'Kuwait', 'Baréin', 'Israel', 'Irak', 'Jordania', 'Líbano', 'Libia', 'Túnez', 'Senegal', 'Costa de Marfil', 'Ghana', 'Nigeria', 'Angola', 'Mozambique', 'Kenia', 'Etiopía', 'Kazajistán', 'Uzbekistán', 'Azerbaiyán', 'Ucrania', 'Grecia', 'Bulgaria', 'Serbia', 'Croacia', 'Eslovenia', 'Eslovaquia', 'Hungría', 'República Checa', 'Austria', 'Suiza', 'Irlanda', 'Escocia', 'Dinamarca', 'Finlandia', 'Lituania', 'Letonia', 'Estonia', 'Islandia', 'Vietnam', 'Tailandia', 'Indonesia', 'Malasia', 'Singapur', 'Filipinas', 'Taiwán', 'Pakistán', 'Bangladés', 'Nueva Zelanda', 'Uruguay', 'Paraguay', 'Bolivia', 'Ecuador', 'Venezuela', 'Panamá', 'Costa Rica', 'Guatemala', 'Honduras', 'República Dominicana', 'EE. UU.', 'EE UU', 'Dubái', 'Abu Dabi', 'Londres', 'París', 'Lisboa', 'Shanghái', 'Oriente Medio', 'Latinoamérica', 'Alemania', 'Francia', 'Portugal', 'Italia', 'Reino Unido', 'Polonia', 'Países Bajos', 'Bélgica', 'Suecia', 'Noruega', 'Rumanía', 'Turquía', 'Marruecos', 'Argelia', 'Egipto', 'Sudáfrica', 'Arabia Saudí', 'Emiratos', 'Catar', 'India', 'China', 'Japón', 'Corea', 'Australia', 'Estados Unidos', 'Canadá', 'México', 'Colombia', 'Perú', 'Chile', 'Argentina', 'Brasil']
+fuera_de_espana: ['extranjero', 'Nueva York', 'Chicago', 'Los Ángeles', 'Miami', 'Texas', 'California', 'Berlín', 'Múnich', 'Roma', 'Milán', 'Bruselas', 'Ámsterdam', 'Varsovia', 'Estambul', 'Casablanca', 'El Cairo', 'Riad', 'Doha', 'Pekín', 'Tokio', 'Ciudad de México', 'Bogotá', 'Buenos Aires', 'São Paulo', 'Omán', 'Qatar', 'Kuwait', 'Baréin', 'Israel', 'Irak', 'Jordania', 'Líbano', 'Libia', 'Túnez', 'Senegal', 'Costa de Marfil', 'Ghana', 'Nigeria', 'Angola', 'Mozambique', 'Kenia', 'Etiopía', 'Kazajistán', 'Uzbekistán', 'Azerbaiyán', 'Ucrania', 'Grecia', 'Bulgaria', 'Serbia', 'Croacia', 'Eslovenia', 'Eslovaquia', 'Hungría', 'República Checa', 'Austria', 'Suiza', 'Irlanda', 'Escocia', 'Dinamarca', 'Finlandia', 'Lituania', 'Letonia', 'Estonia', 'Islandia', 'Vietnam', 'Tailandia', 'Indonesia', 'Malasia', 'Singapur', 'Filipinas', 'Taiwán', 'Pakistán', 'Bangladés', 'Nueva Zelanda', 'Uruguay', 'Paraguay', 'Bolivia', 'Ecuador', 'Venezuela', 'Panamá', 'Costa Rica', 'Guatemala', 'Honduras', 'República Dominicana', 'EE. UU.', 'EE UU', 'Dubái', 'Abu Dabi', 'Londres', 'París', 'Lisboa', 'Shanghái', 'Oriente Medio', 'Latinoamérica', 'Alemania', 'Francia', 'Portugal', 'Italia', 'Reino Unido', 'Polonia', 'Países Bajos', 'Bélgica', 'Suecia', 'Noruega', 'Rumanía', 'Turquía', 'Marruecos', 'Argelia', 'Egipto', 'Sudáfrica', 'Arabia Saudí', 'Emiratos', 'Catar', 'India', 'China', 'Japón', 'Corea', 'Australia', 'Estados Unidos', 'Canadá', 'México', 'Colombia', 'Perú', 'Chile', 'Argentina', 'Brasil']
 
 # ------------------------------------------- INVERSIÓN EXTRANJERA Y EXTERIOR
 inversion_extranjera: ['inversión extranjera', 'inversión exterior', 'capital extranjero', 'empresa extranjera']

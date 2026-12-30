@@ -296,7 +296,11 @@ class Analizador:
             if any(self.busca(titulo, c["palabras"]) and self.busca(titulo, c["con"]) for c in ap.get("combinadas") or []):
                 return ap["nombre"]
             filtro = ap["titular_debe_contener"]
-            if not filtro or self.busca(titulo, ap.get("titular_no_debe_contener")):
+            # "Carreras" (la empresa) no debe chocar con un filtro como "carrera"
+            sin_nombres = titulo
+            for x in self.busca(titulo, list(self.nombres)):
+                sin_nombres = sin_nombres.replace(x, "")
+            if not filtro or self.busca(sin_nombres, ap.get("titular_no_debe_contener")):
                 continue
             if self.busca(titulo, ap.get("solo_grandes_cadenas")) and not self.busca(titulo, ap.get("grandes_cadenas")):
                 continue
@@ -393,8 +397,12 @@ def agrupar_asuntos(noticias: list[dict], an: Analizador) -> list[list[dict]]:
     def dias(a: int, b: int) -> int:
         return abs((date.fromisoformat(noticias[a]["fecha"]) - date.fromisoformat(noticias[b]["fecha"])).days)
 
+    lugares = [set(an.busca(texto(n), an.i.get("fuera_de_espana"))) if an.exito_exterior(n) else set() for n in noticias]
+
     def parecido(a: int, b: int) -> float:
         """0 a 1; a partir de 0,4 se considera el mismo hecho."""
+        if lugares[a] and lugares[b] and not lugares[a] & lugares[b]:
+            return 0.0  # la misma empresa gana contratos en países distintos: son dos noticias
         if dias(a, b) > 4:
             return 0.0
         v = coseno(tit[a], tit[b])

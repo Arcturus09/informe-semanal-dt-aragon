@@ -31,7 +31,11 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 #  "ACTIVADO", el bot SOLO envía a la dirección de pruebas
 #  (secreto CORREO_PRUEBAS) y bloquea cualquier dirección oficial,
 #  aunque alguien la haya puesto en DESTINATARIOS.
+#
+#  Paso intermedio: con el valor "DIRECCION" se añade UNA sola dirección
+#  de la oficina (secreto CORREO_DIRECCION). El buzón general sigue bloqueado.
 # =====================================================================
+BUZON_OFICIAL = "zaragoza@comercio.mineco.es"
 DOMINIOS_OFICIALES = ("mineco.es", "comercio.gob.es", ".gob.es", "icex.es")
 
 
@@ -41,10 +45,20 @@ def es_oficial(direccion: str) -> bool:
 
 
 def destinatarios_permitidos() -> list[str]:
-    activado = os.environ.get("ENVIO_OFICIAL", "").strip() == "ACTIVADO"
+    fase = os.environ.get("ENVIO_OFICIAL", "").strip()
+    activado = fase == "ACTIVADO"
     pruebas = [d.strip() for d in os.environ.get("CORREO_PRUEBAS", "").split(",") if d.strip()]
     if not activado:
         lista = [d for d in pruebas if not es_oficial(d)]
+        if fase == "DIRECCION":
+            d = os.environ.get("CORREO_DIRECCION", "").strip()
+            oficiales = {x.strip().lower() for x in os.environ.get("DESTINATARIOS", "").split(",")} | {BUZON_OFICIAL}
+            valida = re.fullmatch(r"[^@\s,;<>]+@[^@\s,;<>]+", d) and d.lower() not in oficiales
+            if valida and d.lower() not in {x.lower() for x in lista}:
+                lista.append(d)
+            print("BUZÓN OFICIAL BLOQUEADO: se envía a pruebas y a la dirección personal de la oficina." if valida else
+                  "AVISO: CORREO_DIRECCION falta, no es una única dirección válida o es el buzón oficial. Solo pruebas.")
+            return lista
         print(f"SEGURO ACTIVO: solo se envía a la dirección de pruebas ({len(lista)} dirección/es).")
         return lista
     lista = [d.strip() for d in os.environ.get("DESTINATARIOS", "").split(",") if d.strip()]
@@ -339,16 +353,24 @@ def enviar(asunto: str, cuerpo_html: str, cuerpo_texto: str) -> None:
     if not para:
         print("No hay destinatarios permitidos. No se envía nada.")
         return
-    msg = EmailMessage()
-    msg["Subject"] = asunto
-    msg["From"] = formataddr((REMITENTE_NOMBRE, usuario))
-    msg["To"] = ", ".join(para)
-    msg.set_content(cuerpo_texto)
-    msg.add_alternative(cuerpo_html, subtype="html")
+    enviados = 0
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(usuario, clave)
-        s.send_message(msg)
-    print(f"Correo enviado a {len(para)} destinatario/s.")
+        for destino in para:  # un correo por persona: nadie ve las demás direcciones
+            msg = EmailMessage()
+            msg["Subject"] = asunto
+            msg["From"] = formataddr((REMITENTE_NOMBRE, usuario))
+            msg["To"] = destino
+            msg.set_content(cuerpo_texto)
+            msg.add_alternative(cuerpo_html, subtype="html")
+            try:
+                s.send_message(msg)
+                enviados += 1
+            except smtplib.SMTPException as e:  # sin la dirección: el registro es público
+                print(f"AVISO: un destinatario ha fallado ({type(e).__name__}).")
+    if not enviados:
+        raise RuntimeError("No se ha podido enviar a ningún destinatario.")
+    print(f"Correo enviado a {enviados} destinatario/s.")
 
 
 # ------------------------------------------------------------- main

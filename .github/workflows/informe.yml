@@ -42,6 +42,7 @@ jobs:
       GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
       GMAIL_CONTRASENA_APP: ${{ secrets.GMAIL_CONTRASENA_APP }}
       CORREO_PRUEBAS: ${{ secrets.CORREO_PRUEBAS }}
+      CORREO_DIRECCION: ${{ secrets.CORREO_DIRECCION }}
       DESTINATARIOS: ${{ secrets.DESTINATARIOS }}
       ENVIO_OFICIAL: ${{ vars.ENVIO_OFICIAL }}
     steps:

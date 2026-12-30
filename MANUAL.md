@@ -71,6 +71,7 @@ A los pocos minutos la web estará en https://arcturus09.github.io/informe-seman
 | `GMAIL_USUARIO` | la dirección de Gmail que envía |
 | `GMAIL_CONTRASENA_APP` | las 16 letras de la contraseña de aplicación |
 | `CORREO_PRUEBAS` | la dirección donde llegan las pruebas |
+| `CORREO_DIRECCION` | una sola dirección personal de la oficina, para el paso intermedio |
 | `DESTINATARIOS` | el buzón oficial (se puede poner ya; el seguro impide usarlo) |
 
 Los secretos no los ve nadie, ni siquiera quien tenga acceso al repositorio.
@@ -84,12 +85,16 @@ Los secretos no los ve nadie, ni siquiera quien tenga acceso al repositorio.
 
 Mientras no se active, el bot **solo** envía a `CORREO_PRUEBAS` y bloquea cualquier dirección oficial (`mineco.es`, `.gob.es`, `icex.es`), aunque esté escrita en `DESTINATARIOS`.
 
-**Para activar el envío oficial** (solo cuando se decida):
-**Settings** → **Secrets and variables** → **Actions** → pestaña **Variables** → **New repository variable**:
-- Nombre: `ENVIO_OFICIAL`
-- Valor: `ACTIVADO`
+Se cambia de fase con una sola variable:
+**Settings** → **Secrets and variables** → **Actions** → pestaña **Variables** → **New repository variable**, con el nombre `ENVIO_OFICIAL`:
 
-**Para desactivarlo**, borra la variable o cambia su valor.
+| Valor | Quién recibe el informe |
+|---|---|
+| (no existe) | solo `CORREO_PRUEBAS` |
+| `DIRECCION` | `CORREO_PRUEBAS` y `CORREO_DIRECCION`; el buzón oficial sigue bloqueado |
+| `ACTIVADO` | `DESTINATARIOS` (el buzón oficial). Solo cuando se decida |
+
+**Para desactivarlo**, borra la variable: vuelve a enviarse solo a pruebas.
 
 ---
 

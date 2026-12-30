@@ -26,4 +26,4 @@ Funciona entero en GitHub Actions: no hay que instalar nada en ningún ordenador
 
 ## Seguro del buzón oficial
 
-El bot **no puede enviar nada al buzón oficial** mientras la variable `ENVIO_OFICIAL` no valga exactamente `ACTIVADO`. Hasta entonces solo envía a la dirección de pruebas y bloquea cualquier dirección `mineco.es`, `.gob.es` o `icex.es`. Detalles en el manual.
+El bot **no puede enviar nada al buzón oficial** mientras la variable `ENVIO_OFICIAL` no valga exactamente `ACTIVADO`. Con el valor `DIRECCION` se añade una única dirección personal de la oficina, nunca el buzón. Sin la variable, solo envía a la dirección de pruebas y bloquea cualquier dirección `mineco.es`, `.gob.es` o `icex.es`. Detalles en el manual.
